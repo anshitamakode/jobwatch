@@ -9299,6 +9299,16 @@
   "title": "Sales Development Representative (Italian Speaking)",
   "url": "https://jobs.ashbyhq.com/harvey/95b0e486-e777-4435-a842-19db85d1f137"
  },
+ "ashby:harvey:95d7c087-8283-4e17-937d-2ee363ec95ef": {
+  "company": "harvey",
+  "first_seen": "2026-11-29T00:59:28+00:00",
+  "job_id": "95d7c087-8283-4e17-937d-2ee363ec95ef",
+  "location": "Munich",
+  "posted_at": "2026-11-28T22:11:00.804+00:00",
+  "source": "ashby",
+  "title": "Associate Commercial Counsel ",
+  "url": "https://jobs.ashbyhq.com/harvey/95d7c087-8283-4e17-937d-2ee363ec95ef"
+ },
  "ashby:harvey:963db922-ea97-47f1-9731-ed0ec1dc026a": {
   "company": "harvey",
   "first_seen": "2026-11-07T23:23:28+00:00",
@@ -58869,6 +58879,16 @@
   "title": "Senior ~ Staff Security Engineer (Attack Surface Identification)",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8160905"
  },
+ "greenhouse:coupang:8160914": {
+  "company": "coupang",
+  "first_seen": "2026-11-29T00:58:56+00:00",
+  "job_id": "8160914",
+  "location": "Seoul, South Korea",
+  "posted_at": "2026-08-30T03:17:32-04:00",
+  "source": "greenhouse",
+  "title": "Principal, Risk (Security GRC)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8160914"
+ },
  "greenhouse:coupang:8160927": {
   "company": "coupang",
   "first_seen": "2026-11-27T02:35:05+00:00",
@@ -87059,16 +87079,6 @@
   "title": "Senior Software Developer ",
   "url": "https://jobs.elastic.co/jobs?gh_jid=8130076&gh_jid=8130076"
  },
- "greenhouse:elastic:8130119": {
-  "company": "elastic",
-  "first_seen": "2026-08-30T22:22:01+00:00",
-  "job_id": "8130119",
-  "location": "United States",
-  "posted_at": "2026-08-30T17:13:54-04:00",
-  "source": "greenhouse",
-  "title": "Principal Software Engineer I - Serverless - Platform Control Plane",
-  "url": "https://jobs.elastic.co/jobs?gh_jid=8130119&gh_jid=8130119"
- },
  "greenhouse:elastic:8131023": {
   "company": "elastic",
   "first_seen": "2026-11-13T11:51:53+00:00",
@@ -89779,6 +89789,16 @@
   "title": "Senior Software Engineer - Control Plane (Hosted Foundations / Applications) ",
   "url": "https://jobs.elastic.co/jobs?gh_jid=8274400&gh_jid=8274400"
  },
+ "greenhouse:elastic:8274523": {
+  "company": "elastic",
+  "first_seen": "2026-11-29T00:59:18+00:00",
+  "job_id": "8274523",
+  "location": "United States",
+  "posted_at": "2026-11-28T11:51:35-05:00",
+  "source": "greenhouse",
+  "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8274523&gh_jid=8274523"
+ },
  "greenhouse:elastic:8274546": {
   "company": "elastic",
   "first_seen": "2026-11-23T19:43:14+00:00",
@@ -89788,6 +89808,16 @@
   "source": "greenhouse",
   "title": "Senior Software Engineer - Platform Billing Core",
   "url": "https://jobs.elastic.co/jobs?gh_jid=8274546&gh_jid=8274546"
+ },
+ "greenhouse:elastic:8274558": {
+  "company": "elastic",
+  "first_seen": "2026-11-29T00:59:18+00:00",
+  "job_id": "8274558",
+  "location": "United Kingdom",
+  "posted_at": "2026-11-28T14:29:16-05:00",
+  "source": "greenhouse",
+  "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558"
  },
  "greenhouse:elastic:8276131": {
   "company": "elastic",
@@ -92238,6 +92268,56 @@
   "source": "greenhouse",
   "title": "Senior Growth Marketing Manager (Paid Media) - Self Service Cloud",
   "url": "https://jobs.elastic.co/jobs?gh_jid=8416659&gh_jid=8416659"
+ },
+ "greenhouse:elastic:8422866": {
+  "company": "elastic",
+  "first_seen": "2026-11-29T00:59:18+00:00",
+  "job_id": "8422866",
+  "location": "Canada",
+  "posted_at": "2026-11-28T11:51:33-05:00",
+  "source": "greenhouse",
+  "title": "Senior Software Developer - Serverless - Platform Control Plane",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8422866&gh_jid=8422866"
+ },
+ "greenhouse:elastic:8423008": {
+  "company": "elastic",
+  "first_seen": "2026-11-29T00:59:18+00:00",
+  "job_id": "8423008",
+  "location": "Ireland",
+  "posted_at": "2026-11-28T14:29:18-05:00",
+  "source": "greenhouse",
+  "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8423008&gh_jid=8423008"
+ },
+ "greenhouse:elastic:8423009": {
+  "company": "elastic",
+  "first_seen": "2026-11-29T00:59:18+00:00",
+  "job_id": "8423009",
+  "location": "Spain",
+  "posted_at": "2026-11-28T14:29:20-05:00",
+  "source": "greenhouse",
+  "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8423009&gh_jid=8423009"
+ },
+ "greenhouse:elastic:8423010": {
+  "company": "elastic",
+  "first_seen": "2026-11-29T00:59:18+00:00",
+  "job_id": "8423010",
+  "location": "Portugal",
+  "posted_at": "2026-11-28T14:29:23-05:00",
+  "source": "greenhouse",
+  "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8423010&gh_jid=8423010"
+ },
+ "greenhouse:elastic:8423011": {
+  "company": "elastic",
+  "first_seen": "2026-11-29T00:59:18+00:00",
+  "job_id": "8423011",
+  "location": "Greece",
+  "posted_at": "2026-11-28T14:29:25-05:00",
+  "source": "greenhouse",
+  "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011"
  },
  "greenhouse:fastly:7641510": {
   "company": "fastly",
@@ -129108,6 +129188,16 @@
   "source": "greenhouse",
   "title": "Architect, Finance Technology",
   "url": "https://www.okta.com/company/careers/opportunity/8411574?gh_jid=8411574"
+ },
+ "greenhouse:okta:8411945": {
+  "company": "okta",
+  "first_seen": "2026-11-29T00:59:45+00:00",
+  "job_id": "8411945",
+  "location": "Bengaluru",
+  "posted_at": "2026-11-26T03:13:45-05:00",
+  "source": "greenhouse",
+  "title": "Sr. Director, Finance, Legal & People Business Systems",
+  "url": "https://www.okta.com/company/careers/opportunity/8411945?gh_jid=8411945"
  },
  "greenhouse:okta:8415766": {
   "company": "okta",
@@ -192979,16 +193069,6 @@
   "title": "Software Engineer - Core DevOps -  Docker/Kubernetes/Linux  - Terraform/Ansible - CICD - REST/JSON/RPC/secure cloud - Splunk - Bangalore - 8 to 11 years",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer---Core-DevOps----Docker-Kubernetes-Linux----Terraform-Ansible---CICD---REST-JSON-RPC-secure-cloud---Splunk---Bangalore---8-to-11-years_2023535"
  },
- "workday:cisco:/job/Bangalore-India/Software-Engineer---Data---Scalability-P-latform_2022514": {
-  "company": "cisco",
-  "first_seen": "2026-08-30T18:58:57+00:00",
-  "job_id": "/job/Bangalore-India/Software-Engineer---Data---Scalability-P-latform_2022514",
-  "location": "Bangalore, India",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Software Engineer - Data & Scalability P,latform",
-  "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer---Data---Scalability-P-latform_2022514"
- },
  "workday:cisco:/job/Bangalore-India/Software-Engineer---Distributed-System---Fullstack--Python-Go--Java----AI----4--years_2029414": {
   "company": "cisco",
   "first_seen": "2026-11-13T11:47:15+00:00",
@@ -212048,16 +212128,6 @@
   "source": "workday",
   "title": "Branch Manager- Culver City CA, Assistant Vice President",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Culver-City-California-United-States/Branch-Manager--Culver-City-CA--Assistant-Vice-President_26995567"
- },
- "workday:citi:/job/Curitiba-Sao-Paulo-Brazil/Sr-Relationship-Manager---VP---CURITIBA_26983342": {
-  "company": "citi",
-  "first_seen": "2026-08-30T19:01:47+00:00",
-  "job_id": "/job/Curitiba-Sao-Paulo-Brazil/Sr-Relationship-Manager---VP---CURITIBA_26983342",
-  "location": "Curitiba Sao Paulo Brazil",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Sr. Relationship Manager - VP - CURITIBA",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Curitiba-Sao-Paulo-Brazil/Sr-Relationship-Manager---VP---CURITIBA_26983342"
  },
  "workday:citi:/job/DC-GEORGETOWN-NORTH-1258-WISCONSIN-AVE/Senior-Mortgage-Lending-Officer--SAFE-Act----WASHINGTON_26990416": {
   "company": "citi",
@@ -270009,6 +270079,16 @@
   "title": "Territory Account Manager",
   "url": "https://forcepoint.wd1.myworkdayjobs.com/en-US/external-careers/job/Home-Office---Saudi-Arabia/Territory-Account-Manager_JR467698-1"
  },
+ "workday:forcepoint:/job/Home-Office---Texas/Workday-Developer_JR467332-1": {
+  "company": "forcepoint",
+  "first_seen": "2026-11-29T00:58:53+00:00",
+  "job_id": "/job/Home-Office---Texas/Workday-Developer_JR467332-1",
+  "location": "Home Office - Texas",
+  "posted_at": "Posted 2 Days Ago",
+  "source": "workday",
+  "title": "Senior Workday Developer",
+  "url": "https://forcepoint.wd1.myworkdayjobs.com/en-US/external-careers/job/Home-Office---Texas/Workday-Developer_JR467332-1"
+ },
  "workday:forcepoint:/job/Home-Office---Thane/Sr-Project-Manager_JR467719-1": {
   "company": "forcepoint",
   "first_seen": "2026-10-15T08:45:43+00:00",
@@ -310889,16 +310969,6 @@
   "title": "Sr Manager Performance & Insights",
   "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/BangaloreIndia/Sr-Manager-Performance---Insights_R0000451870-1"
  },
- "workday:target:/job/BangaloreIndia/Sr-Manager-Procurement_R0000451439": {
-  "company": "target",
-  "first_seen": "2026-08-30T22:19:09+00:00",
-  "job_id": "/job/BangaloreIndia/Sr-Manager-Procurement_R0000451439",
-  "location": "Bangalore,India",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Sr Manager Procurement",
-  "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/BangaloreIndia/Sr-Manager-Procurement_R0000451439"
- },
  "workday:target:/job/BangaloreIndia/Sr-Mgr-ACD_R0000476722": {
   "company": "target",
   "first_seen": "2026-10-15T08:46:14+00:00",
@@ -317738,16 +317808,6 @@
   "source": "workday",
   "title": "Senior Software Engineer(Distributed Systems)",
   "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/Senior-Software-Engineer-Distributed-Systems-_JR-0110618"
- },
- "workday:workday:/job/USA-CA-Pleasanton/Senior-Software-Engineer-Software-Engineer-III--Data-Engineering-_JR-0106163": {
-  "company": "workday",
-  "first_seen": "2026-08-30T22:21:56+00:00",
-  "job_id": "/job/USA-CA-Pleasanton/Senior-Software-Engineer-Software-Engineer-III--Data-Engineering-_JR-0106163",
-  "location": "3 Locations",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Senior Software Engineer/Software Engineer III (Data Engineering)",
-  "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/Senior-Software-Engineer-Software-Engineer-III--Data-Engineering-_JR-0106163"
  },
  "workday:workday:/job/USA-CA-Pleasanton/Senior-Software-Engineer_JR-0107919": {
   "company": "workday",
