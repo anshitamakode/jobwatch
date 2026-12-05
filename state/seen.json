@@ -35229,16 +35229,6 @@
   "title": "Enterprise Sales Engineer - Strategic",
   "url": "https://jobs.ashbyhq.com/sierra/834e54f7-ce33-4ea2-bb3b-0111933da667"
  },
- "ashby:sierra:837a134f-6ab3-485f-9cf7-a957cc1b8992": {
-  "company": "sierra",
-  "first_seen": "2026-09-06T14:49:28+00:00",
-  "job_id": "837a134f-6ab3-485f-9cf7-a957cc1b8992",
-  "location": "London",
-  "posted_at": "2026-09-06T14:01:27.493+00:00",
-  "source": "ashby",
-  "title": "Strategist, Agent Development (Norwegian speaking)",
-  "url": "https://jobs.ashbyhq.com/sierra/837a134f-6ab3-485f-9cf7-a957cc1b8992"
- },
  "ashby:sierra:85e1d0f9-e0d5-4a82-9b30-fa4372e32872": {
   "company": "sierra",
   "first_seen": "2026-11-07T23:23:52+00:00",
@@ -35458,16 +35448,6 @@
   "source": "ashby",
   "title": "Enterprise Sales Engineer - Strategic, Consumer Business Services",
   "url": "https://jobs.ashbyhq.com/sierra/9be563fa-0231-4e7a-a482-5ed640a2429b"
- },
- "ashby:sierra:9d54f016-7919-457b-a298-17a536ab8c5c": {
-  "company": "sierra",
-  "first_seen": "2026-09-06T14:49:28+00:00",
-  "job_id": "9d54f016-7919-457b-a298-17a536ab8c5c",
-  "location": "London",
-  "posted_at": "2026-09-06T13:59:16.510+00:00",
-  "source": "ashby",
-  "title": "Strategist, Agent Development (Flemish speaking)",
-  "url": "https://jobs.ashbyhq.com/sierra/9d54f016-7919-457b-a298-17a536ab8c5c"
  },
  "ashby:sierra:9d59c96e-e7f7-43cc-8069-bcdf3798fe2b": {
   "company": "sierra",
@@ -36088,16 +36068,6 @@
   "source": "ashby",
   "title": "Sales Recruiter",
   "url": "https://jobs.ashbyhq.com/Sierra/d9c7693d-2bc9-452a-94e8-f322366922fd"
- },
- "ashby:sierra:dcd50512-6575-46e5-8c28-b2bcd6acf81f": {
-  "company": "sierra",
-  "first_seen": "2026-09-06T14:49:28+00:00",
-  "job_id": "dcd50512-6575-46e5-8c28-b2bcd6acf81f",
-  "location": "London",
-  "posted_at": "2026-09-06T14:00:05.671+00:00",
-  "source": "ashby",
-  "title": "Strategist, Agent Development (Swedish speaking)",
-  "url": "https://jobs.ashbyhq.com/sierra/dcd50512-6575-46e5-8c28-b2bcd6acf81f"
  },
  "ashby:sierra:ddae4a0c-2f6c-4cc3-80aa-da74a0dd667a": {
   "company": "sierra",
@@ -68408,16 +68378,6 @@
   "source": "greenhouse",
   "title": "Sr Designated Support Engineer",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7839474002"
- },
- "greenhouse:databricks:7841778002": {
-  "company": "databricks",
-  "first_seen": "2026-09-06T08:17:32+00:00",
-  "job_id": "7841778002",
-  "location": "Bengaluru, India",
-  "posted_at": "2025-01-31T11:21:16-05:00",
-  "source": "greenhouse",
-  "title": "Staff Software Engineer - Search Platform",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7841778002"
  },
  "greenhouse:databricks:7845320002": {
   "company": "databricks",
@@ -122289,16 +122249,6 @@
   "title": "Full-Stack Software Engineer - Aura, Instances",
   "url": "https://boards.greenhouse.io/neo4j/jobs/4711176006?gh_jid=4711176006"
  },
- "greenhouse:neo4j:4711183006": {
-  "company": "neo4j",
-  "first_seen": "2026-09-06T14:48:57+00:00",
-  "job_id": "4711183006",
-  "location": "San Mateo, CA",
-  "posted_at": "2026-09-06T04:24:42-04:00",
-  "source": "greenhouse",
-  "title": "Director, Field Engineering Strategy & Execution",
-  "url": "https://boards.greenhouse.io/neo4j/jobs/4711183006?gh_jid=4711183006"
- },
  "greenhouse:neo4j:4711492006": {
   "company": "neo4j",
   "first_seen": "2026-09-07T17:05:28+00:00",
@@ -134989,6 +134939,26 @@
   "title": "Sr. Industry Manager, Food",
   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8442775"
  },
+ "greenhouse:pinterest:8450284": {
+  "company": "pinterest",
+  "first_seen": "2026-12-05T16:44:33+00:00",
+  "job_id": "8450284",
+  "location": "Singapore, SG",
+  "posted_at": "2026-12-05T08:30:44-05:00",
+  "source": "greenhouse",
+  "title": "Senior Client Account Manager  (eCommerce) - Greater China Region",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8450284"
+ },
+ "greenhouse:pinterest:8450299": {
+  "company": "pinterest",
+  "first_seen": "2026-12-05T16:44:33+00:00",
+  "job_id": "8450299",
+  "location": "Singapore, SG",
+  "posted_at": "2026-12-05T08:36:28-05:00",
+  "source": "greenhouse",
+  "title": "Sr  Client Account Manager (Entertainment App) - Greater China Region",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8450299"
+ },
  "greenhouse:planetscale:4009926009": {
   "company": "planetscale",
   "first_seen": "2026-11-07T23:23:46+00:00",
@@ -138629,36 +138599,6 @@
   "title": "Database Reliability Engineer",
   "url": "https://www.rubrik.com/company/careers/departments/job.8161018?gh_jid=8161018"
  },
- "greenhouse:rubrik:8166514": {
-  "company": "rubrik",
-  "first_seen": "2026-09-06T14:46:16+00:00",
-  "job_id": "8166514",
-  "location": "Bangalore",
-  "posted_at": "2026-09-06T08:41:48-04:00",
-  "source": "greenhouse",
-  "title": "ENG Project/ Program - Intern",
-  "url": "https://www.rubrik.com/company/careers/departments/job.8166514?gh_jid=8166514"
- },
- "greenhouse:rubrik:8166523": {
-  "company": "rubrik",
-  "first_seen": "2026-09-06T14:46:16+00:00",
-  "job_id": "8166523",
-  "location": "Bangalore",
-  "posted_at": "2026-09-06T08:42:59-04:00",
-  "source": "greenhouse",
-  "title": "Software Engineer - Winter Intern",
-  "url": "https://www.rubrik.com/company/careers/departments/job.8166523?gh_jid=8166523"
- },
- "greenhouse:rubrik:8166537": {
-  "company": "rubrik",
-  "first_seen": "2026-09-06T14:46:16+00:00",
-  "job_id": "8166537",
-  "location": "Pune",
-  "posted_at": "2026-09-06T08:47:22-04:00",
-  "source": "greenhouse",
-  "title": "Software Engineer (CPD) - Winter Intern (Pune)",
-  "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537"
- },
  "greenhouse:rubrik:8166722": {
   "company": "rubrik",
   "first_seen": "2026-09-08T08:31:22+00:00",
@@ -138668,16 +138608,6 @@
   "source": "greenhouse",
   "title": "Sales Development Representative, Singapore",
   "url": "https://www.rubrik.com/company/careers/departments/job.8166722?gh_jid=8166722"
- },
- "greenhouse:rubrik:8168820": {
-  "company": "rubrik",
-  "first_seen": "2026-09-06T08:18:22+00:00",
-  "job_id": "8168820",
-  "location": "Bangalore, India",
-  "posted_at": "2026-09-06T01:16:18-04:00",
-  "source": "greenhouse",
-  "title": "Manager, Renewals",
-  "url": "https://www.rubrik.com/company/careers/departments/job.8168820?gh_jid=8168820"
  },
  "greenhouse:rubrik:8171088": {
   "company": "rubrik",
@@ -138708,26 +138638,6 @@
   "source": "greenhouse",
   "title": "Field Sales Operations Manager",
   "url": "https://www.rubrik.com/company/careers/departments/job.8173615?gh_jid=8173615"
- },
- "greenhouse:rubrik:8176193": {
-  "company": "rubrik",
-  "first_seen": "2026-09-06T08:18:22+00:00",
-  "job_id": "8176193",
-  "location": "Bangalore, India",
-  "posted_at": "2026-09-06T01:15:09-04:00",
-  "source": "greenhouse",
-  "title": "Manager,Customer Success",
-  "url": "https://www.rubrik.com/company/careers/departments/job.8176193?gh_jid=8176193"
- },
- "greenhouse:rubrik:8176236": {
-  "company": "rubrik",
-  "first_seen": "2026-09-06T08:18:22+00:00",
-  "job_id": "8176236",
-  "location": "Bangalore, India",
-  "posted_at": "2026-09-06T01:15:50-04:00",
-  "source": "greenhouse",
-  "title": "Customer Success Specialist  II",
-  "url": "https://www.rubrik.com/company/careers/departments/job.8176236?gh_jid=8176236"
  },
  "greenhouse:rubrik:8177762": {
   "company": "rubrik",
@@ -192718,16 +192628,6 @@
   "source": "workday",
   "title": "Data Engineer \u2013 Apache Spark | Kafka | Flink | Trino | Iceberg | Big Data | Streaming | Data Platform 4\u20138 Years",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Data-Engineer---Apache-Spark---Kafka---Flink---Trino---Iceberg---Big-Data---Streaming---Data-Platform-4-8-Years_2026364"
- },
- "workday:cisco:/job/Bangalore-India/Data-Engineer_2021625": {
-  "company": "cisco",
-  "first_seen": "2026-09-06T14:44:53+00:00",
-  "job_id": "/job/Bangalore-India/Data-Engineer_2021625",
-  "location": "Bangalore, India",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Data Engineer",
-  "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Data-Engineer_2021625"
  },
  "workday:cisco:/job/Bangalore-India/Data-Engineer_2026199-1": {
   "company": "cisco",
@@ -292169,6 +292069,26 @@
   "title": "Agentic Customer Success Manager, Senior Manager",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Agentic-Customer-Success-Manager--Senior-Manager_JR343794"
  },
+ "workday:salesforce:/job/California---San-Francisco/Applied-AI-Architect---Consumer-Business-Services_JR369157": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/California---San-Francisco/Applied-AI-Architect---Consumer-Business-Services_JR369157",
+  "location": "14 Locations",
+  "posted_at": "Posted 3 Days Ago",
+  "source": "workday",
+  "title": "Applied AI Architect - Consumer Business Services",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Applied-AI-Architect---Consumer-Business-Services_JR369157"
+ },
+ "workday:salesforce:/job/California---San-Francisco/Applied-Learning--Labs---Delivery_JR367963-1": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/California---San-Francisco/Applied-Learning--Labs---Delivery_JR367963-1",
+  "location": "6 Locations",
+  "posted_at": "Posted 5 Days Ago",
+  "source": "workday",
+  "title": "Applied Learning, Labs & Delivery",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Applied-Learning--Labs---Delivery_JR367963-1"
+ },
  "workday:salesforce:/job/California---San-Francisco/Applied-Research-Engineer_JR345672-1": {
   "company": "salesforce",
   "first_seen": "2026-11-07T23:18:44+00:00",
@@ -292198,6 +292118,16 @@
   "source": "workday",
   "title": "Deployment Strategist (Mid/Senior Levels)",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Deployment-Strategist--All-Levels-_JR349467"
+ },
+ "workday:salesforce:/job/California---San-Francisco/Director--Product-Management--Core-Platform_JR369486": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/California---San-Francisco/Director--Product-Management--Core-Platform_JR369486",
+  "location": "9 Locations",
+  "posted_at": "Posted Yesterday",
+  "source": "workday",
+  "title": "Director, Product Management, Core Platform",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Director--Product-Management--Core-Platform_JR369486"
  },
  "workday:salesforce:/job/California---San-Francisco/Director--Sales-Strategy_JR364961": {
   "company": "salesforce",
@@ -292229,6 +292159,26 @@
   "title": "Enterprise Account Executive, Agentforce & Data 360",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Enterprise-Account-Executive--Agentforce_JR297781"
  },
+ "workday:salesforce:/job/California---San-Francisco/Enterprise-Account-Executive--D360_JR370414": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/California---San-Francisco/Enterprise-Account-Executive--D360_JR370414",
+  "location": "17 Locations",
+  "posted_at": "Posted 2 Days Ago",
+  "source": "workday",
+  "title": "Enterprise Account Executive, D360",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Enterprise-Account-Executive--D360_JR370414"
+ },
+ "workday:salesforce:/job/California---San-Francisco/Field-Marketing-Manager_JR368241": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/California---San-Francisco/Field-Marketing-Manager_JR368241",
+  "location": "5 Locations",
+  "posted_at": "Posted 16 Days Ago",
+  "source": "workday",
+  "title": "Field Marketing Manager",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Field-Marketing-Manager_JR368241"
+ },
  "workday:salesforce:/job/California---San-Francisco/Forward-Deployed-Consultant---Senior-Consultant_JR360310": {
   "company": "salesforce",
   "first_seen": "2026-09-17T22:35:14+00:00",
@@ -292248,6 +292198,16 @@
   "source": "workday",
   "title": "Full Stack Engineer (Senior/Lead) - MeshMesh",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Full-Stack-Engineer--Senior-Lead----MeshMesh_JR366800"
+ },
+ "workday:salesforce:/job/California---San-Francisco/Influencer-Marketing-Manager_JR366525": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/California---San-Francisco/Influencer-Marketing-Manager_JR366525",
+  "location": "5 Locations",
+  "posted_at": "Posted 15 Days Ago",
+  "source": "workday",
+  "title": "Influencer Marketing Manager",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Influencer-Marketing-Manager_JR366525"
  },
  "workday:salesforce:/job/California---San-Francisco/Investor-Relations-Manager-Senior-Manager_JR366023": {
   "company": "salesforce",
@@ -292278,6 +292238,16 @@
   "source": "workday",
   "title": "Lead Software Engineer \u2013 Identity Platform Services",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Lead-Software-Engineer---Platform-Services_JR342897"
+ },
+ "workday:salesforce:/job/California---San-Francisco/Lead-Software-Engineer---Platform-Services_JR370059-1": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/California---San-Francisco/Lead-Software-Engineer---Platform-Services_JR370059-1",
+  "location": "6 Locations",
+  "posted_at": "Posted Yesterday",
+  "source": "workday",
+  "title": "Lead Software Engineer - Platform Services",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Lead-Software-Engineer---Platform-Services_JR370059-1"
  },
  "workday:salesforce:/job/California---San-Francisco/Manager--AIforce-Strategy---Innovation_JR365070": {
   "company": "salesforce",
@@ -292389,6 +292359,26 @@
   "title": "Signature Success, Sales Executive - Telco, Media, Technology Vertical",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Signature-Success--Sales-Executive---Telco--Media--Technology-Vertical_JR361301"
  },
+ "workday:salesforce:/job/California---San-Francisco/Slack-Solution-Engineer---Consumer-Business-Services_JR369384": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/California---San-Francisco/Slack-Solution-Engineer---Consumer-Business-Services_JR369384",
+  "location": "14 Locations",
+  "posted_at": "Posted 5 Days Ago",
+  "source": "workday",
+  "title": "Slack Solution Engineer - Consumer Business Services",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Slack-Solution-Engineer---Consumer-Business-Services_JR369384"
+ },
+ "workday:salesforce:/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681",
+  "location": "4 Locations",
+  "posted_at": "Posted Yesterday",
+  "source": "workday",
+  "title": "Software Engineer: Customer Centric Engineering",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681"
+ },
  "workday:salesforce:/job/California---San-Francisco/Software-Engineering--SMTS-LMTS-_JR359476": {
   "company": "salesforce",
   "first_seen": "2026-09-08T22:15:57+00:00",
@@ -292489,6 +292479,16 @@
   "title": "Strategy and Analytics Senior Lead",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Strategy-and-Analytics-Senior-Lead_JR361310"
  },
+ "workday:salesforce:/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1",
+  "location": "8 Locations",
+  "posted_at": "Posted 30+ Days Ago",
+  "source": "workday",
+  "title": "Summer 2027 Intern - Software Engineer",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1"
+ },
  "workday:salesforce:/job/Canada---Toronto/Director--Finance-Data-Strategy---Stewardship_JR360125": {
   "company": "salesforce",
   "first_seen": "2026-09-17T16:00:49+00:00",
@@ -292508,6 +292508,16 @@
   "source": "workday",
   "title": "Software Engineering SMTS",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Canada---Vancouver/Software-Engineering-SMTS_JR364997"
+ },
+ "workday:salesforce:/job/Colorado---Denver/Account-Solution-Engineer---Higher-Education_JR369851": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Colorado---Denver/Account-Solution-Engineer---Higher-Education_JR369851",
+  "location": "7 Locations",
+  "posted_at": "Posted 2 Days Ago",
+  "source": "workday",
+  "title": "Account Solution Engineer - Higher Education",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Colorado---Denver/Account-Solution-Engineer---Higher-Education_JR369851"
  },
  "workday:salesforce:/job/Colorado---Denver/Territory-Account-Executive--Non-Profit--Growth-Business_JR341033": {
   "company": "salesforce",
@@ -292649,6 +292659,16 @@
   "title": "Principal / Sr. Principal Customer Success Manager - Slack",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Customer-Success-Manager---Slack_JR332569"
  },
+ "workday:salesforce:/job/Georgia---Atlanta/Customer-Success-Manager--Director_JR362586": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Georgia---Atlanta/Customer-Success-Manager--Director_JR362586",
+  "location": "3 Locations",
+  "posted_at": "Posted 17 Days Ago",
+  "source": "workday",
+  "title": "Customer Success Manager, Director",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Customer-Success-Manager--Director_JR362586"
+ },
  "workday:salesforce:/job/Georgia---Atlanta/Digital-Marketing-Analyst_JR359732": {
   "company": "salesforce",
   "first_seen": "2026-09-25T23:00:13+00:00",
@@ -292689,6 +292709,16 @@
   "title": "Financial Analyst",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Financial-Analyst_JR359254"
  },
+ "workday:salesforce:/job/Georgia---Atlanta/Forward-Deployed-Engineer--FDE----Agentforce-Orchestration_JR357427": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Georgia---Atlanta/Forward-Deployed-Engineer--FDE----Agentforce-Orchestration_JR357427",
+  "location": "11 Locations",
+  "posted_at": "Posted 30+ Days Ago",
+  "source": "workday",
+  "title": "Forward Deployed Engineer (FDE) \u2014 Agentforce Orchestration",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Forward-Deployed-Engineer--FDE----Agentforce-Orchestration_JR357427"
+ },
  "workday:salesforce:/job/Georgia---Atlanta/Internal-Auditor---Technology-Audit_JR363989": {
   "company": "salesforce",
   "first_seen": "2026-11-13T19:02:40+00:00",
@@ -292698,6 +292728,16 @@
   "source": "workday",
   "title": "Internal Auditor - Technology Audit",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Internal-Auditor---Technology-Audit_JR363989"
+ },
+ "workday:salesforce:/job/Georgia---Atlanta/Manager--Financial-Planning---Analysis---Product_JR369519": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Georgia---Atlanta/Manager--Financial-Planning---Analysis---Product_JR369519",
+  "location": "2 Locations",
+  "posted_at": "Posted 11 Days Ago",
+  "source": "workday",
+  "title": "Manager, Financial Planning & Analysis - Product",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Manager--Financial-Planning---Analysis---Product_JR369519"
  },
  "workday:salesforce:/job/Georgia---Atlanta/Manager--M-A-Financial-Planning---Analysis_JR366339-1": {
   "company": "salesforce",
@@ -292748,6 +292788,16 @@
   "source": "workday",
   "title": "Manager, Strategic Finance Analytics",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Manager--Strategic-Finance-Analytics_JR362687"
+ },
+ "workday:salesforce:/job/Georgia---Atlanta/Principal-Architect-Evangelist_JR367226": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Georgia---Atlanta/Principal-Architect-Evangelist_JR367226",
+  "location": "2 Locations",
+  "posted_at": "Posted 10 Days Ago",
+  "source": "workday",
+  "title": "Principal Architect Evangelist",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Principal-Architect-Evangelist_JR367226"
  },
  "workday:salesforce:/job/Georgia---Atlanta/Product-Marketing-Budget-Associate-Manager_JR358844": {
   "company": "salesforce",
@@ -292829,6 +292879,16 @@
   "title": "Solution Consultant/Senior Solution Consultant",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Solution-Consultant-Senior-Solution-Consultant_JR360431"
  },
+ "workday:salesforce:/job/Georgia---Atlanta/Sr-Product-Marketing-Manager--GTM_JR353867": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Georgia---Atlanta/Sr-Product-Marketing-Manager--GTM_JR353867",
+  "location": "5 Locations",
+  "posted_at": "Posted 11 Days Ago",
+  "source": "workday",
+  "title": "Product Marketing Manager, Content Strategy (Regrello)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Sr-Product-Marketing-Manager--GTM_JR353867"
+ },
  "workday:salesforce:/job/Georgia---Atlanta/Talent-Attraction-Partner--Futureforce-AMER--Contract-_JR362176": {
   "company": "salesforce",
   "first_seen": "2026-09-29T23:20:26+00:00",
@@ -292838,6 +292898,16 @@
   "source": "workday",
   "title": "Talent Attraction Partner, Futureforce AMER (Contract)",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Talent-Attraction-Partner--Futureforce-AMER--Contract-_JR362176"
+ },
+ "workday:salesforce:/job/Georgia---Atlanta/Technical-Architect---Informatica-MDM_JR345876": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Georgia---Atlanta/Technical-Architect---Informatica-MDM_JR345876",
+  "location": "6 Locations",
+  "posted_at": "Posted 5 Days Ago",
+  "source": "workday",
+  "title": "Technical Architect - Informatica MDM",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Technical-Architect---Informatica-MDM_JR345876"
  },
  "workday:salesforce:/job/Georgia---Remote/Engagement-Delivery-Director---HLS---Health---Life-Sciences_JR352235": {
   "company": "salesforce",
@@ -292879,6 +292949,16 @@
   "title": "AI Product Associate Analyst, Early Talent",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago/AI-Product-Associate-Analyst--Early-Talent_JR367622-2"
  },
+ "workday:salesforce:/job/Illinois---Chicago/Account-Solution-Engineer---Higher-Education_JR369757": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Illinois---Chicago/Account-Solution-Engineer---Higher-Education_JR369757",
+  "location": "5 Locations",
+  "posted_at": "Posted 2 Days Ago",
+  "source": "workday",
+  "title": "Account Solution Engineer - Higher Education",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago/Account-Solution-Engineer---Higher-Education_JR369757"
+ },
  "workday:salesforce:/job/Illinois---Chicago/Agentforce-Success-Architect_JR336652": {
   "company": "salesforce",
   "first_seen": "2026-09-10T18:52:34+00:00",
@@ -292888,6 +292968,16 @@
   "source": "workday",
   "title": "Success Architect - Agentforce",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago/Agentforce-Success-Architect_JR336652"
+ },
+ "workday:salesforce:/job/Illinois---Chicago/Applied-AI-Architect--Lead-Principal----Consumer-Business-Services_JR370016": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Illinois---Chicago/Applied-AI-Architect--Lead-Principal----Consumer-Business-Services_JR370016",
+  "location": "15 Locations",
+  "posted_at": "Posted Yesterday",
+  "source": "workday",
+  "title": "Applied AI Architect (Lead/Principal) - Consumer Business Services",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago/Applied-AI-Architect--Lead-Principal----Consumer-Business-Services_JR370016"
  },
  "workday:salesforce:/job/Illinois---Chicago/CIC-Strategic-Programs-Senior-Architect_JR367247": {
   "company": "salesforce",
@@ -292928,6 +293018,16 @@
   "source": "workday",
   "title": "Customer Success Manager, Director - Core (Sales & Service) Clouds",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago/Customer-Success-Manager--Director---Core--Sales---Service--Clouds_JR366808"
+ },
+ "workday:salesforce:/job/Illinois---Chicago/Customer-Success-Manager--Senior-Manager---Tableau_JR367651": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Illinois---Chicago/Customer-Success-Manager--Senior-Manager---Tableau_JR367651",
+  "location": "6 Locations",
+  "posted_at": "Posted 2 Days Ago",
+  "source": "workday",
+  "title": "Customer Success Manager, Senior Manager - Tableau",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago/Customer-Success-Manager--Senior-Manager---Tableau_JR367651"
  },
  "workday:salesforce:/job/Illinois---Chicago/Data-Analytics-Senior-Lead_JR358421": {
   "company": "salesforce",
@@ -293169,6 +293269,16 @@
   "title": "Senior Solution Architect/Solution Consulting Director (Field Service)",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago/Senior-Solution-Architect-Solution-Consulting-Director--Field-Service-_JR364842-1"
  },
+ "workday:salesforce:/job/Illinois---Chicago/Senior-Technical-Architect---Voice---Contact-Center_JR369619": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Illinois---Chicago/Senior-Technical-Architect---Voice---Contact-Center_JR369619",
+  "location": "5 Locations",
+  "posted_at": "Posted 3 Days Ago",
+  "source": "workday",
+  "title": "Senior Technical Architect - Voice - Contact Center",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago/Senior-Technical-Architect---Voice---Contact-Center_JR369619"
+ },
  "workday:salesforce:/job/Illinois---Remote/Senior-Director--Global-Acceleration-Hub-Practice-Leader---Revenue-Cloud---SPIFF_JR355754": {
   "company": "salesforce",
   "first_seen": "2026-09-25T16:17:36+00:00",
@@ -293289,6 +293399,16 @@
   "title": "Business Development Representative",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Business-Development-Representative_JR368325"
  },
+ "workday:salesforce:/job/India---Bangalore/Business-Development-Representative_JR370485": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Bangalore/Business-Development-Representative_JR370485",
+  "location": "India - Bangalore",
+  "posted_at": "Posted Today",
+  "source": "workday",
+  "title": "Business Development Representative",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Business-Development-Representative_JR370485"
+ },
  "workday:salesforce:/job/India---Bangalore/Customer-Success-Manager--Informatica---ETL-implementation-_JR364032": {
   "company": "salesforce",
   "first_seen": "2026-10-14T09:12:09+00:00",
@@ -293318,6 +293438,16 @@
   "source": "workday",
   "title": "Director - Technical Consulting  ( Salesforce Financial Services Cloud )",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Director---Technical-Consulting----Salesforce-Financial-Services-Cloud--_JR343709-1"
+ },
+ "workday:salesforce:/job/India---Bangalore/Director--Delivery-Management---Salesforce-Experience_JR366296": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Bangalore/Director--Delivery-Management---Salesforce-Experience_JR366296",
+  "location": "5 Locations",
+  "posted_at": "Posted 19 Days Ago",
+  "source": "workday",
+  "title": "Director, Delivery Management - Salesforce Experience",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Director--Delivery-Management---Salesforce-Experience_JR366296"
  },
  "workday:salesforce:/job/India---Bangalore/Director--Strategy---Enablement_JR340233": {
   "company": "salesforce",
@@ -293599,6 +293729,16 @@
   "title": "Salesforce DevOps - Technical Architect",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Salesforce-DevOps---Technical-Architect_JR353962"
  },
+ "workday:salesforce:/job/India---Bangalore/Salesforce-Experience-Architect_JR367123": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Bangalore/Salesforce-Experience-Architect_JR367123",
+  "location": "India - Bangalore",
+  "posted_at": "Posted Today",
+  "source": "workday",
+  "title": "Salesforce User experience / Experience / UX Architect",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Salesforce-Experience-Architect_JR367123"
+ },
  "workday:salesforce:/job/India---Bangalore/Salesforce-Manager--Technical-Consulting--Health-domain--Salesforce-Technical-Architect-experience-mandatory-_JR358913": {
   "company": "salesforce",
   "first_seen": "2026-09-07T17:00:49+00:00",
@@ -293608,6 +293748,26 @@
   "source": "workday",
   "title": "Salesforce Manager, Technical Consulting -Health domain (Salesforce Technical Architect experience mandatory)",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Salesforce-Manager--Technical-Consulting--Health-domain--Salesforce-Technical-Architect-experience-mandatory-_JR358913"
+ },
+ "workday:salesforce:/job/India---Bangalore/Salesforce-Senior-Architect-Manager_JR368459": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Bangalore/Salesforce-Senior-Architect-Manager_JR368459",
+  "location": "5 Locations",
+  "posted_at": "Posted 19 Days Ago",
+  "source": "workday",
+  "title": "Salesforce Senior Architect Manager",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Salesforce-Senior-Architect-Manager_JR368459"
+ },
+ "workday:salesforce:/job/India---Bangalore/Salesforce-Senior-Technical-Consultant--SF-B2B-Commerce-Cloud-exp-mandatory-_JR368748": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Bangalore/Salesforce-Senior-Technical-Consultant--SF-B2B-Commerce-Cloud-exp-mandatory-_JR368748",
+  "location": "4 Locations",
+  "posted_at": "Posted 17 Days Ago",
+  "source": "workday",
+  "title": "Salesforce Senior Technical Consultant (SF B2B Commerce Cloud exp mandatory)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Salesforce-Senior-Technical-Consultant--SF-B2B-Commerce-Cloud-exp-mandatory-_JR368748"
  },
  "workday:salesforce:/job/India---Bangalore/Salesforce-Solution-Architect--Healthcare-or-Health-Cloud-exp-mandatory-_JR357552": {
   "company": "salesforce",
@@ -293719,6 +293879,16 @@
   "title": "Senior Manager, Technical Consulting -Telecom/Comms domain (Salesforce Technical Architect exp mandatory)",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Senior-Manager--Technical-Consulting--Telecom-Comms-domain--Salesforce-Technical-Architect-exp-mandatory-_JR359305"
  },
+ "workday:salesforce:/job/India---Bangalore/Senior-Manager--Technical-Consulting_JR325976": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Bangalore/Senior-Manager--Technical-Consulting_JR325976",
+  "location": "4 Locations",
+  "posted_at": "Posted 10 Days Ago",
+  "source": "workday",
+  "title": "Manager, Technical Consulting - Revenue Cloud",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Senior-Manager--Technical-Consulting_JR325976"
+ },
  "workday:salesforce:/job/India---Bangalore/Senior-Manager--Technical-Consulting_JR357575": {
   "company": "salesforce",
   "first_seen": "2026-10-20T02:56:48+00:00",
@@ -293829,6 +293999,16 @@
   "title": "Senior Technical Consultant - B2B",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Senior-Technical-Consultant---B2B_JR357535"
  },
+ "workday:salesforce:/job/India---Bangalore/Senior-Technical-Consultant---Loyalty-Cloud_JR368509-1": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Bangalore/Senior-Technical-Consultant---Loyalty-Cloud_JR368509-1",
+  "location": "India - Bangalore",
+  "posted_at": "Posted 19 Days Ago",
+  "source": "workday",
+  "title": "Senior Technical Consultant - Loyalty Cloud",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Senior-Technical-Consultant---Loyalty-Cloud_JR368509-1"
+ },
  "workday:salesforce:/job/India---Bangalore/Senior-Technical-Consultant---Revenue-Cloud----Consumer-Goods--Open-_JR361950": {
   "company": "salesforce",
   "first_seen": "2026-09-28T10:23:11+00:00",
@@ -293868,6 +294048,26 @@
   "source": "workday",
   "title": "Senior Technical Consultant \u2014 Salesforce DevOps",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Senior-Technical-Consultant---Salesforce-DevOps_JR347675"
+ },
+ "workday:salesforce:/job/India---Bangalore/Senior-Technical-Consultant---Salesforce-Health-Cloud---Healthcare-Domain-Experience-Mandatory_JR369943-1": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Bangalore/Senior-Technical-Consultant---Salesforce-Health-Cloud---Healthcare-Domain-Experience-Mandatory_JR369943-1",
+  "location": "4 Locations",
+  "posted_at": "Posted 4 Days Ago",
+  "source": "workday",
+  "title": "Senior Technical Consultant \u2013 Salesforce Health Cloud | Healthcare Domain Experience Mandatory",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Senior-Technical-Consultant---Salesforce-Health-Cloud---Healthcare-Domain-Experience-Mandatory_JR369943-1"
+ },
+ "workday:salesforce:/job/India---Bangalore/Senior-Technical-Consultant---Salesforce-Revenue-Cloud---CPQ-Experience-Mandatory_JR370076": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Bangalore/Senior-Technical-Consultant---Salesforce-Revenue-Cloud---CPQ-Experience-Mandatory_JR370076",
+  "location": "4 Locations",
+  "posted_at": "Posted 3 Days Ago",
+  "source": "workday",
+  "title": "Senior Technical Consultant \u2013 Salesforce Revenue Cloud | CPQ Experience Mandatory",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Senior-Technical-Consultant---Salesforce-Revenue-Cloud---CPQ-Experience-Mandatory_JR370076"
  },
  "workday:salesforce:/job/India---Bangalore/Senior-Technical-Consultant_JR357486": {
   "company": "salesforce",
@@ -293989,6 +294189,16 @@
   "title": "Solution Builder (Technical Builder)",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Builder--Technical-Builder-_JR363804"
  },
+ "workday:salesforce:/job/India---Bangalore/Sr-Manager--AI-Builder_JR369425": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Bangalore/Sr-Manager--AI-Builder_JR369425",
+  "location": "India - Bangalore",
+  "posted_at": "Posted 10 Days Ago",
+  "source": "workday",
+  "title": "Sr. Manager, AI Builder",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Sr-Manager--AI-Builder_JR369425"
+ },
  "workday:salesforce:/job/India---Bangalore/Staff-Content-Designer_JR359267": {
   "company": "salesforce",
   "first_seen": "2026-09-23T08:59:23+00:00",
@@ -294079,6 +294289,16 @@
   "title": "Technical Architect",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Technical-Architect_JR362084-1"
  },
+ "workday:salesforce:/job/India---Bangalore/Technical-Consultant_JR369736": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Bangalore/Technical-Consultant_JR369736",
+  "location": "India - Bangalore",
+  "posted_at": "Posted 8 Days Ago",
+  "source": "workday",
+  "title": "Technical Consultant",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Technical-Consultant_JR369736"
+ },
  "workday:salesforce:/job/India---Bangalore/Technical-Writing-Analyst_JR366429": {
   "company": "salesforce",
   "first_seen": "2026-10-30T10:40:28+00:00",
@@ -294149,6 +294369,16 @@
   "title": "Account Executive - Mulesoft",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Gurgaon/Account-Executive---Mulesoft_JR365557"
  },
+ "workday:salesforce:/job/India---Gurgaon/Account-Executive---Public-Sector_JR368339": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Gurgaon/Account-Executive---Public-Sector_JR368339",
+  "location": "India - Gurgaon",
+  "posted_at": "Posted 2 Days Ago",
+  "source": "workday",
+  "title": "Named Account Executive - Public Sector",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Gurgaon/Account-Executive---Public-Sector_JR368339"
+ },
  "workday:salesforce:/job/India---Gurgaon/Cloud-Account-Executive_JR364828": {
   "company": "salesforce",
   "first_seen": "2026-10-20T02:56:48+00:00",
@@ -294179,6 +294409,16 @@
   "title": "Field Marketing Senior Analyst, India",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Gurgaon/Field-Marketing-Senior-Analyst--India_JR360070"
  },
+ "workday:salesforce:/job/India---Gurgaon/Salesforce-Solution-Architect--Lifesciences-Health-Real-Estate-Domain-_JR369759": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Gurgaon/Salesforce-Solution-Architect--Lifesciences-Health-Real-Estate-Domain-_JR369759",
+  "location": "2 Locations",
+  "posted_at": "Posted 4 Days Ago",
+  "source": "workday",
+  "title": "Salesforce Solution Architect (Lifesciences/Health/Real Estate Domain)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Gurgaon/Salesforce-Solution-Architect--Lifesciences-Health-Real-Estate-Domain-_JR369759"
+ },
  "workday:salesforce:/job/India---Gurgaon/Senior-Manager--Technical-Consulting_JR350494": {
   "company": "salesforce",
   "first_seen": "2026-09-15T16:01:39+00:00",
@@ -294188,6 +294428,26 @@
   "source": "workday",
   "title": "Senior Manager, Technical Consulting",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Gurgaon/Senior-Manager--Technical-Consulting_JR350494"
+ },
+ "workday:salesforce:/job/India---Gurgaon/Senior-Salesforce-Technical-Architect_JR369704": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Gurgaon/Senior-Salesforce-Technical-Architect_JR369704",
+  "location": "2 Locations",
+  "posted_at": "Posted 7 Days Ago",
+  "source": "workday",
+  "title": "Senior Technical Architect (Salesforce Revenue/Media/Communication Clouds)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Gurgaon/Senior-Salesforce-Technical-Architect_JR369704"
+ },
+ "workday:salesforce:/job/India---Gurgaon/Senior-Technical-Architect_JR366402-1": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Gurgaon/Senior-Technical-Architect_JR366402-1",
+  "location": "India - Gurgaon",
+  "posted_at": "Posted 11 Days Ago",
+  "source": "workday",
+  "title": "Senior Technical Architect",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Gurgaon/Senior-Technical-Architect_JR366402-1"
  },
  "workday:salesforce:/job/India---Gurgaon/Specialist-Account-Executive---Slack_JR360164": {
   "company": "salesforce",
@@ -294218,6 +294478,26 @@
   "source": "workday",
   "title": "Accountant",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Accountant_JR362536"
+ },
+ "workday:salesforce:/job/India---Hyderabad/Agentforce-Technical-Architect--Salesforce-exp-is-a-must-_JR369900": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Hyderabad/Agentforce-Technical-Architect--Salesforce-exp-is-a-must-_JR369900",
+  "location": "4 Locations",
+  "posted_at": "Posted 4 Days Ago",
+  "source": "workday",
+  "title": "Agentforce Technical Architect( Salesforce exp is a must)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Agentforce-Technical-Architect--Salesforce-exp-is-a-must-_JR369900"
+ },
+ "workday:salesforce:/job/India---Hyderabad/Agentforce-Technical-Architect--Salesforce-exp-is-a-must-_JR369901": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Hyderabad/Agentforce-Technical-Architect--Salesforce-exp-is-a-must-_JR369901",
+  "location": "4 Locations",
+  "posted_at": "Posted 4 Days Ago",
+  "source": "workday",
+  "title": "Agentforce Technical Architect( Salesforce exp is a must)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Agentforce-Technical-Architect--Salesforce-exp-is-a-must-_JR369901"
  },
  "workday:salesforce:/job/India---Hyderabad/Agentforce-Technical-Manager--Salesforce-experience-mandatory-_JR356385": {
   "company": "salesforce",
@@ -294298,6 +294578,16 @@
   "source": "workday",
   "title": "Customer Service Representative",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Customer-Service-Representative_JR328615"
+ },
+ "workday:salesforce:/job/India---Hyderabad/Customer-Success-Manager--Marketing-Cloud_JR358525-1": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Hyderabad/Customer-Success-Manager--Marketing-Cloud_JR358525-1",
+  "location": "2 Locations",
+  "posted_at": "Posted 9 Days Ago",
+  "source": "workday",
+  "title": "Customer Success Manager -Marketing Cloud",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Customer-Success-Manager--Marketing-Cloud_JR358525-1"
  },
  "workday:salesforce:/job/India---Hyderabad/Customer-Success-Manager--Mulesoft-exp-mandatory_JR351592": {
   "company": "salesforce",
@@ -294399,6 +294689,16 @@
   "title": "Director, Growth Multiplier (Salesforce Practice)",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Director--Delivery-Management_JR340412"
  },
+ "workday:salesforce:/job/India---Hyderabad/Director--Enterprise-Data-Platform-Reliability--Triage-and-Sev-0-1-_JR368837": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Hyderabad/Director--Enterprise-Data-Platform-Reliability--Triage-and-Sev-0-1-_JR368837",
+  "location": "India - Hyderabad",
+  "posted_at": "Posted 2 Days Ago",
+  "source": "workday",
+  "title": "Director, Enterprise Data Platform Reliability (Triage and Sev 0/1)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Director--Enterprise-Data-Platform-Reliability--Triage-and-Sev-0-1-_JR368837"
+ },
  "workday:salesforce:/job/India---Hyderabad/Director--Salesforce-Project-Management_JR317907-1": {
   "company": "salesforce",
   "first_seen": "2026-11-12T16:29:26+00:00",
@@ -294418,6 +294718,16 @@
   "source": "workday",
   "title": "Director, Software Engineering - Big Data Platform & Storage",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Director--Software-Engineering----Big-Data-Platform---Storage_JR343677"
+ },
+ "workday:salesforce:/job/India---Hyderabad/Director--Technical-Consulting---Life-Sciences_JR370480": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Hyderabad/Director--Technical-Consulting---Life-Sciences_JR370480",
+  "location": "India - Hyderabad",
+  "posted_at": "Posted Today",
+  "source": "workday",
+  "title": "Director, Technical Consulting - Life Sciences",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Director--Technical-Consulting---Life-Sciences_JR370480"
  },
  "workday:salesforce:/job/India---Hyderabad/Director--Technical-Consulting_JR340414": {
   "company": "salesforce",
@@ -294569,6 +294879,16 @@
   "title": "Instructors Senior-FY27-Q3",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Instructors-Senior-FY27-Q3_JR355904"
  },
+ "workday:salesforce:/job/India---Hyderabad/Internal-Recruiter--Contract-_JR369510": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Hyderabad/Internal-Recruiter--Contract-_JR369510",
+  "location": "2 Locations",
+  "posted_at": "Posted 10 Days Ago",
+  "source": "workday",
+  "title": "Internal Recruiter (Contract)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Internal-Recruiter--Contract-_JR369510"
+ },
  "workday:salesforce:/job/India---Hyderabad/LMTS-Agentic-AP-Invoicing_JR366791": {
   "company": "salesforce",
   "first_seen": "2026-11-13T11:47:05+00:00",
@@ -294679,6 +294999,16 @@
   "title": "Performance Engineer - Software Engineering SMTS",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Performance-Engineer---Software-Engineering-SMTS_JR358291"
  },
+ "workday:salesforce:/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
+  "location": "India - Hyderabad",
+  "posted_at": "Posted 3 Days Ago",
+  "source": "workday",
+  "title": "Product Management Director (Employee Service)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576"
+ },
  "workday:salesforce:/job/India---Hyderabad/Product-Manager-Senior-Specialist_JR365929-1": {
   "company": "salesforce",
   "first_seen": "2026-10-28T10:15:01+00:00",
@@ -294738,6 +295068,16 @@
   "source": "workday",
   "title": "Sales Compensation Associate Analyst",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Associate-Analyst_JR360885"
+ },
+ "workday:salesforce:/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
+  "location": "India - Hyderabad",
+  "posted_at": "Posted 3 Days Ago",
+  "source": "workday",
+  "title": "Sales Compensation Associate Analyst",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514"
  },
  "workday:salesforce:/job/India---Hyderabad/Salesforce-Architect-Manager_JR354806": {
   "company": "salesforce",
@@ -294829,6 +295169,26 @@
   "title": "Salesforce Success Architect - AMER Shifts (Salesforce Exp is mandatory)",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Salesforce-Success-Architect---AMER-Shifts--Salesforce-Exp-is-mandatory-_JR355094"
  },
+ "workday:salesforce:/job/India---Hyderabad/Salesforce-Success-Architect--Agentforce-_JR330045-1": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Hyderabad/Salesforce-Success-Architect--Agentforce-_JR330045-1",
+  "location": "2 Locations",
+  "posted_at": "Posted Yesterday",
+  "source": "workday",
+  "title": "Salesforce Success Architect - Gen AI & Agentforce",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Salesforce-Success-Architect--Agentforce-_JR330045-1"
+ },
+ "workday:salesforce:/job/India---Hyderabad/Salesforce-Technical-Architect---B2B-Commerce_JR369342": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Hyderabad/Salesforce-Technical-Architect---B2B-Commerce_JR369342",
+  "location": "5 Locations",
+  "posted_at": "Posted 11 Days Ago",
+  "source": "workday",
+  "title": "Salesforce Technical Architect - B2B Commerce",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Salesforce-Technical-Architect---B2B-Commerce_JR369342"
+ },
  "workday:salesforce:/job/India---Hyderabad/Salesforce-Technical-Architect--Automotive-Cloud_JR367834": {
   "company": "salesforce",
   "first_seen": "2026-11-10T15:59:35+00:00",
@@ -294839,6 +295199,16 @@
   "title": "Salesforce Technical Architect- Automotive Cloud",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Salesforce-Technical-Architect--Automotive-Cloud_JR367834"
  },
+ "workday:salesforce:/job/India---Hyderabad/Salesforce-Technical-Architect-Healthcare-Domain--SF-Tech-Arch-exp-mandatory-_JR368458": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Hyderabad/Salesforce-Technical-Architect-Healthcare-Domain--SF-Tech-Arch-exp-mandatory-_JR368458",
+  "location": "4 Locations",
+  "posted_at": "Posted 17 Days Ago",
+  "source": "workday",
+  "title": "Salesforce Technical Architect-Healthcare Domain (SF Tech Arch exp mandatory)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Salesforce-Technical-Architect-Healthcare-Domain--SF-Tech-Arch-exp-mandatory-_JR368458"
+ },
  "workday:salesforce:/job/India---Hyderabad/Salesforce-Technical-Architect_JR326554-1": {
   "company": "salesforce",
   "first_seen": "2026-11-07T23:18:44+00:00",
@@ -294848,6 +295218,36 @@
   "source": "workday",
   "title": "Salesforce Technical Architect",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Salesforce-Technical-Architect_JR326554-1"
+ },
+ "workday:salesforce:/job/India---Hyderabad/Salesforce-Technical-Architect_JR355716": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Hyderabad/Salesforce-Technical-Architect_JR355716",
+  "location": "5 Locations",
+  "posted_at": "Posted 18 Days Ago",
+  "source": "workday",
+  "title": "Salesforce Technical Architect",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Salesforce-Technical-Architect_JR355716"
+ },
+ "workday:salesforce:/job/India---Hyderabad/Salesforce-Technical-Architect_JR369742": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Hyderabad/Salesforce-Technical-Architect_JR369742",
+  "location": "5 Locations",
+  "posted_at": "Posted 8 Days Ago",
+  "source": "workday",
+  "title": "Salesforce Technical Architect",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Salesforce-Technical-Architect_JR369742"
+ },
+ "workday:salesforce:/job/India---Hyderabad/Salesforce-Technical-Consultant---Life-Sciences_JR358505": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Hyderabad/Salesforce-Technical-Consultant---Life-Sciences_JR358505",
+  "location": "2 Locations",
+  "posted_at": "Posted 30+ Days Ago",
+  "source": "workday",
+  "title": "Senior Salesforce Technical Consultant \u2013 Life Sciences",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Salesforce-Technical-Consultant---Life-Sciences_JR358505"
  },
  "workday:salesforce:/job/India---Hyderabad/Salesforce-Technical-Manager_JR334118": {
   "company": "salesforce",
@@ -294898,6 +295298,16 @@
   "source": "workday",
   "title": "Senior Accountant - Revenue Accounting",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Senior-Accountant---Revenue-Accounting_JR367160"
+ },
+ "workday:salesforce:/job/India---Hyderabad/Senior-Accountant---Revenue-Accounting_JR367163": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Hyderabad/Senior-Accountant---Revenue-Accounting_JR367163",
+  "location": "India - Hyderabad",
+  "posted_at": "Posted 3 Days Ago",
+  "source": "workday",
+  "title": "Senior Accountant - Revenue Accounting",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Senior-Accountant---Revenue-Accounting_JR367163"
  },
  "workday:salesforce:/job/India---Hyderabad/Senior-Analyst--Global-Incentive-Compensation-Operations_JR362815": {
   "company": "salesforce",
@@ -295009,6 +295419,16 @@
   "title": "Senior Tax Analyst",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Senior-Tax-Analyst_JR362135"
  },
+ "workday:salesforce:/job/India---Hyderabad/Senior-Technical-Architect---Revenue-Cloud---Loyalty-Management---Consumer-Goods_JR367821": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Hyderabad/Senior-Technical-Architect---Revenue-Cloud---Loyalty-Management---Consumer-Goods_JR367821",
+  "location": "India - Hyderabad",
+  "posted_at": "Posted 5 Days Ago",
+  "source": "workday",
+  "title": "Senior Technical Architect - Revenue Cloud / Loyalty Management / Consumer Goods",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Senior-Technical-Architect---Revenue-Cloud---Loyalty-Management---Consumer-Goods_JR367821"
+ },
  "workday:salesforce:/job/India---Hyderabad/Senior-Technical-Consultant---Analytics_JR364196": {
   "company": "salesforce",
   "first_seen": "2026-10-14T09:12:09+00:00",
@@ -295048,6 +295468,16 @@
   "source": "workday",
   "title": "Senior Technical Consultant: Salesforce(Automotive Experience)",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Senior-Technical-Consultant--Salesforce-Automotive-Experience-_JR364575"
+ },
+ "workday:salesforce:/job/India---Hyderabad/Senior-Technical-Consultant_JR347355": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Hyderabad/Senior-Technical-Consultant_JR347355",
+  "location": "2 Locations",
+  "posted_at": "Posted 30+ Days Ago",
+  "source": "workday",
+  "title": "Senior Technical Consultant",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Senior-Technical-Consultant_JR347355"
  },
  "workday:salesforce:/job/India---Hyderabad/Senior-Technical-Consultant_JR362083": {
   "company": "salesforce",
@@ -295198,6 +295628,16 @@
   "source": "workday",
   "title": "Software Engineering PMTS - Cloud Security - Hyderabad",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS---Cloud-Security---Hyderabad_JR357893"
+ },
+ "workday:salesforce:/job/India---Hyderabad/Software-Engineering-PMTS--Full-Stack-_JR368588-1": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Hyderabad/Software-Engineering-PMTS--Full-Stack-_JR368588-1",
+  "location": "India - Hyderabad",
+  "posted_at": "Posted 5 Days Ago",
+  "source": "workday",
+  "title": "Software Engineering PMTS (NodeJs, Javascript, Distributed Systems)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS--Full-Stack-_JR368588-1"
  },
  "workday:salesforce:/job/India---Hyderabad/Software-Engineering-PMTS_JR359744": {
   "company": "salesforce",
@@ -295459,6 +295899,26 @@
   "title": "Territory Account Executive - Healthcare & Realestate",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Account-Executive_JR350379"
  },
+ "workday:salesforce:/job/India---Mumbai/Agentforce-and-Data360-Consumption-Lead_JR367548": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Mumbai/Agentforce-and-Data360-Consumption-Lead_JR367548",
+  "location": "2 Locations",
+  "posted_at": "Posted 10 Days Ago",
+  "source": "workday",
+  "title": "Agentforce and Data360 Consumption Lead",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Agentforce-and-Data360-Consumption-Lead_JR367548"
+ },
+ "workday:salesforce:/job/India---Mumbai/Cloud-Account-Executive---Marketing-cloud--BFSI_JR369762": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Mumbai/Cloud-Account-Executive---Marketing-cloud--BFSI_JR369762",
+  "location": "India - Mumbai",
+  "posted_at": "Posted 5 Days Ago",
+  "source": "workday",
+  "title": "Cloud Account Executive - Marketing cloud, BFSI",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Cloud-Account-Executive---Marketing-cloud--BFSI_JR369762"
+ },
  "workday:salesforce:/job/India---Mumbai/Customer-Success-Manager--Marketing-cloud_JR353553": {
   "company": "salesforce",
   "first_seen": "2026-11-10T21:42:52+00:00",
@@ -295468,6 +295928,26 @@
   "source": "workday",
   "title": "Customer Success Manager - Marketing Cloud",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Customer-Success-Manager--Marketing-cloud_JR353553"
+ },
+ "workday:salesforce:/job/India---Mumbai/Director--Engagement-Delivery--Salesforce---BFSI-Exp-Mandatory-_JR366419": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Mumbai/Director--Engagement-Delivery--Salesforce---BFSI-Exp-Mandatory-_JR366419",
+  "location": "2 Locations",
+  "posted_at": "Posted 13 Days Ago",
+  "source": "workday",
+  "title": "Director, Engagement Delivery (Salesforce & BFSI Exp. Mandatory)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Director--Engagement-Delivery--Salesforce---BFSI-Exp-Mandatory-_JR366419"
+ },
+ "workday:salesforce:/job/India---Mumbai/Distinguished--Enterprise-Architect_JR369875": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Mumbai/Distinguished--Enterprise-Architect_JR369875",
+  "location": "India - Mumbai",
+  "posted_at": "Posted 2 Days Ago",
+  "source": "workday",
+  "title": "Distinguished, Enterprise Architect",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Distinguished--Enterprise-Architect_JR369875"
  },
  "workday:salesforce:/job/India---Mumbai/Named-Account-Executive---Automotive-Industry_JR355536": {
   "company": "salesforce",
@@ -295489,6 +295969,16 @@
   "title": "Named Account Executive - Public Sector (BFSI)",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Named-Account-Executive---Public-Sector--BFSI-_JR360340"
  },
+ "workday:salesforce:/job/India---Mumbai/Named-Account-Executive---Public-Sector_JR368147": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Mumbai/Named-Account-Executive---Public-Sector_JR368147",
+  "location": "India - Mumbai",
+  "posted_at": "Posted 17 Days Ago",
+  "source": "workday",
+  "title": "Named Account Executive - Public Sector",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Named-Account-Executive---Public-Sector_JR368147"
+ },
  "workday:salesforce:/job/India---Mumbai/Principal--Account-SE---IT-ITES_JR344881": {
   "company": "salesforce",
   "first_seen": "2026-11-07T23:18:44+00:00",
@@ -295509,6 +295999,16 @@
   "title": "Regional Sales Director",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Regional-Sales-Director_JR366703"
  },
+ "workday:salesforce:/job/India---Mumbai/Salesforce-Technical-Architect_JR369891": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Mumbai/Salesforce-Technical-Architect_JR369891",
+  "location": "2 Locations",
+  "posted_at": "Posted 4 Days Ago",
+  "source": "workday",
+  "title": "Salesforce Technical Architect",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Salesforce-Technical-Architect_JR369891"
+ },
  "workday:salesforce:/job/India---Mumbai/Senior-Partner-Sales-Manager_JR362712": {
   "company": "salesforce",
   "first_seen": "2026-10-07T10:46:02+00:00",
@@ -295518,6 +296018,26 @@
   "source": "workday",
   "title": "Senior Partner Sales Manager",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Senior-Partner-Sales-Manager_JR362712"
+ },
+ "workday:salesforce:/job/India---Mumbai/Senior-Technical-Architect---Agentforce-Data-360_JR369235": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Mumbai/Senior-Technical-Architect---Agentforce-Data-360_JR369235",
+  "location": "2 Locations",
+  "posted_at": "Posted 3 Days Ago",
+  "source": "workday",
+  "title": "(Senior) Technical Architect - Salesforce Agentforce & Data 360",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Senior-Technical-Architect---Agentforce-Data-360_JR369235"
+ },
+ "workday:salesforce:/job/India---Mumbai/Solution-Architect--Salesforce-Exp-Mandatory-_JR369586": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/India---Mumbai/Solution-Architect--Salesforce-Exp-Mandatory-_JR369586",
+  "location": "2 Locations",
+  "posted_at": "Posted 4 Days Ago",
+  "source": "workday",
+  "title": "Solution Architect (Salesforce Exp. Mandatory)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Solution-Architect--Salesforce-Exp-Mandatory-_JR369586"
  },
  "workday:salesforce:/job/India---Pune/Mulesoft-Technical-Manager_JR327156": {
   "company": "salesforce",
@@ -295558,6 +296078,16 @@
   "source": "workday",
   "title": "Corporate Recruiter (Contract)",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Corporate-Recruiter--Contract-_JR366384"
+ },
+ "workday:salesforce:/job/Indiana---Indianapolis/Corporate-Recruiter--Contract-_JR369042": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Indiana---Indianapolis/Corporate-Recruiter--Contract-_JR369042",
+  "location": "6 Locations",
+  "posted_at": "Posted 16 Days Ago",
+  "source": "workday",
+  "title": "Corporate Recruiter (Contract)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Corporate-Recruiter--Contract-_JR369042"
  },
  "workday:salesforce:/job/Indiana---Indianapolis/Credit---Collections-Analyst_JR363188": {
   "company": "salesforce",
@@ -295649,6 +296179,16 @@
   "title": "Customer Success Manager (Informatica)",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Customer-Success-Manager--Informatica-_JR340890"
  },
+ "workday:salesforce:/job/Indiana---Indianapolis/Customer-Success-Manager--Senior-Manager_JR369849": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Indiana---Indianapolis/Customer-Success-Manager--Senior-Manager_JR369849",
+  "location": "4 Locations",
+  "posted_at": "Posted Yesterday",
+  "source": "workday",
+  "title": "Customer Success Manager",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Customer-Success-Manager--Senior-Manager_JR369849"
+ },
  "workday:salesforce:/job/Indiana---Indianapolis/Customer-Success-Manager_JR364939": {
   "company": "salesforce",
   "first_seen": "2026-10-26T18:03:28+00:00",
@@ -295658,6 +296198,16 @@
   "source": "workday",
   "title": "Customer Success Manager",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Customer-Success-Manager_JR364939"
+ },
+ "workday:salesforce:/job/Indiana---Indianapolis/Customer-Success-Manager_JR368717": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Indiana---Indianapolis/Customer-Success-Manager_JR368717",
+  "location": "7 Locations",
+  "posted_at": "Posted 2 Days Ago",
+  "source": "workday",
+  "title": "Customer Success Manager",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Customer-Success-Manager_JR368717"
  },
  "workday:salesforce:/job/Indiana---Indianapolis/Director--ES-Strategic-Initiatives--GTM_JR361418": {
   "company": "salesforce",
@@ -295678,6 +296228,16 @@
   "source": "workday",
   "title": "Director, Marketing Cloud Architecture",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Director--Marketing-Cloud-Architect_JR364648"
+ },
+ "workday:salesforce:/job/Indiana---Indianapolis/Director--Product-Renewals-Partner_JR368527": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Indiana---Indianapolis/Director--Product-Renewals-Partner_JR368527",
+  "location": "5 Locations",
+  "posted_at": "Posted 19 Days Ago",
+  "source": "workday",
+  "title": "Director, Product Renewals Partner",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Director--Product-Renewals-Partner_JR368527"
  },
  "workday:salesforce:/job/Indiana---Indianapolis/ES-Workday-Ops-Analyst_JR363484": {
   "company": "salesforce",
@@ -295739,6 +296299,16 @@
   "title": "Finance Pathways Rotation Analyst (Early Career)",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Finance-Pathways-Rotation-Analyst--Early-Career-_JR359637-1"
  },
+ "workday:salesforce:/job/Indiana---Indianapolis/GTM-Strategy-and-Operations-Associate-Analyst_JR368698": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Indiana---Indianapolis/GTM-Strategy-and-Operations-Associate-Analyst_JR368698",
+  "location": "Indiana - Indianapolis",
+  "posted_at": "Posted 18 Days Ago",
+  "source": "workday",
+  "title": "GTM Strategy and Operations Associate Analyst",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/GTM-Strategy-and-Operations-Associate-Analyst_JR368698"
+ },
  "workday:salesforce:/job/Indiana---Indianapolis/Global-Incentive-Compensation-Analyst---Plan-Operations_JR302303": {
   "company": "salesforce",
   "first_seen": "2026-11-07T23:18:44+00:00",
@@ -295769,6 +296339,16 @@
   "title": "Internal Audit Senior Analyst, Data Analytics",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Internal-Audit-Senior-Analyst--Data-Analytics_JR359944"
  },
+ "workday:salesforce:/job/Indiana---Indianapolis/Lead-Program-Manager--Research---Insights_JR369214": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Indiana---Indianapolis/Lead-Program-Manager--Research---Insights_JR369214",
+  "location": "3 Locations",
+  "posted_at": "Posted Yesterday",
+  "source": "workday",
+  "title": "Portfolio Lead, Strategic Programs & Business Operations",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Lead-Program-Manager--Research---Insights_JR369214"
+ },
  "workday:salesforce:/job/Indiana---Indianapolis/Legal-Operations-Analyst_JR367647-1": {
   "company": "salesforce",
   "first_seen": "2026-11-10T21:42:52+00:00",
@@ -295788,6 +296368,16 @@
   "source": "workday",
   "title": "Life Sciences Product Liaison Director",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Life-Sciences-Product-Liaison-Director_JR364684"
+ },
+ "workday:salesforce:/job/Indiana---Indianapolis/Manager--Global-Incentive-Compensation---Revenue-Planning-Innovation_JR365436": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Indiana---Indianapolis/Manager--Global-Incentive-Compensation---Revenue-Planning-Innovation_JR365436",
+  "location": "3 Locations",
+  "posted_at": "Posted 16 Days Ago",
+  "source": "workday",
+  "title": "Manager, Global Incentive Compensation & Revenue Planning Innovation",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Manager--Global-Incentive-Compensation---Revenue-Planning-Innovation_JR365436"
  },
  "workday:salesforce:/job/Indiana---Indianapolis/Manager--Global-Incentive-Compensation_JR365810": {
   "company": "salesforce",
@@ -295829,6 +296419,16 @@
   "title": "Manager, Product & Pricing Operations",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Manager--Product---Pricing-Operations_JR366169"
  },
+ "workday:salesforce:/job/Indiana---Indianapolis/Manager--SOX360_JR368313": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Indiana---Indianapolis/Manager--SOX360_JR368313",
+  "location": "2 Locations",
+  "posted_at": "Posted 15 Days Ago",
+  "source": "workday",
+  "title": "Manager, SOX360",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Manager--SOX360_JR368313"
+ },
  "workday:salesforce:/job/Indiana---Indianapolis/MuleSoft-Success-Architect_JR329338": {
   "company": "salesforce",
   "first_seen": "2026-11-07T23:18:44+00:00",
@@ -295838,6 +296438,16 @@
   "source": "workday",
   "title": "Success Architect - MuleSoft (U.S. Citizen)",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/MuleSoft-Success-Architect_JR329338"
+ },
+ "workday:salesforce:/job/Indiana---Indianapolis/Named-Account-Executive--Federal-Civilian--Dept-of-Energy-_JR365607": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Indiana---Indianapolis/Named-Account-Executive--Federal-Civilian--Dept-of-Energy-_JR365607",
+  "location": "5 Locations",
+  "posted_at": "Posted 11 Days Ago",
+  "source": "workday",
+  "title": "Named Account Executive, Federal Civilian (Dept of Energy)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Named-Account-Executive--Federal-Civilian--Dept-of-Energy-_JR365607"
  },
  "workday:salesforce:/job/Indiana---Indianapolis/Operations-Senior-Analyst--AMER-HCM-_JR366327-1": {
   "company": "salesforce",
@@ -295969,6 +296579,16 @@
   "title": "Senior Designer",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Senior-Designer_JR363523"
  },
+ "workday:salesforce:/job/Indiana---Indianapolis/Senior-Instructor---Marketing-Cloud_JR367932-1": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Indiana---Indianapolis/Senior-Instructor---Marketing-Cloud_JR367932-1",
+  "location": "3 Locations",
+  "posted_at": "Posted 15 Days Ago",
+  "source": "workday",
+  "title": "Senior Instructor - Marketing Cloud",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Senior-Instructor---Marketing-Cloud_JR367932-1"
+ },
  "workday:salesforce:/job/Indiana---Indianapolis/Senior-Manager--Financial-Planning---Analysis_JR364179-1": {
   "company": "salesforce",
   "first_seen": "2026-11-03T21:24:59+00:00",
@@ -296019,6 +296639,16 @@
   "title": "Senior Manager, Software Engineering",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Senior-Manager--Software-Engineering_JR359918"
  },
+ "workday:salesforce:/job/Indiana---Indianapolis/Senior-Member-Technical-Staff_JR368586": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Indiana---Indianapolis/Senior-Member-Technical-Staff_JR368586",
+  "location": "Indiana - Indianapolis",
+  "posted_at": "Posted 15 Days Ago",
+  "source": "workday",
+  "title": "Senior Member Technical Staff",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Senior-Member-Technical-Staff_JR368586"
+ },
  "workday:salesforce:/job/Indiana---Indianapolis/Senior-Solution-Architect---Agentic-Sales-Technology_JR359616-1": {
   "company": "salesforce",
   "first_seen": "2026-09-28T19:05:12+00:00",
@@ -296028,6 +296658,36 @@
   "source": "workday",
   "title": "Senior Solution Architect \u2013 Agentic Sales Technology",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Senior-Solution-Architect---Agentic-Sales-Technology_JR359616-1"
+ },
+ "workday:salesforce:/job/Indiana---Indianapolis/Senior-Technical-Support-Engineer---Integration_JR366378": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Indiana---Indianapolis/Senior-Technical-Support-Engineer---Integration_JR366378",
+  "location": "Indiana - Indianapolis",
+  "posted_at": "Posted 18 Days Ago",
+  "source": "workday",
+  "title": "Senior Technical Support Engineer - Integration",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Senior-Technical-Support-Engineer---Integration_JR366378"
+ },
+ "workday:salesforce:/job/Indiana---Indianapolis/Senior-Technical-Support-Engineer---Mulesoft-Integration_JR366376-1": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Indiana---Indianapolis/Senior-Technical-Support-Engineer---Mulesoft-Integration_JR366376-1",
+  "location": "2 Locations",
+  "posted_at": "Posted 18 Days Ago",
+  "source": "workday",
+  "title": "Senior Technical Support Engineer - Mulesoft Integration",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Senior-Technical-Support-Engineer---Mulesoft-Integration_JR366376-1"
+ },
+ "workday:salesforce:/job/Indiana---Indianapolis/Senior-Technical-Support-Engineer--MuleSoft-Systems---Infrastructure-_JR366373": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Indiana---Indianapolis/Senior-Technical-Support-Engineer--MuleSoft-Systems---Infrastructure-_JR366373",
+  "location": "2 Locations",
+  "posted_at": "Posted 18 Days Ago",
+  "source": "workday",
+  "title": "Senior Technical Support Engineer (MuleSoft Systems & Infrastructure)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Senior-Technical-Support-Engineer--MuleSoft-Systems---Infrastructure-_JR366373"
  },
  "workday:salesforce:/job/Indiana---Indianapolis/Service-Management---Analyst--Global-Public-Sector--Early-Talent_JR367113-1": {
   "company": "salesforce",
@@ -296099,6 +296759,16 @@
   "title": "Sr. Analyst, Product and Pricing Operations",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Sr-Analyst--Product-and-Pricing-Operations_JR362500"
  },
+ "workday:salesforce:/job/Indiana---Indianapolis/Sr-Executive-Assistant_JR363037": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Indiana---Indianapolis/Sr-Executive-Assistant_JR363037",
+  "location": "3 Locations",
+  "posted_at": "Posted 4 Days Ago",
+  "source": "workday",
+  "title": "Sr. Executive Assistant",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Sr-Executive-Assistant_JR363037"
+ },
  "workday:salesforce:/job/Indiana---Indianapolis/Sr-Manager--Event-Technology-Systems_JR363765": {
   "company": "salesforce",
   "first_seen": "2026-11-13T11:47:05+00:00",
@@ -296148,6 +296818,16 @@
   "source": "workday",
   "title": "Summer 2027 Intern - Finance Operations Associate",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2"
+ },
+ "workday:salesforce:/job/Indiana---Indianapolis/Technical-Program-Manager---DET-M-A-Integration_JR363593-1": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Indiana---Indianapolis/Technical-Program-Manager---DET-M-A-Integration_JR363593-1",
+  "location": "Indiana - Indianapolis",
+  "posted_at": "Posted 19 Days Ago",
+  "source": "workday",
+  "title": "Technical Program Manager - DET M&A Integration",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Technical-Program-Manager---DET-M-A-Integration_JR363593-1"
  },
  "workday:salesforce:/job/Indiana---Indianapolis/Technical-Support-Engineer--Gov---US-_JR359261": {
   "company": "salesforce",
@@ -296319,6 +296999,36 @@
   "title": "Commercial Account Executive, Agentforce & D360",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Commercial-Account-Executive--Agentforce_JR279827"
  },
+ "workday:salesforce:/job/New-York---New-York/Commercial-Account-Executive--D360_JR370422": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/New-York---New-York/Commercial-Account-Executive--D360_JR370422",
+  "location": "12 Locations",
+  "posted_at": "Posted 2 Days Ago",
+  "source": "workday",
+  "title": "Commercial Account Executive, D360",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Commercial-Account-Executive--D360_JR370422"
+ },
+ "workday:salesforce:/job/New-York---New-York/Consumption-Account-Manager--Data-360---Agentforce_JR369051-1": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/New-York---New-York/Consumption-Account-Manager--Data-360---Agentforce_JR369051-1",
+  "location": "9 Locations",
+  "posted_at": "Posted 4 Days Ago",
+  "source": "workday",
+  "title": "Consumption Account Manager, Data 360 & Agentforce",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Consumption-Account-Manager--Data-360---Agentforce_JR369051-1"
+ },
+ "workday:salesforce:/job/New-York---New-York/Consumption-Lead--Data-Cloud--Marketing-Cloud-_JR264438-1": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/New-York---New-York/Consumption-Lead--Data-Cloud--Marketing-Cloud-_JR264438-1",
+  "location": "13 Locations",
+  "posted_at": "Posted Yesterday",
+  "source": "workday",
+  "title": "Consumption Account Manager, Data 360 & Agentforce",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Consumption-Lead--Data-Cloud--Marketing-Cloud-_JR264438-1"
+ },
  "workday:salesforce:/job/New-York---New-York/Customer-Success-Manager--Senior-Manager---Core-Clouds--Sales---Service-_JR349284": {
   "company": "salesforce",
   "first_seen": "2026-10-20T02:56:48+00:00",
@@ -296359,6 +297069,16 @@
   "title": "Enterprise Account Executive - Apromore & Regrello",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Enterprise-Account-Executive---Apromore---Regrello_JR367772"
  },
+ "workday:salesforce:/job/New-York---New-York/Enterprise-Account-Executive---Apromore---Regrello_JR370514": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/New-York---New-York/Enterprise-Account-Executive---Apromore---Regrello_JR370514",
+  "location": "48 Locations",
+  "posted_at": "Posted Yesterday",
+  "source": "workday",
+  "title": "Enterprise Account Executive - Apromore & Regrello",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Enterprise-Account-Executive---Apromore---Regrello_JR370514"
+ },
  "workday:salesforce:/job/New-York---New-York/Enterprise-Security-Partner--Multiple-Levels----Senior-Analyst---Lead---Senior-Lead_JR359834": {
   "company": "salesforce",
   "first_seen": "2026-10-29T17:53:02+00:00",
@@ -296368,6 +297088,16 @@
   "source": "workday",
   "title": "Enterprise Security Partner (Multiple Levels) - Analyst / Senior / Lead",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Enterprise-Security-Partner--Multiple-Levels----Senior-Analyst---Lead---Senior-Lead_JR359834"
+ },
+ "workday:salesforce:/job/New-York---New-York/Forward-Deployed-Engineer--FDE----Data-360_JR357428": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/New-York---New-York/Forward-Deployed-Engineer--FDE----Data-360_JR357428",
+  "location": "11 Locations",
+  "posted_at": "Posted 30+ Days Ago",
+  "source": "workday",
+  "title": "Forward Deployed Engineer (FDE) - Data 360",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Forward-Deployed-Engineer--FDE----Data-360_JR357428"
  },
  "workday:salesforce:/job/New-York---New-York/Job-Posting-Title-Customer-Success-Manager--Senior-Manager---Financial-Services_JR359976": {
   "company": "salesforce",
@@ -296438,6 +297168,16 @@
   "source": "workday",
   "title": "Customer Success Manager - Slack",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/Customer-Success-Manager---Slack_JR367442"
+ },
+ "workday:salesforce:/job/Singapore---Singapore/Employee-Success-Process-and-Compliance-Lead_JR368050": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Singapore---Singapore/Employee-Success-Process-and-Compliance-Lead_JR368050",
+  "location": "Singapore - Singapore",
+  "posted_at": "Posted 11 Days Ago",
+  "source": "workday",
+  "title": "Employee Success Process and Compliance Lead",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/Employee-Success-Process-and-Compliance-Lead_JR368050"
  },
  "workday:salesforce:/job/Texas---Austin/Customer-Success-Manager--Core---Commercial_JR365384": {
   "company": "salesforce",
@@ -296639,6 +297379,16 @@
   "title": "Senior Technical Architect, Life Sciences",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Texas---Remote/Senior-Technical-Architect--Life-Sciences_JR352828"
  },
+ "workday:salesforce:/job/Virginia---Mclean/Analyst--Compliance---Public-Sector-Contracts_JR367975-1": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Virginia---Mclean/Analyst--Compliance---Public-Sector-Contracts_JR367975-1",
+  "location": "6 Locations",
+  "posted_at": "Posted 11 Days Ago",
+  "source": "workday",
+  "title": "Analyst, Compliance - Public Sector Contracts",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Mclean/Analyst--Compliance---Public-Sector-Contracts_JR367975-1"
+ },
  "workday:salesforce:/job/Virginia---Mclean/Customer-Success-Manager--Tableau---Public-Sector_JR362634": {
   "company": "salesforce",
   "first_seen": "2026-10-16T15:54:24+00:00",
@@ -296688,6 +297438,16 @@
   "source": "workday",
   "title": "RVP, Sales, Slack, State & Local/SLED Government",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Mclean/RVP--Sales--Slack--State---Local-SLED-Government_JR362981"
+ },
+ "workday:salesforce:/job/Virginia---Mclean/Sr-Director--Architect---Availability---Resiliency_JR368443-1": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Virginia---Mclean/Sr-Director--Architect---Availability---Resiliency_JR368443-1",
+  "location": "4 Locations",
+  "posted_at": "Posted 12 Days Ago",
+  "source": "workday",
+  "title": "Sr. Director, Architect - Availability & Resiliency",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Mclean/Sr-Director--Architect---Availability---Resiliency_JR368443-1"
  },
  "workday:salesforce:/job/Virginia---Mclean/Vulnerability-Operations-and-Response-Principal--Information-Security-_JR363955-1": {
   "company": "salesforce",
@@ -296888,6 +297648,16 @@
   "source": "workday",
   "title": "Senior Manager, Performance Analytics",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Senior-Manager--Performance-Analytics_JR359157"
+ },
+ "workday:salesforce:/job/Washington---Seattle/Senior-Success-Guide-Analytics--Government-_JR369136": {
+  "company": "salesforce",
+  "first_seen": "2026-12-05T16:44:16+00:00",
+  "job_id": "/job/Washington---Seattle/Senior-Success-Guide-Analytics--Government-_JR369136",
+  "location": "4 Locations",
+  "posted_at": "Posted 2 Days Ago",
+  "source": "workday",
+  "title": "Senior Success Guide-Analytics (Government)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Senior-Success-Guide-Analytics--Government-_JR369136"
  },
  "workday:salesforce:/job/Washington---Seattle/Software-Engineering-Architect---Digital-Marketing-Technology_JR365295": {
   "company": "salesforce",
