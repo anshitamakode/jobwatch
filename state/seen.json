@@ -3919,16 +3919,6 @@
   "title": "Senior Full-Stack Engineer, Cohere Dashboard",
   "url": "https://jobs.ashbyhq.com/cohere/7e0e08ed-4b12-4aaa-8dda-ad6292992061"
  },
- "ashby:cohere:80c4460f-21f8-4162-aa28-fd8ad294b715": {
-  "company": "cohere",
-  "first_seen": "2026-09-11T22:13:48+00:00",
-  "job_id": "80c4460f-21f8-4162-aa28-fd8ad294b715",
-  "location": "Toronto",
-  "posted_at": "2026-09-11T19:29:29.437+00:00",
-  "source": "ashby",
-  "title": "Senior Director, Integrated Marketing",
-  "url": "https://jobs.ashbyhq.com/cohere/80c4460f-21f8-4162-aa28-fd8ad294b715"
- },
  "ashby:cohere:81450c5f-8495-439b-a1b3-ce7ef9739437": {
   "company": "cohere",
   "first_seen": "2026-10-13T15:34:48+00:00",
@@ -4098,6 +4088,16 @@
   "source": "ashby",
   "title": "Senior Account Executive - US Public Sector (Civilian and Federal)",
   "url": "https://jobs.ashbyhq.com/cohere/98f69f63-2f54-4813-86ea-13d67336326e"
+ },
+ "ashby:cohere:9b596ab8-0df4-41aa-85da-e07578c082b2": {
+  "company": "cohere",
+  "first_seen": "2026-12-11T09:57:17+00:00",
+  "job_id": "9b596ab8-0df4-41aa-85da-e07578c082b2",
+  "location": "Toronto",
+  "posted_at": "2026-09-11T10:28:01.342+00:00",
+  "source": "ashby",
+  "title": "Product Security Engineer, North Security",
+  "url": "https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2"
  },
  "ashby:cohere:9be116c1-c1df-49bd-8e90-31d41b62645f": {
   "company": "cohere",
@@ -9649,6 +9649,16 @@
   "title": "Sales Development Representative",
   "url": "https://jobs.ashbyhq.com/harvey/a009e4a8-518e-4d92-a0f4-92f2e2dcee7a"
  },
+ "ashby:harvey:a01c42fc-fdbf-46c7-a736-618240b3d25c": {
+  "company": "harvey",
+  "first_seen": "2026-12-11T09:57:17+00:00",
+  "job_id": "a01c42fc-fdbf-46c7-a736-618240b3d25c",
+  "location": "Mexico",
+  "posted_at": "2026-12-10T19:12:40.678+00:00",
+  "source": "ashby",
+  "title": "Customer Success Manager, LATAM",
+  "url": "https://jobs.ashbyhq.com/harvey/a01c42fc-fdbf-46c7-a736-618240b3d25c"
+ },
  "ashby:harvey:a149e6ed-68b4-450c-801b-56c77f71793f": {
   "company": "harvey",
   "first_seen": "2026-12-08T22:55:39+00:00",
@@ -11859,16 +11869,6 @@
   "title": "Engineering Director, Agent & Analytics",
   "url": "https://jobs.ashbyhq.com/hex/5cd0e16b-9f39-4026-a6d0-e9ae7e6ad777"
  },
- "ashby:hex:63939a9a-4604-4115-9bce-139d29f8e9c7": {
-  "company": "hex",
-  "first_seen": "2026-09-12T02:39:47+00:00",
-  "job_id": "63939a9a-4604-4115-9bce-139d29f8e9c7",
-  "location": "San Francisco",
-  "posted_at": "2026-09-12T00:38:18.883+00:00",
-  "source": "ashby",
-  "title": "Manager, Enterprise Sales",
-  "url": "https://jobs.ashbyhq.com/hex/63939a9a-4604-4115-9bce-139d29f8e9c7"
- },
  "ashby:hex:736010b7-9fd4-4d03-9e63-2f4f41555a81": {
   "company": "hex",
   "first_seen": "2026-10-13T05:01:41+00:00",
@@ -11918,6 +11918,16 @@
   "source": "ashby",
   "title": "Senior IT Systems Engineer",
   "url": "https://jobs.ashbyhq.com/hex/826baeae-d376-4b00-a46b-044bcff0734a"
+ },
+ "ashby:hex:874e9a93-d84f-41ed-8cc6-87ce0e3bb612": {
+  "company": "hex",
+  "first_seen": "2026-12-11T09:57:39+00:00",
+  "job_id": "874e9a93-d84f-41ed-8cc6-87ce0e3bb612",
+  "location": "Remote - US",
+  "posted_at": "2026-12-11T03:25:14.919+00:00",
+  "source": "ashby",
+  "title": "Marketing Technology Systems",
+  "url": "https://jobs.ashbyhq.com/hex/874e9a93-d84f-41ed-8cc6-87ce0e3bb612"
  },
  "ashby:hex:88cd1ddd-a21b-41a0-843e-12862ff75d04": {
   "company": "hex",
@@ -12929,6 +12939,16 @@
   "title": "Business Systems Analyst, GTM Systems",
   "url": "https://jobs.ashbyhq.com/langchain/886be84d-b56a-4260-a8dc-87992640293d"
  },
+ "ashby:langchain:890884ed-1143-43a5-8a46-1aef8f66e119": {
+  "company": "langchain",
+  "first_seen": "2026-12-11T09:57:18+00:00",
+  "job_id": "890884ed-1143-43a5-8a46-1aef8f66e119",
+  "location": "London",
+  "posted_at": "2026-10-10T16:57:08.683+00:00",
+  "source": "ashby",
+  "title": "Regional Demand Generation Marketer",
+  "url": "https://jobs.ashbyhq.com/langchain/890884ed-1143-43a5-8a46-1aef8f66e119"
+ },
  "ashby:langchain:8928b6e9-aa61-4bbe-9d63-bf9acaba18b1": {
   "company": "langchain",
   "first_seen": "2026-11-03T04:57:54+00:00",
@@ -13069,6 +13089,16 @@
   "title": "Manager - Sales Development Representatives (SDR) (London) - EMEA",
   "url": "https://jobs.ashbyhq.com/langchain/a86c555e-87ed-4942-b52e-c6081159f5d2"
  },
+ "ashby:langchain:ac169b4b-d839-4295-a2f0-4c52a53b1854": {
+  "company": "langchain",
+  "first_seen": "2026-12-11T09:57:18+00:00",
+  "job_id": "ac169b4b-d839-4295-a2f0-4c52a53b1854",
+  "location": "San Francisco, CA",
+  "posted_at": "2026-12-10T20:43:17.516+00:00",
+  "source": "ashby",
+  "title": "GTM Enablement Operations Lead",
+  "url": "https://jobs.ashbyhq.com/langchain/ac169b4b-d839-4295-a2f0-4c52a53b1854"
+ },
  "ashby:langchain:ac5efe22-6098-49dc-850a-b89d332df41d": {
   "company": "langchain",
   "first_seen": "2026-11-07T19:51:44+00:00",
@@ -13088,16 +13118,6 @@
   "source": "ashby",
   "title": "Senior Frontend Engineer, AI Observability & Evals Platform ",
   "url": "https://jobs.ashbyhq.com/langchain/afb91b9b-46d5-4c9d-aa84-a4f1a3f74263"
- },
- "ashby:langchain:b23ea9af-c6dc-40fa-86ce-75042b905173": {
-  "company": "langchain",
-  "first_seen": "2026-09-12T08:21:37+00:00",
-  "job_id": "b23ea9af-c6dc-40fa-86ce-75042b905173",
-  "location": "Boston, MA",
-  "posted_at": "2026-09-12T07:00:25.742+00:00",
-  "source": "ashby",
-  "title": "Senior Backend Software Engineer, AI Observability & Evals Platform (LangSmith)",
-  "url": "https://jobs.ashbyhq.com/langchain/b23ea9af-c6dc-40fa-86ce-75042b905173"
  },
  "ashby:langchain:b8e80939-373d-4d9d-a191-faee606c7efe": {
   "company": "langchain",
@@ -13348,16 +13368,6 @@
   "source": "ashby",
   "title": "IT Systems Administrator",
   "url": "https://jobs.ashbyhq.com/langchain/e39f60c8-6bfb-4ca4-b1b0-dd3d44d128bc"
- },
- "ashby:langchain:e6d2bc1e-e0b9-4076-be01-ef8681863c01": {
-  "company": "langchain",
-  "first_seen": "2026-09-12T08:21:37+00:00",
-  "job_id": "e6d2bc1e-e0b9-4076-be01-ef8681863c01",
-  "location": "Boston, MA",
-  "posted_at": "2026-09-12T07:06:57.811+00:00",
-  "source": "ashby",
-  "title": "Senior Fullstack Engineer,  AI Observability & Evals Platform ",
-  "url": "https://jobs.ashbyhq.com/langchain/e6d2bc1e-e0b9-4076-be01-ef8681863c01"
  },
  "ashby:langchain:e725293d-c27b-4a79-959d-19f5618f2f8e": {
   "company": "langchain",
@@ -14769,6 +14779,16 @@
   "title": "Business Development Representative, New York",
   "url": "https://jobs.ashbyhq.com/notion/05e14247-17c4-4e98-9a13-53828a4e2f13"
  },
+ "ashby:notion:05e1df5d-7488-4770-a4a9-4d6eb3f1ef83": {
+  "company": "notion",
+  "first_seen": "2026-12-11T09:57:19+00:00",
+  "job_id": "05e1df5d-7488-4770-a4a9-4d6eb3f1ef83",
+  "location": "San Francisco, California",
+  "posted_at": "2026-12-10T19:23:32.437+00:00",
+  "source": "ashby",
+  "title": "Staff Accountant",
+  "url": "https://jobs.ashbyhq.com/notion/05e1df5d-7488-4770-a4a9-4d6eb3f1ef83"
+ },
  "ashby:notion:06c2599d-4dd5-4f97-843f-7194b546f042": {
   "company": "notion",
   "first_seen": "2026-11-10T00:01:37+00:00",
@@ -15529,6 +15549,16 @@
   "title": "Software Engineer, Infrastructure Security",
   "url": "https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d"
  },
+ "ashby:notion:6f7c5ae6-9632-4436-8b1c-a1e4c1050633": {
+  "company": "notion",
+  "first_seen": "2026-12-11T09:57:19+00:00",
+  "job_id": "6f7c5ae6-9632-4436-8b1c-a1e4c1050633",
+  "location": "New York, New York",
+  "posted_at": "2026-09-11T18:42:53.570+00:00",
+  "source": "ashby",
+  "title": "Technical Education Specialist",
+  "url": "https://jobs.ashbyhq.com/notion/6f7c5ae6-9632-4436-8b1c-a1e4c1050633"
+ },
  "ashby:notion:7030916f-4277-45db-9fed-644bb3fba059": {
   "company": "notion",
   "first_seen": "2026-11-07T23:23:30+00:00",
@@ -15938,6 +15968,16 @@
   "source": "ashby",
   "title": "Enterprise Solutions Consultant, San Francisco",
   "url": "https://jobs.ashbyhq.com/notion/9ecff4f6-409e-4600-a53d-9016139592ce"
+ },
+ "ashby:notion:9f585733-0e7a-439a-86ee-3a5901e09046": {
+  "company": "notion",
+  "first_seen": "2026-12-11T09:57:19+00:00",
+  "job_id": "9f585733-0e7a-439a-86ee-3a5901e09046",
+  "location": "Singapore",
+  "posted_at": "2026-12-11T00:50:58.546+00:00",
+  "source": "ashby",
+  "title": "Singapore Country Marketing Specialist",
+  "url": "https://jobs.ashbyhq.com/notion/9f585733-0e7a-439a-86ee-3a5901e09046"
  },
  "ashby:notion:9fe70944-f84f-421c-8168-bbf21d4b4ca4": {
   "company": "notion",
@@ -18599,6 +18639,16 @@
   "title": "Integrated Marketing Manager, AI Impact ",
   "url": "https://jobs.ashbyhq.com/openai/1d8596f7-a81f-432f-9828-cfa915726b3f"
  },
+ "ashby:openai:1d8af58f-db81-4d3b-966d-bb5a49282db0": {
+  "company": "openai",
+  "first_seen": "2026-12-11T09:56:50+00:00",
+  "job_id": "1d8af58f-db81-4d3b-966d-bb5a49282db0",
+  "location": "Sydney, Australia",
+  "posted_at": "2026-12-11T00:43:06.092+00:00",
+  "source": "ashby",
+  "title": "Account Associate, Sydney",
+  "url": "https://jobs.ashbyhq.com/openai/1d8af58f-db81-4d3b-966d-bb5a49282db0"
+ },
  "ashby:openai:1da72072-cf6e-4f5c-acbf-d4f2a2a74612": {
   "company": "openai",
   "first_seen": "2026-11-10T16:00:37+00:00",
@@ -18959,16 +19009,6 @@
   "title": "Research Engineer",
   "url": "https://jobs.ashbyhq.com/openai/240d459b-696d-43eb-8497-fab3e56ecd9b"
  },
- "ashby:openai:241154df-ab1a-4dfa-8b18-66e087d1e636": {
-  "company": "openai",
-  "first_seen": "2026-09-12T08:17:57+00:00",
-  "job_id": "241154df-ab1a-4dfa-8b18-66e087d1e636",
-  "location": "San Francisco",
-  "posted_at": "2026-09-12T03:19:39.860+00:00",
-  "source": "ashby",
-  "title": "Engineering Manager, Cooperative Systems ",
-  "url": "https://jobs.ashbyhq.com/openai/241154df-ab1a-4dfa-8b18-66e087d1e636"
- },
  "ashby:openai:2475c6c9-97c1-461b-8c73-0b9ce993860a": {
   "company": "openai",
   "first_seen": "2026-09-29T10:19:22+00:00",
@@ -19158,6 +19198,16 @@
   "source": "ashby",
   "title": "Technical Product Manager, GRC Systems",
   "url": "https://jobs.ashbyhq.com/openai/2893060b-3795-4780-b538-48bb7d52254b"
+ },
+ "ashby:openai:28b365a3-e350-4d19-a273-3a692ea01f2f": {
+  "company": "openai",
+  "first_seen": "2026-12-11T09:56:50+00:00",
+  "job_id": "28b365a3-e350-4d19-a273-3a692ea01f2f",
+  "location": "Singapore",
+  "posted_at": "2026-12-11T02:16:04.543+00:00",
+  "source": "ashby",
+  "title": "Senior Counsel, Employment (APAC)",
+  "url": "https://jobs.ashbyhq.com/openai/28b365a3-e350-4d19-a273-3a692ea01f2f"
  },
  "ashby:openai:28c96920-a412-47c0-88f8-342790d779ff": {
   "company": "openai",
@@ -19728,16 +19778,6 @@
   "source": "ashby",
   "title": "Compensation Operations Analyst",
   "url": "https://jobs.ashbyhq.com/openai/31df540f-4062-46e8-918f-b747a90c7052"
- },
- "ashby:openai:31f7b3d9-eb5f-4e70-98ab-9115dd153993": {
-  "company": "openai",
-  "first_seen": "2026-09-11T22:09:46+00:00",
-  "job_id": "31f7b3d9-eb5f-4e70-98ab-9115dd153993",
-  "location": "San Francisco",
-  "posted_at": "2026-09-11T20:55:29.115+00:00",
-  "source": "ashby",
-  "title": "Lifecycle Marketing Manager, SMB Ads",
-  "url": "https://jobs.ashbyhq.com/openai/31f7b3d9-eb5f-4e70-98ab-9115dd153993"
  },
  "ashby:openai:320f6132-7a72-425e-8045-4fd59f99f31c": {
   "company": "openai",
@@ -22169,6 +22209,16 @@
   "title": "Sales Manager, Startups | New Business UK&I",
   "url": "https://jobs.ashbyhq.com/openai/646bf721-c634-4863-ae3c-35e56701d9e0"
  },
+ "ashby:openai:651b99ff-75d5-4a4b-b58a-335dca20f5e0": {
+  "company": "openai",
+  "first_seen": "2026-12-11T09:56:50+00:00",
+  "job_id": "651b99ff-75d5-4a4b-b58a-335dca20f5e0",
+  "location": "San Francisco",
+  "posted_at": "2026-12-11T01:50:30.253+00:00",
+  "source": "ashby",
+  "title": "Manager, Strategic Enablement Leads",
+  "url": "https://jobs.ashbyhq.com/openai/651b99ff-75d5-4a4b-b58a-335dca20f5e0"
+ },
  "ashby:openai:654f8dde-2ccb-4349-aeb7-40f454f28cce": {
   "company": "openai",
   "first_seen": "2026-11-05T21:50:35+00:00",
@@ -22849,6 +22899,16 @@
   "title": "Deputy General Counsel, Commercial (Marketing)",
   "url": "https://jobs.ashbyhq.com/openai/707590ec-7c76-48c6-9b0e-d0d6c1594d91"
  },
+ "ashby:openai:708121e8-51ac-4a24-a2ff-bd9889ba5486": {
+  "company": "openai",
+  "first_seen": "2026-12-11T09:56:50+00:00",
+  "job_id": "708121e8-51ac-4a24-a2ff-bd9889ba5486",
+  "location": "San Francisco",
+  "posted_at": "2026-09-11T02:51:53.931+00:00",
+  "source": "ashby",
+  "title": "Developer Experience Engineer, Cyber",
+  "url": "https://jobs.ashbyhq.com/openai/708121e8-51ac-4a24-a2ff-bd9889ba5486"
+ },
  "ashby:openai:70aaaafa-fe2f-4409-9a72-c0faf50d7d01": {
   "company": "openai",
   "first_seen": "2026-11-07T23:19:39+00:00",
@@ -22928,6 +22988,26 @@
   "source": "ashby",
   "title": "Account Director, Mid-Market",
   "url": "https://jobs.ashbyhq.com/openai/71f97dd6-63bc-4f86-8c34-dcb71577069a"
+ },
+ "ashby:openai:7200090e-a3fe-49f4-8e02-f2df58d46d1a": {
+  "company": "openai",
+  "first_seen": "2026-12-11T09:56:50+00:00",
+  "job_id": "7200090e-a3fe-49f4-8e02-f2df58d46d1a",
+  "location": "San Francisco",
+  "posted_at": "2026-12-10T21:32:26.963+00:00",
+  "source": "ashby",
+  "title": "B2B Partnerships, Partner Growth",
+  "url": "https://jobs.ashbyhq.com/openai/7200090e-a3fe-49f4-8e02-f2df58d46d1a"
+ },
+ "ashby:openai:722836d1-b1f6-429d-b11f-94138c9aba83": {
+  "company": "openai",
+  "first_seen": "2026-12-11T09:56:50+00:00",
+  "job_id": "722836d1-b1f6-429d-b11f-94138c9aba83",
+  "location": "Sydney, Australia",
+  "posted_at": "2026-12-11T08:52:34.657+00:00",
+  "source": "ashby",
+  "title": "Senior Counsel, Australia & New Zealand",
+  "url": "https://jobs.ashbyhq.com/openai/722836d1-b1f6-429d-b11f-94138c9aba83"
  },
  "ashby:openai:7243bdb7-7f75-4dff-a10f-18bd7296f632": {
   "company": "openai",
@@ -23088,16 +23168,6 @@
   "source": "ashby",
   "title": "Principal Software Engineer, Full Stack \u2014 Codex",
   "url": "https://jobs.ashbyhq.com/openai/74842880-e750-4664-9e2e-83b4c96c5a03"
- },
- "ashby:openai:7495a0fe-be5a-42b4-bded-77870a122776": {
-  "company": "openai",
-  "first_seen": "2026-09-12T02:35:42+00:00",
-  "job_id": "7495a0fe-be5a-42b4-bded-77870a122776",
-  "location": "San Francisco",
-  "posted_at": "2026-09-12T01:14:45.297+00:00",
-  "source": "ashby",
-  "title": "Legal Program Manager (Regulatory Compliance)",
-  "url": "https://jobs.ashbyhq.com/openai/7495a0fe-be5a-42b4-bded-77870a122776"
  },
  "ashby:openai:74b9aa04-0b9d-459a-9e2d-0e43fae67a79": {
   "company": "openai",
@@ -23619,16 +23689,6 @@
   "title": "Data Scientist, B2B Demand Generation, Growth & Measurement",
   "url": "https://jobs.ashbyhq.com/openai/7f299784-2c75-4d73-99e5-1e5043ec7b48"
  },
- "ashby:openai:7f4c5eef-37f9-4454-a1fb-ef1e66b075d9": {
-  "company": "openai",
-  "first_seen": "2026-09-11T22:09:46+00:00",
-  "job_id": "7f4c5eef-37f9-4454-a1fb-ef1e66b075d9",
-  "location": "Seattle",
-  "posted_at": "2026-09-11T20:56:13.406+00:00",
-  "source": "ashby",
-  "title": "Forward Deployed Engineer (FDE) - Seattle",
-  "url": "https://jobs.ashbyhq.com/openai/7f4c5eef-37f9-4454-a1fb-ef1e66b075d9"
- },
  "ashby:openai:7f76be3a-38d0-4ff4-b997-9f1672e78bc0": {
   "company": "openai",
   "first_seen": "2026-09-18T18:48:17+00:00",
@@ -23959,6 +24019,16 @@
   "title": "Host Systems Software Engineer",
   "url": "https://jobs.ashbyhq.com/openai/87e5f8c3-3337-480a-9db2-e4cef5db909b"
  },
+ "ashby:openai:87e74756-24cf-44c7-b850-cebc6c6022ea": {
+  "company": "openai",
+  "first_seen": "2026-12-11T09:56:50+00:00",
+  "job_id": "87e74756-24cf-44c7-b850-cebc6c6022ea",
+  "location": "San Francisco",
+  "posted_at": "2026-12-10T19:08:11.238+00:00",
+  "source": "ashby",
+  "title": "Marketing Coordinator, TBPN",
+  "url": "https://jobs.ashbyhq.com/openai/87e74756-24cf-44c7-b850-cebc6c6022ea"
+ },
  "ashby:openai:87ef8476-e930-47ed-abc2-a1bedcc074fb": {
   "company": "openai",
   "first_seen": "2026-09-30T23:23:40+00:00",
@@ -23978,6 +24048,16 @@
   "source": "ashby",
   "title": "Account Associate - Austin",
   "url": "https://jobs.ashbyhq.com/openai/87f5a624-fc66-4bc0-91f5-9cc51acc7829"
+ },
+ "ashby:openai:87ff0e5a-efd2-41a6-bf23-775c87730a6c": {
+  "company": "openai",
+  "first_seen": "2026-12-11T09:56:50+00:00",
+  "job_id": "87ff0e5a-efd2-41a6-bf23-775c87730a6c",
+  "location": "Singapore",
+  "posted_at": "2026-12-11T01:17:14.473+00:00",
+  "source": "ashby",
+  "title": "Account Director, Large Enterprise (Malaysia)",
+  "url": "https://jobs.ashbyhq.com/openai/87ff0e5a-efd2-41a6-bf23-775c87730a6c"
  },
  "ashby:openai:88164d12-c8ed-4b62-ae26-dcb6f1cc8482": {
   "company": "openai",
@@ -24609,16 +24689,6 @@
   "title": "Researcher, Alignment",
   "url": "https://jobs.ashbyhq.com/openai/941bad28-7abe-43c7-b20a-2bc7e5b3c6e8"
  },
- "ashby:openai:9471b38b-f65c-4a01-9626-bd33fca90f1d": {
-  "company": "openai",
-  "first_seen": "2026-09-12T02:35:42+00:00",
-  "job_id": "9471b38b-f65c-4a01-9626-bd33fca90f1d",
-  "location": "New York City",
-  "posted_at": "2026-09-11T22:49:03.226+00:00",
-  "source": "ashby",
-  "title": "Forward Deployed Engineer (FDE) - NYC",
-  "url": "https://jobs.ashbyhq.com/openai/9471b38b-f65c-4a01-9626-bd33fca90f1d"
- },
  "ashby:openai:94d44e8c-987f-4350-bb13-5a855be957db": {
   "company": "openai",
   "first_seen": "2026-11-07T04:03:51+00:00",
@@ -24708,16 +24778,6 @@
   "source": "ashby",
   "title": "Software Engineer, HSM Infrastructure Security, Consumer Devices",
   "url": "https://jobs.ashbyhq.com/openai/96475a30-5aa1-4c56-802d-fe8a54c9cbd9"
- },
- "ashby:openai:967f94aa-1706-4dba-ac89-bfbc2c38b688": {
-  "company": "openai",
-  "first_seen": "2026-09-11T22:09:46+00:00",
-  "job_id": "967f94aa-1706-4dba-ac89-bfbc2c38b688",
-  "location": "San Francisco",
-  "posted_at": "2026-09-11T20:56:10.864+00:00",
-  "source": "ashby",
-  "title": "Forward Deployed Engineer (FDE) - SF",
-  "url": "https://jobs.ashbyhq.com/openai/967f94aa-1706-4dba-ac89-bfbc2c38b688"
  },
  "ashby:openai:96de8acb-556e-451b-bc84-7124bb4b0a20": {
   "company": "openai",
@@ -25089,6 +25149,16 @@
   "title": "Client Partner, Ads Solutions \u2013 Scaled",
   "url": "https://jobs.ashbyhq.com/openai/9b2ea00e-f5ef-4542-b4cf-9f85a2930a1f"
  },
+ "ashby:openai:9b921356-80ea-4513-a6ff-0227fec5f5b3": {
+  "company": "openai",
+  "first_seen": "2026-12-11T09:56:50+00:00",
+  "job_id": "9b921356-80ea-4513-a6ff-0227fec5f5b3",
+  "location": "Singapore",
+  "posted_at": "2026-12-11T01:17:31.741+00:00",
+  "source": "ashby",
+  "title": "Account Director, Large Enterprise (Vietnam)",
+  "url": "https://jobs.ashbyhq.com/openai/9b921356-80ea-4513-a6ff-0227fec5f5b3"
+ },
  "ashby:openai:9c1aa1f3-b4d0-48fa-814b-37d36ad0ad2e": {
   "company": "openai",
   "first_seen": "2026-11-06T04:39:18+00:00",
@@ -25178,16 +25248,6 @@
   "source": "ashby",
   "title": "Rack Power Engineer",
   "url": "https://jobs.ashbyhq.com/openai/9d56b6fe-880a-47e8-a5ea-42fc8a1a8edc"
- },
- "ashby:openai:9d9d9fba-e955-4c4d-8e6f-e7fc80d7a919": {
-  "company": "openai",
-  "first_seen": "2026-09-11T22:09:46+00:00",
-  "job_id": "9d9d9fba-e955-4c4d-8e6f-e7fc80d7a919",
-  "location": "San Francisco",
-  "posted_at": "2026-09-11T20:39:50.417+00:00",
-  "source": "ashby",
-  "title": "Audience & Content Growth Lead, SMB Ads",
-  "url": "https://jobs.ashbyhq.com/openai/9d9d9fba-e955-4c4d-8e6f-e7fc80d7a919"
  },
  "ashby:openai:9ddb1bd1-3ee0-4350-88f7-3710057b8c93": {
   "company": "openai",
@@ -25959,6 +26019,16 @@
   "title": "APAC Vendor Lead, Ads - Sydney",
   "url": "https://jobs.ashbyhq.com/openai/ae41d47e-6ae7-4640-bc65-fffbee359afc"
  },
+ "ashby:openai:ae81cdc5-29dc-4dce-ba23-6cd112fc2008": {
+  "company": "openai",
+  "first_seen": "2026-12-11T09:56:50+00:00",
+  "job_id": "ae81cdc5-29dc-4dce-ba23-6cd112fc2008",
+  "location": "Singapore",
+  "posted_at": "2026-12-11T01:17:22.952+00:00",
+  "source": "ashby",
+  "title": "Account Director, Large Enterprise (Indonesia)",
+  "url": "https://jobs.ashbyhq.com/openai/ae81cdc5-29dc-4dce-ba23-6cd112fc2008"
+ },
  "ashby:openai:aeac2b78-1f4a-4dfe-b88f-25fc8adf5bb3": {
   "company": "openai",
   "first_seen": "2026-11-07T23:19:39+00:00",
@@ -26209,16 +26279,6 @@
   "title": "Community Engagement Lead, Texas",
   "url": "https://jobs.ashbyhq.com/openai/b5a6e300-5f33-4ac8-9fb3-11578e5cdd14"
  },
- "ashby:openai:b60d3040-38e4-4abe-8af8-881286b10d50": {
-  "company": "openai",
-  "first_seen": "2026-09-12T08:17:57+00:00",
-  "job_id": "b60d3040-38e4-4abe-8af8-881286b10d50",
-  "location": "San Francisco",
-  "posted_at": "2026-09-12T03:21:15.873+00:00",
-  "source": "ashby",
-  "title": "Researcher, Safety Training, National Security",
-  "url": "https://jobs.ashbyhq.com/openai/b60d3040-38e4-4abe-8af8-881286b10d50"
- },
  "ashby:openai:b65bed61-32f9-470a-a857-51efc4c2cf40": {
   "company": "openai",
   "first_seen": "2026-12-04T20:11:47+00:00",
@@ -26268,6 +26328,16 @@
   "source": "ashby",
   "title": "AI Partner Director",
   "url": "https://jobs.ashbyhq.com/openai/b6736e0a-db0b-428f-ad14-448353a92243"
+ },
+ "ashby:openai:b6a86e39-8059-4ccf-8d33-1bf5bd92fa86": {
+  "company": "openai",
+  "first_seen": "2026-12-11T09:56:50+00:00",
+  "job_id": "b6a86e39-8059-4ccf-8d33-1bf5bd92fa86",
+  "location": "New York City",
+  "posted_at": "2026-09-11T01:36:02.480+00:00",
+  "source": "ashby",
+  "title": "Software Engineer, API Frontiers",
+  "url": "https://jobs.ashbyhq.com/openai/b6a86e39-8059-4ccf-8d33-1bf5bd92fa86"
  },
  "ashby:openai:b6e0d9c6-a5ad-4d27-ad67-fde760e277b6": {
   "company": "openai",
@@ -26608,16 +26678,6 @@
   "source": "ashby",
   "title": "Data Scientist, Preparedness",
   "url": "https://jobs.ashbyhq.com/openai/bd1ac97f-20f9-4727-9f92-7064035a416f"
- },
- "ashby:openai:bd2b8228-bb0f-42e0-94bd-c853cdd56140": {
-  "company": "openai",
-  "first_seen": "2026-09-12T02:35:42+00:00",
-  "job_id": "bd2b8228-bb0f-42e0-94bd-c853cdd56140",
-  "location": "San Francisco",
-  "posted_at": "2026-09-11T23:38:19.412+00:00",
-  "source": "ashby",
-  "title": "Research Engineer, AI for Chip Design",
-  "url": "https://jobs.ashbyhq.com/openai/bd2b8228-bb0f-42e0-94bd-c853cdd56140"
  },
  "ashby:openai:bd4cdb4e-ecd7-45d6-8cab-0e9fa155104e": {
   "company": "openai",
@@ -28069,6 +28129,16 @@
   "title": "Applied AI Engineer, Startups (Codex)",
   "url": "https://jobs.ashbyhq.com/openai/d801f26e-951e-452c-9924-9449b55edc5a"
  },
+ "ashby:openai:d85faf51-0cdc-4538-8664-c0d215788b8c": {
+  "company": "openai",
+  "first_seen": "2026-12-11T09:56:50+00:00",
+  "job_id": "d85faf51-0cdc-4538-8664-c0d215788b8c",
+  "location": "Singapore",
+  "posted_at": "2026-12-11T01:17:24.715+00:00",
+  "source": "ashby",
+  "title": "Account Director, Large Enterprise (Philippines)",
+  "url": "https://jobs.ashbyhq.com/openai/d85faf51-0cdc-4538-8664-c0d215788b8c"
+ },
  "ashby:openai:d8794980-1d3f-4d82-8b48-811449b6c492": {
   "company": "openai",
   "first_seen": "2026-11-07T23:19:39+00:00",
@@ -28198,6 +28268,16 @@
   "source": "ashby",
   "title": "Research Lead, Jailbreak Robustness",
   "url": "https://jobs.ashbyhq.com/openai/dab4b0b9-4405-462a-950e-d125746198d6"
+ },
+ "ashby:openai:db1aa8c9-0d5a-4584-9b14-29532c5d39d1": {
+  "company": "openai",
+  "first_seen": "2026-12-11T09:56:50+00:00",
+  "job_id": "db1aa8c9-0d5a-4584-9b14-29532c5d39d1",
+  "location": "San Francisco",
+  "posted_at": "2026-12-11T01:52:50.686+00:00",
+  "source": "ashby",
+  "title": "Strategic Enablement Lead",
+  "url": "https://jobs.ashbyhq.com/openai/db1aa8c9-0d5a-4584-9b14-29532c5d39d1"
  },
  "ashby:openai:db31bc85-f5ea-4703-ab78-46fcd67ac3a1": {
   "company": "openai",
@@ -28588,16 +28668,6 @@
   "source": "ashby",
   "title": "AI Deployment Manager (Korean Speaking)",
   "url": "https://jobs.ashbyhq.com/openai/e25b1543-679a-4577-ad37-6205c529d759"
- },
- "ashby:openai:e36955a7-403d-41e4-b54e-37edc7039173": {
-  "company": "openai",
-  "first_seen": "2026-09-11T22:09:46+00:00",
-  "job_id": "e36955a7-403d-41e4-b54e-37edc7039173",
-  "location": "San Francisco",
-  "posted_at": "2026-09-11T20:43:53.326+00:00",
-  "source": "ashby",
-  "title": "Scaled Programs Lead, SMB Ads",
-  "url": "https://jobs.ashbyhq.com/openai/e36955a7-403d-41e4-b54e-37edc7039173"
  },
  "ashby:openai:e3f811af-474c-45dd-8563-ba9877e78046": {
   "company": "openai",
@@ -29459,16 +29529,6 @@
   "title": "Software Engineer, Youth Well-Being",
   "url": "https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f"
  },
- "ashby:openai:f4f7dc99-74ce-46e5-a42b-6f173b5e6234": {
-  "company": "openai",
-  "first_seen": "2026-09-12T02:35:42+00:00",
-  "job_id": "f4f7dc99-74ce-46e5-a42b-6f173b5e6234",
-  "location": "S\u00e3o Paulo",
-  "posted_at": "2026-09-12T00:20:20.838+00:00",
-  "source": "ashby",
-  "title": "B2B Communications Manager, LATAM",
-  "url": "https://jobs.ashbyhq.com/openai/f4f7dc99-74ce-46e5-a42b-6f173b5e6234"
- },
  "ashby:openai:f51f750f-a737-4441-8f96-30133a2a8049": {
   "company": "openai",
   "first_seen": "2026-11-07T23:19:39+00:00",
@@ -29749,16 +29809,6 @@
   "title": "Account Associate - Austin",
   "url": "https://jobs.ashbyhq.com/openai/fa49d49e-0a9b-4927-898e-2e3faa6be981"
  },
- "ashby:openai:fa5114ae-c6ff-4bbd-9e21-5dcfafd032f7": {
-  "company": "openai",
-  "first_seen": "2026-09-11T22:09:46+00:00",
-  "job_id": "fa5114ae-c6ff-4bbd-9e21-5dcfafd032f7",
-  "location": "San Francisco",
-  "posted_at": "2026-09-11T21:00:45.739+00:00",
-  "source": "ashby",
-  "title": "Lead, Ads Prospecting & Customer Intelligence",
-  "url": "https://jobs.ashbyhq.com/openai/fa5114ae-c6ff-4bbd-9e21-5dcfafd032f7"
- },
  "ashby:openai:faaf4418-8fea-4781-95b7-8cfc40f8c818": {
   "company": "openai",
   "first_seen": "2026-11-25T03:17:11+00:00",
@@ -29988,16 +30038,6 @@
   "source": "ashby",
   "title": "Senior Site Reliability Engineer",
   "url": "https://jobs.ashbyhq.com/pinecone/2b5fb4bf-8f55-4ee9-b2ba-f916ec1411e3"
- },
- "ashby:pinecone:2cf3b58f-a912-497f-9bfe-84144c4a1e3d": {
-  "company": "pinecone",
-  "first_seen": "2026-09-11T22:14:14+00:00",
-  "job_id": "2cf3b58f-a912-497f-9bfe-84144c4a1e3d",
-  "location": "New York City",
-  "posted_at": "2026-09-11T20:52:20.104+00:00",
-  "source": "ashby",
-  "title": "Associate Field Engineer",
-  "url": "https://jobs.ashbyhq.com/pinecone/2cf3b58f-a912-497f-9bfe-84144c4a1e3d"
  },
  "ashby:pinecone:4433b308-1ff4-4b5f-9184-810e5d9844f6": {
   "company": "pinecone",
@@ -30308,16 +30348,6 @@
   "source": "ashby",
   "title": "Staff Web Designer ",
   "url": "https://jobs.ashbyhq.com/ramp/0f820e50-5036-4f16-afb3-e944e524242d"
- },
- "ashby:ramp:100c09be-f179-406f-893e-8a212f32c642": {
-  "company": "ramp",
-  "first_seen": "2026-09-11T22:13:51+00:00",
-  "job_id": "100c09be-f179-406f-893e-8a212f32c642",
-  "location": "Remote (US)",
-  "posted_at": "2026-09-11T20:36:34.947+00:00",
-  "source": "ashby",
-  "title": "Technical Consultant, Commercial",
-  "url": "https://jobs.ashbyhq.com/ramp/100c09be-f179-406f-893e-8a212f32c642"
  },
  "ashby:ramp:13fe8467-b624-4f30-8aad-af441dfb1797": {
   "company": "ramp",
@@ -31889,16 +31919,6 @@
   "title": "Applied Scientist Intern",
   "url": "https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956"
  },
- "ashby:ramp:b3b0875d-cbf2-41ed-bda3-2714c82c4b57": {
-  "company": "ramp",
-  "first_seen": "2026-09-11T22:13:51+00:00",
-  "job_id": "b3b0875d-cbf2-41ed-bda3-2714c82c4b57",
-  "location": "New York, NY (HQ)",
-  "posted_at": "2026-09-11T19:18:21.372+00:00",
-  "source": "ashby",
-  "title": "Systems Engineer, Corporate Security",
-  "url": "https://jobs.ashbyhq.com/ramp/b3b0875d-cbf2-41ed-bda3-2714c82c4b57"
- },
  "ashby:ramp:b4366e7a-d1e7-498b-8630-4dfea67caca0": {
   "company": "ramp",
   "first_seen": "2026-10-16T22:28:41+00:00",
@@ -32789,6 +32809,16 @@
   "title": "Software Engineer, Network Infrastructure",
   "url": "https://jobs.ashbyhq.com/render/88cb74a4-bc28-40b1-b792-d3041e3e17d3"
  },
+ "ashby:render:8d427a84-2bf7-43cc-aec0-7765a70af46f": {
+  "company": "render",
+  "first_seen": "2026-12-11T09:57:20+00:00",
+  "job_id": "8d427a84-2bf7-43cc-aec0-7765a70af46f",
+  "location": "SF or Remote (US/Canada)",
+  "posted_at": "2026-12-10T20:29:55.645+00:00",
+  "source": "ashby",
+  "title": "Senior Director of Engineering, Runtime",
+  "url": "https://jobs.ashbyhq.com/render/8d427a84-2bf7-43cc-aec0-7765a70af46f"
+ },
  "ashby:render:8f22a06f-9ea3-4c71-a52a-e0ea2282769f": {
   "company": "render",
   "first_seen": "2026-09-22T22:41:59+00:00",
@@ -32878,16 +32908,6 @@
   "source": "ashby",
   "title": "Valkey Product Engineer",
   "url": "https://jobs.ashbyhq.com/render/b011a0c1-eed8-4afd-ab8b-3b4f974df199"
- },
- "ashby:render:b29de212-fcca-4b5d-8640-a165b23d5d6c": {
-  "company": "render",
-  "first_seen": "2026-09-11T22:13:51+00:00",
-  "job_id": "b29de212-fcca-4b5d-8640-a165b23d5d6c",
-  "location": "SF or Remote (US/Canada)",
-  "posted_at": "2026-09-11T21:01:32.271+00:00",
-  "source": "ashby",
-  "title": "Forward Deployed Engineer",
-  "url": "https://jobs.ashbyhq.com/render/b29de212-fcca-4b5d-8640-a165b23d5d6c"
  },
  "ashby:render:b847e042-6be5-4f8b-b36e-fe6a462cbb63": {
   "company": "render",
@@ -38289,6 +38309,16 @@
   "title": "Senior Manager, FP&A",
   "url": "https://jobs.ashbyhq.com/tekion/4949a66d-a1cb-4b13-8ba0-5f8d64bf72cd"
  },
+ "ashby:tekion:4a07b528-b1c0-4668-ab76-81c02f9cb8bb": {
+  "company": "tekion",
+  "first_seen": "2026-12-11T09:57:22+00:00",
+  "job_id": "4a07b528-b1c0-4668-ab76-81c02f9cb8bb",
+  "location": "Bangalore HQ",
+  "posted_at": "2026-09-11T06:28:51.320+00:00",
+  "source": "ashby",
+  "title": "Staff Software Engineer - Backend ",
+  "url": "https://jobs.ashbyhq.com/Tekion/4a07b528-b1c0-4668-ab76-81c02f9cb8bb"
+ },
  "ashby:tekion:4a4c5f02-59d8-4187-bc21-3cec6c10fcbd": {
   "company": "tekion",
   "first_seen": "2026-10-06T04:21:10+00:00",
@@ -38749,6 +38779,16 @@
   "title": "Lead Product Manager",
   "url": "https://jobs.ashbyhq.com/tekion/a2a6409f-398c-4820-a77d-d6e88d16a292"
  },
+ "ashby:tekion:a33d54f8-6f48-4158-b8ae-9da634830ebe": {
+  "company": "tekion",
+  "first_seen": "2026-12-11T09:57:22+00:00",
+  "job_id": "a33d54f8-6f48-4158-b8ae-9da634830ebe",
+  "location": "Bangalore HQ",
+  "posted_at": "2026-09-11T09:13:07.156+00:00",
+  "source": "ashby",
+  "title": "Cloud Finops Analyst II",
+  "url": "https://jobs.ashbyhq.com/Tekion/a33d54f8-6f48-4158-b8ae-9da634830ebe"
+ },
  "ashby:tekion:a61a5a47-7d7f-4e3e-9351-bac1d1a2f86d": {
   "company": "tekion",
   "first_seen": "2026-11-19T12:23:45+00:00",
@@ -38798,6 +38838,16 @@
   "source": "ashby",
   "title": "Lead/Staff Salesforce Engineer",
   "url": "https://jobs.ashbyhq.com/Tekion/ac934bd2-5345-404a-8fbb-86026f2b008f"
+ },
+ "ashby:tekion:ac9df717-195f-4d31-acc1-b26047e6e6d1": {
+  "company": "tekion",
+  "first_seen": "2026-12-11T09:57:22+00:00",
+  "job_id": "ac9df717-195f-4d31-acc1-b26047e6e6d1",
+  "location": "Bangalore HQ",
+  "posted_at": "2026-12-11T05:33:47.299+00:00",
+  "source": "ashby",
+  "title": "India - Default Template",
+  "url": "https://jobs.ashbyhq.com/Tekion/ac9df717-195f-4d31-acc1-b26047e6e6d1"
  },
  "ashby:tekion:ad70c744-f380-487d-bf42-f4cc3525a49a": {
   "company": "tekion",
@@ -39078,16 +39128,6 @@
   "source": "ashby",
   "title": "Customer Value Manager (SMB)",
   "url": "https://jobs.ashbyhq.com/Tekion/ebcf03c1-be80-4e27-85e5-d99fdf7cc870"
- },
- "ashby:tekion:ed30b2e5-acc3-4ed0-b194-da6247dd49cf": {
-  "company": "tekion",
-  "first_seen": "2026-09-11T22:13:55+00:00",
-  "job_id": "ed30b2e5-acc3-4ed0-b194-da6247dd49cf",
-  "location": "Virtual - United States",
-  "posted_at": "2026-09-11T20:24:16.745+00:00",
-  "source": "ashby",
-  "title": "Senior Manager, Managed Programs",
-  "url": "https://jobs.ashbyhq.com/tekion/ed30b2e5-acc3-4ed0-b194-da6247dd49cf"
  },
  "ashby:tekion:ede115c3-5920-4d76-90a5-b4ba60624f55": {
   "company": "tekion",
@@ -39938,6 +39978,16 @@
   "source": "ashby",
   "title": "Senior Developer Success Engineer - West",
   "url": "https://jobs.ashbyhq.com/temporal/915faccb-5bf1-4a1c-9a2d-ccad28fd48f7"
+ },
+ "ashby:temporal:91660191-6142-4910-82f0-3ec16dc40519": {
+  "company": "temporal",
+  "first_seen": "2026-12-11T09:57:41+00:00",
+  "job_id": "91660191-6142-4910-82f0-3ec16dc40519",
+  "location": "United States (Remote)",
+  "posted_at": "2026-12-10T22:59:24.956+00:00",
+  "source": "ashby",
+  "title": "Software Engineer II, SDK (Language Runtime)",
+  "url": "https://jobs.ashbyhq.com/temporal/91660191-6142-4910-82f0-3ec16dc40519"
  },
  "ashby:temporal:978b20a4-328f-485c-a61d-a812057cdbb2": {
   "company": "temporal",
@@ -41358,16 +41408,6 @@
   "source": "ashby",
   "title": "Engineering Manager, Customer Trust - Canada",
   "url": "https://jobs.ashbyhq.com/vanta/ee1f63bd-c72e-4e71-9011-b9b4560dbfe7"
- },
- "ashby:vanta:ef741fff-829e-4a9b-bca3-932f414db957": {
-  "company": "vanta",
-  "first_seen": "2026-09-11T22:13:53+00:00",
-  "job_id": "ef741fff-829e-4a9b-bca3-932f414db957",
-  "location": "Remote U.S.",
-  "posted_at": "2026-09-11T19:30:34.181+00:00",
-  "source": "ashby",
-  "title": "Enterprise Account Executive, West",
-  "url": "https://jobs.ashbyhq.com/vanta/ef741fff-829e-4a9b-bca3-932f414db957"
  },
  "ashby:vanta:f19964fc-3df1-4ffd-bac2-0deedb1266a2": {
   "company": "vanta",
@@ -43839,16 +43879,6 @@
   "title": "Director, Key Accounts Sales",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/7871086003"
  },
- "greenhouse:affirm:7906337003": {
-  "company": "affirm",
-  "first_seen": "2026-09-11T22:13:24+00:00",
-  "job_id": "7906337003",
-  "location": "Remote US",
-  "posted_at": "2026-09-11T15:31:46-04:00",
-  "source": "greenhouse",
-  "title": "Senior Software Engineer, Backend (Loan Origination and Reporting)",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7906337003"
- },
  "greenhouse:affirm:7906836003": {
   "company": "affirm",
   "first_seen": "2026-12-02T13:26:56+00:00",
@@ -43979,16 +44009,6 @@
   "title": "Senior Software Engineer, Fullstack (App Experience)",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/7981725003"
  },
- "greenhouse:affirm:7982371003": {
-  "company": "affirm",
-  "first_seen": "2026-09-11T22:13:24+00:00",
-  "job_id": "7982371003",
-  "location": "San Francisco, California, United States",
-  "posted_at": "2026-09-11T15:13:15-04:00",
-  "source": "greenhouse",
-  "title": "Workplace Specialist II",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7982371003"
- },
  "greenhouse:affirm:7984425003": {
   "company": "affirm",
   "first_seen": "2026-09-13T18:32:23+00:00",
@@ -43998,16 +44018,6 @@
   "source": "greenhouse",
   "title": "Copywriter II",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/7984425003"
- },
- "greenhouse:affirm:7984707003": {
-  "company": "affirm",
-  "first_seen": "2026-09-11T22:13:24+00:00",
-  "job_id": "7984707003",
-  "location": "Remote US",
-  "posted_at": "2026-09-11T16:54:48-04:00",
-  "source": "greenhouse",
-  "title": "Engineering Onboarding Manager",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7984707003"
  },
  "greenhouse:affirm:7985860003": {
   "company": "affirm",
@@ -44028,16 +44038,6 @@
   "source": "greenhouse",
   "title": "Software Engineer II, Backend (Identity Decisioning)",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/7985862003"
- },
- "greenhouse:affirm:7985907003": {
-  "company": "affirm",
-  "first_seen": "2026-09-11T22:13:24+00:00",
-  "job_id": "7985907003",
-  "location": "Remote Canada",
-  "posted_at": "2026-09-11T17:47:40-04:00",
-  "source": "greenhouse",
-  "title": "Software Engineer I, Frontend (Upfunnel)",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7985907003"
  },
  "greenhouse:affirm:7989061003": {
   "company": "affirm",
@@ -47119,6 +47119,16 @@
   "title": "Recruiter, GTM",
   "url": "https://job-boards.greenhouse.io/algolia/jobs/6251931004"
  },
+ "greenhouse:algolia:6275590004": {
+  "company": "algolia",
+  "first_seen": "2026-12-11T09:57:29+00:00",
+  "job_id": "6275590004",
+  "location": "Remote - Germany",
+  "posted_at": "2026-12-10T14:12:40-05:00",
+  "source": "greenhouse",
+  "title": "Enterprise Account Executive, DACH",
+  "url": "https://job-boards.greenhouse.io/algolia/jobs/6275590004"
+ },
  "greenhouse:algolia:6276066004": {
   "company": "algolia",
   "first_seen": "2026-12-02T13:27:21+00:00",
@@ -47129,6 +47139,36 @@
   "title": "Director, Customer Solutions",
   "url": "https://job-boards.greenhouse.io/algolia/jobs/6276066004"
  },
+ "greenhouse:algolia:6277541004": {
+  "company": "algolia",
+  "first_seen": "2026-12-11T09:57:29+00:00",
+  "job_id": "6277541004",
+  "location": "New York, New York",
+  "posted_at": "2026-12-10T16:21:51-05:00",
+  "source": "greenhouse",
+  "title": "Senior Web Copywriter",
+  "url": "https://job-boards.greenhouse.io/algolia/jobs/6277541004"
+ },
+ "greenhouse:algolia:6288718004": {
+  "company": "algolia",
+  "first_seen": "2026-12-11T09:57:29+00:00",
+  "job_id": "6288718004",
+  "location": "Remote - France",
+  "posted_at": "2026-12-10T14:15:11-05:00",
+  "source": "greenhouse",
+  "title": "Enterprise Account Executive, DACH",
+  "url": "https://job-boards.greenhouse.io/algolia/jobs/6288718004"
+ },
+ "greenhouse:algolia:6288719004": {
+  "company": "algolia",
+  "first_seen": "2026-12-11T09:57:29+00:00",
+  "job_id": "6288719004",
+  "location": "Remote - United Kingdom",
+  "posted_at": "2026-12-10T14:18:04-05:00",
+  "source": "greenhouse",
+  "title": "Enterprise Account Executive, DACH",
+  "url": "https://job-boards.greenhouse.io/algolia/jobs/6288719004"
+ },
  "greenhouse:amplitude:8797827002": {
   "company": "amplitude",
   "first_seen": "2026-09-14T17:28:22+00:00",
@@ -47138,16 +47178,6 @@
   "source": "greenhouse",
   "title": "Workplace Lead",
   "url": "https://job-boards.greenhouse.io/amplitude/jobs/8797827002"
- },
- "greenhouse:amplitude:8802239002": {
-  "company": "amplitude",
-  "first_seen": "2026-09-11T22:13:34+00:00",
-  "job_id": "8802239002",
-  "location": "San Francisco, CA",
-  "posted_at": "2026-09-11T15:17:53-04:00",
-  "source": "greenhouse",
-  "title": "Full-Stack Senior Software Engineer",
-  "url": "https://job-boards.greenhouse.io/amplitude/jobs/8802239002"
  },
  "greenhouse:amplitude:8806470002": {
   "company": "amplitude",
@@ -47828,16 +47858,6 @@
   "source": "greenhouse",
   "title": "Corporate Account Executive, DACH",
   "url": "https://www.asana.com/jobs/apply/8163416?gh_jid=8163416"
- },
- "greenhouse:asana:8164553": {
-  "company": "asana",
-  "first_seen": "2026-09-12T02:39:10+00:00",
-  "job_id": "8164553",
-  "location": "San Francisco",
-  "posted_at": "2026-09-11T18:27:29-04:00",
-  "source": "greenhouse",
-  "title": "Head of Marketing Operations",
-  "url": "https://www.asana.com/jobs/apply/8164553?gh_jid=8164553"
  },
  "greenhouse:asana:8165477": {
   "company": "asana",
@@ -49038,6 +49058,36 @@
   "source": "greenhouse",
   "title": "Nonprofit Account Executive",
   "url": "https://www.asana.com/jobs/apply/8442430?gh_jid=8442430"
+ },
+ "greenhouse:asana:8443370": {
+  "company": "asana",
+  "first_seen": "2026-12-11T09:57:03+00:00",
+  "job_id": "8443370",
+  "location": "Vancouver, BC",
+  "posted_at": "2026-12-10T15:24:51-05:00",
+  "source": "greenhouse",
+  "title": "Software Engineer Intern",
+  "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370"
+ },
+ "greenhouse:asana:8443383": {
+  "company": "asana",
+  "first_seen": "2026-12-11T09:57:03+00:00",
+  "job_id": "8443383",
+  "location": "Warsaw",
+  "posted_at": "2026-12-10T15:24:47-05:00",
+  "source": "greenhouse",
+  "title": "Software Engineer Intern",
+  "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383"
+ },
+ "greenhouse:asana:8443434": {
+  "company": "asana",
+  "first_seen": "2026-12-11T09:57:03+00:00",
+  "job_id": "8443434",
+  "location": "Reykjav\u00edk",
+  "posted_at": "2026-12-10T15:24:41-05:00",
+  "source": "greenhouse",
+  "title": "Software Engineer Intern",
+  "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434"
  },
  "greenhouse:asana:8444096": {
   "company": "asana",
@@ -51649,16 +51699,6 @@
   "title": "Principal Oracle Supply Chain Lead",
   "url": "https://boards.greenhouse.io/cloudflare/jobs/8157770?gh_jid=8157770"
  },
- "greenhouse:cloudflare:8157997": {
-  "company": "cloudflare",
-  "first_seen": "2026-09-11T22:13:36+00:00",
-  "job_id": "8157997",
-  "location": "Hybrid",
-  "posted_at": "2026-09-11T15:44:49-04:00",
-  "source": "greenhouse",
-  "title": "IAM Security Engineer",
-  "url": "https://boards.greenhouse.io/cloudflare/jobs/8157997?gh_jid=8157997"
- },
  "greenhouse:cloudflare:8158016": {
   "company": "cloudflare",
   "first_seen": "2026-12-04T20:12:15+00:00",
@@ -51929,26 +51969,6 @@
   "title": "Senior Forward Deployed Engineer",
   "url": "https://boards.greenhouse.io/cloudflare/jobs/8173707?gh_jid=8173707"
  },
- "greenhouse:cloudflare:8173954": {
-  "company": "cloudflare",
-  "first_seen": "2026-09-11T22:13:36+00:00",
-  "job_id": "8173954",
-  "location": "Hybrid",
-  "posted_at": "2026-09-11T15:30:11-04:00",
-  "source": "greenhouse",
-  "title": "Senior Product Manager, Email Security",
-  "url": "https://boards.greenhouse.io/cloudflare/jobs/8173954?gh_jid=8173954"
- },
- "greenhouse:cloudflare:8173956": {
-  "company": "cloudflare",
-  "first_seen": "2026-09-11T22:13:36+00:00",
-  "job_id": "8173956",
-  "location": "Distributed",
-  "posted_at": "2026-09-11T15:23:51-04:00",
-  "source": "greenhouse",
-  "title": "Principal Partner Engineer",
-  "url": "https://boards.greenhouse.io/cloudflare/jobs/8173956?gh_jid=8173956"
- },
  "greenhouse:cloudflare:8174207": {
   "company": "cloudflare",
   "first_seen": "2026-12-03T17:43:16+00:00",
@@ -52199,16 +52219,6 @@
   "title": "Principal Customer Engineer -Majors, France",
   "url": "https://boards.greenhouse.io/cloudflare/jobs/8188337?gh_jid=8188337"
  },
- "greenhouse:cloudflare:8188498": {
-  "company": "cloudflare",
-  "first_seen": "2026-09-11T22:13:36+00:00",
-  "job_id": "8188498",
-  "location": "Hybrid",
-  "posted_at": "2026-09-11T17:47:29-04:00",
-  "source": "greenhouse",
-  "title": "Customer Solution Strategy Lead",
-  "url": "https://boards.greenhouse.io/cloudflare/jobs/8188498?gh_jid=8188498"
- },
  "greenhouse:cloudflare:8188899": {
   "company": "cloudflare",
   "first_seen": "2026-09-17T16:05:57+00:00",
@@ -52218,6 +52228,16 @@
   "source": "greenhouse",
   "title": "Software Engineer, CDN Configuration Group",
   "url": "https://boards.greenhouse.io/cloudflare/jobs/8188899?gh_jid=8188899"
+ },
+ "greenhouse:cloudflare:8189858": {
+  "company": "cloudflare",
+  "first_seen": "2026-12-11T09:57:04+00:00",
+  "job_id": "8189858",
+  "location": "Hybrid",
+  "posted_at": "2026-09-11T10:32:21-04:00",
+  "source": "greenhouse",
+  "title": "Solutions Architect, AI/Cloudflare Developer Platform ",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8189858?gh_jid=8189858"
  },
  "greenhouse:cloudflare:8190563": {
   "company": "cloudflare",
@@ -52279,15 +52299,15 @@
   "title": "Senior Engineering Director, Security Products",
   "url": "https://boards.greenhouse.io/cloudflare/jobs/8195695?gh_jid=8195695"
  },
- "greenhouse:cloudflare:8196631": {
+ "greenhouse:cloudflare:8195746": {
   "company": "cloudflare",
-  "first_seen": "2026-09-12T02:39:11+00:00",
-  "job_id": "8196631",
+  "first_seen": "2026-12-11T09:57:04+00:00",
+  "job_id": "8195746",
   "location": "Hybrid",
-  "posted_at": "2026-09-11T18:41:35-04:00",
+  "posted_at": "2026-09-11T10:37:39-04:00",
   "source": "greenhouse",
-  "title": "Rack Integration Operations Engineer",
-  "url": "https://boards.greenhouse.io/cloudflare/jobs/8196631?gh_jid=8196631"
+  "title": "Software Engineer - Egress (Go/Rust)",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8195746?gh_jid=8195746"
  },
  "greenhouse:cloudflare:8199958": {
   "company": "cloudflare",
@@ -56889,6 +56909,16 @@
   "title": "Procurement Sourcing Specialist",
   "url": "https://boards.greenhouse.io/cloudflare/jobs/8436642?gh_jid=8436642"
  },
+ "greenhouse:cloudflare:8436667": {
+  "company": "cloudflare",
+  "first_seen": "2026-12-11T09:57:04+00:00",
+  "job_id": "8436667",
+  "location": "Distributed",
+  "posted_at": "2026-12-11T03:26:15-05:00",
+  "source": "greenhouse",
+  "title": "Senior Named Account Executive, Melbourne",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8436667?gh_jid=8436667"
+ },
  "greenhouse:cloudflare:8437033": {
   "company": "cloudflare",
   "first_seen": "2026-12-04T20:12:15+00:00",
@@ -56928,6 +56958,16 @@
   "source": "greenhouse",
   "title": "Startup Investor Manager (VC), GTM Startups",
   "url": "https://boards.greenhouse.io/cloudflare/jobs/8439673?gh_jid=8439673"
+ },
+ "greenhouse:cloudflare:8440308": {
+  "company": "cloudflare",
+  "first_seen": "2026-12-11T09:57:04+00:00",
+  "job_id": "8440308",
+  "location": "Hybrid",
+  "posted_at": "2026-12-10T23:32:22-05:00",
+  "source": "greenhouse",
+  "title": "Senior Customer Engineer, Singapore",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8440308?gh_jid=8440308"
  },
  "greenhouse:cloudflare:8440324": {
   "company": "cloudflare",
@@ -57149,6 +57189,56 @@
   "title": "Senior Customer Engineer, Majors",
   "url": "https://boards.greenhouse.io/cloudflare/jobs/8465758?gh_jid=8465758"
  },
+ "greenhouse:cloudflare:8466331": {
+  "company": "cloudflare",
+  "first_seen": "2026-12-11T09:57:04+00:00",
+  "job_id": "8466331",
+  "location": "Hybrid",
+  "posted_at": "2026-12-11T02:14:23-05:00",
+  "source": "greenhouse",
+  "title": "Senior Account Executive, Strategic Pursuits, Banking/FSI APJC (Based in Singapore)",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8466331?gh_jid=8466331"
+ },
+ "greenhouse:cloudflare:8466366": {
+  "company": "cloudflare",
+  "first_seen": "2026-12-11T09:57:04+00:00",
+  "job_id": "8466366",
+  "location": "Distributed",
+  "posted_at": "2026-12-11T02:20:18-05:00",
+  "source": "greenhouse",
+  "title": "Senior Account Executive, Strategic Pursuits, Banking/FSI (Based in Mumbai)",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8466366?gh_jid=8466366"
+ },
+ "greenhouse:cloudflare:8466374": {
+  "company": "cloudflare",
+  "first_seen": "2026-12-11T09:57:04+00:00",
+  "job_id": "8466374",
+  "location": "Hybrid",
+  "posted_at": "2026-12-11T02:26:08-05:00",
+  "source": "greenhouse",
+  "title": "Senior Account Executive, Strategic Pursuits, Digital Platform APJC ",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8466374?gh_jid=8466374"
+ },
+ "greenhouse:cloudflare:8466464": {
+  "company": "cloudflare",
+  "first_seen": "2026-12-11T09:57:04+00:00",
+  "job_id": "8466464",
+  "location": "Distributed",
+  "posted_at": "2026-12-11T01:14:15-05:00",
+  "source": "greenhouse",
+  "title": "Senior Customer Engineer (based in New Zealand)",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8466464?gh_jid=8466464"
+ },
+ "greenhouse:cloudflare:8466471": {
+  "company": "cloudflare",
+  "first_seen": "2026-12-11T09:57:04+00:00",
+  "job_id": "8466471",
+  "location": "Distributed",
+  "posted_at": "2026-12-11T00:49:46-05:00",
+  "source": "greenhouse",
+  "title": "Customer Engineer (based in Brisbane)",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8466471?gh_jid=8466471"
+ },
  "greenhouse:cloudflare:8467602": {
   "company": "cloudflare",
   "first_seen": "2026-12-10T19:08:23+00:00",
@@ -57168,6 +57258,16 @@
   "source": "greenhouse",
   "title": "Trust & Safety Legal Response Specialist ",
   "url": "https://boards.greenhouse.io/cloudflare/jobs/8470305?gh_jid=8470305"
+ },
+ "greenhouse:cloudflare:8472724": {
+  "company": "cloudflare",
+  "first_seen": "2026-12-11T09:57:04+00:00",
+  "job_id": "8472724",
+  "location": "Hybrid",
+  "posted_at": "2026-12-10T17:45:10-05:00",
+  "source": "greenhouse",
+  "title": "Senior Manager UK Public Policy",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8472724?gh_jid=8472724"
  },
  "greenhouse:cockroachlabs:2578081": {
   "company": "cockroachlabs",
@@ -58359,6 +58459,16 @@
   "title": "Sr Staff System Engineer, GPU Fleet",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=7981528"
  },
+ "greenhouse:coupang:7984127": {
+  "company": "coupang",
+  "first_seen": "2026-12-11T09:56:49+00:00",
+  "job_id": "7984127",
+  "location": "Tokyo, Japan",
+  "posted_at": "2026-09-10T21:17:40-04:00",
+  "source": "greenhouse",
+  "title": "Senior Principal, Legal Counsel",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=7984127"
+ },
  "greenhouse:coupang:7992108": {
   "company": "coupang",
   "first_seen": "2026-11-07T23:19:37+00:00",
@@ -59108,6 +59218,16 @@
   "source": "greenhouse",
   "title": "Director, Sales Strategy & Planning | Rocket Growth ",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8090150"
+ },
+ "greenhouse:coupang:8090443": {
+  "company": "coupang",
+  "first_seen": "2026-12-11T09:56:49+00:00",
+  "job_id": "8090443",
+  "location": "Mountain View, USA",
+  "posted_at": "2026-09-10T19:39:50-04:00",
+  "source": "greenhouse",
+  "title": "Senior Staff ll, Machine Learning  Engineer - Relevance",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8090443"
  },
  "greenhouse:coupang:8093357": {
   "company": "coupang",
@@ -60219,6 +60339,16 @@
   "title": "Director, Process Innovation",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8163558"
  },
+ "greenhouse:coupang:8163685": {
+  "company": "coupang",
+  "first_seen": "2026-12-11T09:56:49+00:00",
+  "job_id": "8163685",
+  "location": "Taipei, Taiwan",
+  "posted_at": "2026-09-11T01:08:13-04:00",
+  "source": "greenhouse",
+  "title": "Director, ICQA",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8163685"
+ },
  "greenhouse:coupang:8163725": {
   "company": "coupang",
   "first_seen": "2026-11-29T22:24:50+00:00",
@@ -60888,6 +61018,16 @@
   "source": "greenhouse",
   "title": "Senior Global Mobility Specialist (Global Business Travel)",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8194504"
+ },
+ "greenhouse:coupang:8194584": {
+  "company": "coupang",
+  "first_seen": "2026-12-11T09:56:49+00:00",
+  "job_id": "8194584",
+  "location": "Singapore; Singapore, Singapore",
+  "posted_at": "2026-09-11T03:20:51-04:00",
+  "source": "greenhouse",
+  "title": "Principal Executive Assistance ",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8194584"
  },
  "greenhouse:coupang:8194629": {
   "company": "coupang",
@@ -67609,6 +67749,16 @@
   "title": "[\ucfe0\ud321] Senior Program Management (\ub9ac\ud14c\uc77c \uc804\ub7b5\uae30\ud68d PM)",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8461093"
  },
+ "greenhouse:coupang:8461097": {
+  "company": "coupang",
+  "first_seen": "2026-12-11T09:56:49+00:00",
+  "job_id": "8461097",
+  "location": "Seoul, South Korea",
+  "posted_at": "2026-12-10T19:41:39-05:00",
+  "source": "greenhouse",
+  "title": "[\ucfe0\ud321] \uc0ac\ub0b4 \ubcc0\ud638\uc0ac (Service&Customer Legal) (3\ub144 \uc774\uc0c1)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8461097"
+ },
  "greenhouse:coupang:8461244": {
   "company": "coupang",
   "first_seen": "2026-12-09T08:58:37+00:00",
@@ -67729,6 +67879,16 @@
   "title": "Staff IT Operations Engineer",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8465627"
  },
+ "greenhouse:coupang:8465793": {
+  "company": "coupang",
+  "first_seen": "2026-12-11T09:56:49+00:00",
+  "job_id": "8465793",
+  "location": "Seoul, South Korea",
+  "posted_at": "2026-12-11T04:40:25-05:00",
+  "source": "greenhouse",
+  "title": "[\ucfe0\ud321] \uad11\uace0\uc601\uc5c5 \ub2f4\ub2f9\uc790 (\ub300\ud615 \uad11\uace0\uc8fc)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8465793"
+ },
  "greenhouse:coupang:8466033": {
   "company": "coupang",
   "first_seen": "2026-12-09T08:58:37+00:00",
@@ -67769,6 +67929,26 @@
   "title": "Senior Manager, Merchant Ops&AM",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8466104"
  },
+ "greenhouse:coupang:8466204": {
+  "company": "coupang",
+  "first_seen": "2026-12-11T09:56:49+00:00",
+  "job_id": "8466204",
+  "location": "Seoul, South Korea",
+  "posted_at": "2026-12-11T03:59:49-05:00",
+  "source": "greenhouse",
+  "title": "Senior Staff Back-end Engineer (AI Security Engineering)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8466204"
+ },
+ "greenhouse:coupang:8471659": {
+  "company": "coupang",
+  "first_seen": "2026-12-11T09:56:49+00:00",
+  "job_id": "8471659",
+  "location": "Seoul, South Korea",
+  "posted_at": "2026-12-11T03:16:54-05:00",
+  "source": "greenhouse",
+  "title": "[\ucfe0\ud321] \uc8fc\uac70 \ubc0f \uc784\ub300\ucc28 \uc6b4\uc601 \ub2f4\ub2f9\uc790 (Sr. Real Estate)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8471659"
+ },
  "greenhouse:coupang:8471665": {
   "company": "coupang",
   "first_seen": "2026-12-10T02:05:51+00:00",
@@ -67788,6 +67968,16 @@
   "source": "greenhouse",
   "title": "Staff Mobile Engineer[Flutter](Instant Commerce Mobile Delivery and Merchant)",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8471898"
+ },
+ "greenhouse:coupang:8471900": {
+  "company": "coupang",
+  "first_seen": "2026-12-11T09:56:49+00:00",
+  "job_id": "8471900",
+  "location": "Seoul, South Korea",
+  "posted_at": "2026-12-10T21:44:34-05:00",
+  "source": "greenhouse",
+  "title": "Product Manager (Eats Merchant)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8471900"
  },
  "greenhouse:coupang:8472572": {
   "company": "coupang",
@@ -67818,6 +68008,66 @@
   "source": "greenhouse",
   "title": "[\ucfe0\ud321] SCM \uc6b4\uc601 \ud601\uc2e0 \ubc0f \ud611\ub825\uc0ac \uad00\ub9ac \ub2f4\ub2f9\uc790 (VendorFlex)",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8472619"
+ },
+ "greenhouse:coupang:8475678": {
+  "company": "coupang",
+  "first_seen": "2026-12-11T09:56:49+00:00",
+  "job_id": "8475678",
+  "location": "South Korea",
+  "posted_at": "2026-12-10T21:03:08-05:00",
+  "source": "greenhouse",
+  "title": "[\ucfe0\ud321CFS] 2026\ub144 \ud558\ubc18\uae30 \ubb3c\ub958\ub9ac\ub354 START 1\uae30 \uc2e0\uc785 \ud300\ucea1\ud2f4 \uacf5\uac1c\ucc44\uc6a9",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8475678"
+ },
+ "greenhouse:coupang:8475741": {
+  "company": "coupang",
+  "first_seen": "2026-12-11T09:56:49+00:00",
+  "job_id": "8475741",
+  "location": "Seoul, South Korea",
+  "posted_at": "2026-12-10T22:57:57-05:00",
+  "source": "greenhouse",
+  "title": "[\ucfe0\ud321] \uce74\ud0c8\ub85c\uadf8 \uc6b4\uc601 \uc774\uc288 \uad00\ub9ac \ubc0f \ud504\ub85c\uc138\uc2a4 \uac1c\uc120 PM",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8475741"
+ },
+ "greenhouse:coupang:8475743": {
+  "company": "coupang",
+  "first_seen": "2026-12-11T09:56:49+00:00",
+  "job_id": "8475743",
+  "location": "Seoul, South Korea",
+  "posted_at": "2026-12-11T02:52:01-05:00",
+  "source": "greenhouse",
+  "title": "[Coupang] HRIS Specialist, Workday Operation (6 month Contract)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8475743"
+ },
+ "greenhouse:coupang:8475745": {
+  "company": "coupang",
+  "first_seen": "2026-12-11T09:56:49+00:00",
+  "job_id": "8475745",
+  "location": "Seoul, South Korea",
+  "posted_at": "2026-12-10T22:57:41-05:00",
+  "source": "greenhouse",
+  "title": "[\ucfe0\ud321] Data Protection & Governance (\uc8fc\ub2c8\uc5b4)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8475745"
+ },
+ "greenhouse:coupang:8475876": {
+  "company": "coupang",
+  "first_seen": "2026-12-11T09:56:49+00:00",
+  "job_id": "8475876",
+  "location": "Seoul, South Korea",
+  "posted_at": "2026-12-11T02:15:15-05:00",
+  "source": "greenhouse",
+  "title": "[\ucfe0\ud321] \ub9c8\ucf13\ud50c\ub808\uc774\uc2a4 \ud504\ub85c\uadf8\ub7a8 \ub9e4\ub2c8\uc800 ",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8475876"
+ },
+ "greenhouse:coupang:8475912": {
+  "company": "coupang",
+  "first_seen": "2026-12-11T09:56:49+00:00",
+  "job_id": "8475912",
+  "location": "Seoul, South Korea",
+  "posted_at": "2026-12-11T02:20:49-05:00",
+  "source": "greenhouse",
+  "title": "[\ucfe0\ud321] HRIS Specialist, Workday Operation (6\uac1c\uc6d4 \uacc4\uc57d\uc9c1)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8475912"
  },
  "greenhouse:databricks:4513122002": {
   "company": "databricks",
@@ -69988,6 +70238,16 @@
   "source": "greenhouse",
   "title": "Engineering Manager (Ingestion)",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8357216002"
+ },
+ "greenhouse:databricks:8365592002": {
+  "company": "databricks",
+  "first_seen": "2026-12-11T09:56:47+00:00",
+  "job_id": "8365592002",
+  "location": "Sao Paulo, Brazil",
+  "posted_at": "2026-12-10T18:05:09-05:00",
+  "source": "greenhouse",
+  "title": "Strategic Core Account Executive, Financial Services",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8365592002"
  },
  "greenhouse:databricks:8367021002": {
   "company": "databricks",
@@ -74209,6 +74469,16 @@
   "title": "Sr. Legal Counsel, International Public Sector Compliance",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8750820002"
  },
+ "greenhouse:databricks:8753679002": {
+  "company": "databricks",
+  "first_seen": "2026-12-11T09:56:47+00:00",
+  "job_id": "8753679002",
+  "location": "Sydney, Australia",
+  "posted_at": "2026-09-10T23:00:23-04:00",
+  "source": "greenhouse",
+  "title": "Sr. Solutions Architect",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8753679002"
+ },
  "greenhouse:databricks:8755470002": {
   "company": "databricks",
   "first_seen": "2026-11-26T06:45:04+00:00",
@@ -74449,26 +74719,6 @@
   "title": "Recruiter (Contract)",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8771702002"
  },
- "greenhouse:databricks:8779018002": {
-  "company": "databricks",
-  "first_seen": "2026-09-12T02:35:38+00:00",
-  "job_id": "8779018002",
-  "location": "Heredia, Costa Rica",
-  "posted_at": "2026-09-11T20:04:12-04:00",
-  "source": "greenhouse",
-  "title": "Senior Scale Solution Engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8779018002"
- },
- "greenhouse:databricks:8779023002": {
-  "company": "databricks",
-  "first_seen": "2026-09-12T02:35:38+00:00",
-  "job_id": "8779023002",
-  "location": "Heredia, Costa Rica",
-  "posted_at": "2026-09-11T19:57:00-04:00",
-  "source": "greenhouse",
-  "title": "Scale Solution Engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8779023002"
- },
  "greenhouse:databricks:8779026002": {
   "company": "databricks",
   "first_seen": "2026-11-12T16:30:23+00:00",
@@ -74628,16 +74878,6 @@
   "source": "greenhouse",
   "title": "Solutions Architect (Pre-sales) \u2013 Manufacturing & Automotive",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8785053002"
- },
- "greenhouse:databricks:8785055002": {
-  "company": "databricks",
-  "first_seen": "2026-09-12T08:17:53+00:00",
-  "job_id": "8785055002",
-  "location": "Tokyo, Japan",
-  "posted_at": "2026-09-12T04:05:38-04:00",
-  "source": "greenhouse",
-  "title": "Specialist Solutions Architect (Security)",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8785055002"
  },
  "greenhouse:databricks:8785059002": {
   "company": "databricks",
@@ -74808,6 +75048,36 @@
   "source": "greenhouse",
   "title": "Solutions Architect",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8795446002"
+ },
+ "greenhouse:databricks:8798198002": {
+  "company": "databricks",
+  "first_seen": "2026-12-11T09:56:47+00:00",
+  "job_id": "8798198002",
+  "location": "Mountain View, California; San Francisco, California",
+  "posted_at": "2026-09-10T21:14:53-04:00",
+  "source": "greenhouse",
+  "title": "Staff Software Engineer, Lakeflow Pipelines DR",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8798198002"
+ },
+ "greenhouse:databricks:8798215002": {
+  "company": "databricks",
+  "first_seen": "2026-12-11T09:56:47+00:00",
+  "job_id": "8798215002",
+  "location": "McLean, Virginia",
+  "posted_at": "2026-09-10T22:14:15-04:00",
+  "source": "greenhouse",
+  "title": "Senior Support Engineer (GovOps) ",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8798215002"
+ },
+ "greenhouse:databricks:8798217002": {
+  "company": "databricks",
+  "first_seen": "2026-12-11T09:56:47+00:00",
+  "job_id": "8798217002",
+  "location": "McLean, Virginia",
+  "posted_at": "2026-09-10T22:20:17-04:00",
+  "source": "greenhouse",
+  "title": "Staff Systems Development Engineer (GovOps)",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8798217002"
  },
  "greenhouse:databricks:8801077002": {
   "company": "databricks",
@@ -76398,6 +76668,26 @@
   "source": "greenhouse",
   "title": "Evergreen - AI Engineer, AI FDE",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878946002"
+ },
+ "greenhouse:databricks:8878948002": {
+  "company": "databricks",
+  "first_seen": "2026-12-11T09:56:47+00:00",
+  "job_id": "8878948002",
+  "location": "Bengaluru, India",
+  "posted_at": "2026-12-11T00:16:32-05:00",
+  "source": "greenhouse",
+  "title": "Evergreen - AI Engineer, AI FDE",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002"
+ },
+ "greenhouse:databricks:8878949002": {
+  "company": "databricks",
+  "first_seen": "2026-12-11T09:56:47+00:00",
+  "job_id": "8878949002",
+  "location": "Mumbai, India",
+  "posted_at": "2026-12-11T00:16:28-05:00",
+  "source": "greenhouse",
+  "title": "Evergreen - AI Engineer, AI FDE",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002"
  },
  "greenhouse:databricks:8879335002": {
   "company": "databricks",
@@ -79309,6 +79599,16 @@
   "title": "Sr. Director of Accenture Business Group - Americas",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979992002"
  },
+ "greenhouse:databricks:8980913002": {
+  "company": "databricks",
+  "first_seen": "2026-12-11T09:56:47+00:00",
+  "job_id": "8980913002",
+  "location": "Berlin, Germany; Munich, Germany",
+  "posted_at": "2026-12-11T04:48:25-05:00",
+  "source": "greenhouse",
+  "title": "Delivery Solutions Architect",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980913002"
+ },
  "greenhouse:datadog:1497543": {
   "company": "datadog",
   "first_seen": "2026-11-07T23:23:16+00:00",
@@ -82079,16 +82379,6 @@
   "title": "Senior Deal Desk Analyst",
   "url": "https://careers.datadoghq.com/detail/8197674/?gh_jid=8197674"
  },
- "greenhouse:datadog:8197852": {
-  "company": "datadog",
-  "first_seen": "2026-09-11T22:13:37+00:00",
-  "job_id": "8197852",
-  "location": "New York, New York, USA",
-  "posted_at": "2026-09-11T17:16:58-04:00",
-  "source": "greenhouse",
-  "title": "Product Manager 2 \u2013 IaC Detection",
-  "url": "https://careers.datadoghq.com/detail/8197852/?gh_jid=8197852"
- },
  "greenhouse:datadog:8200728": {
   "company": "datadog",
   "first_seen": "2026-09-14T17:28:25+00:00",
@@ -82548,6 +82838,16 @@
   "source": "greenhouse",
   "title": "People Business Partner",
   "url": "https://careers.datadoghq.com/detail/8234190/?gh_jid=8234190"
+ },
+ "greenhouse:datadog:8234299": {
+  "company": "datadog",
+  "first_seen": "2026-12-11T09:57:05+00:00",
+  "job_id": "8234299",
+  "location": "Chicago, Illinois, USA",
+  "posted_at": "2026-12-10T16:13:11-05:00",
+  "source": "greenhouse",
+  "title": "Director, Enterprise Security Sales",
+  "url": "https://careers.datadoghq.com/detail/8234299/?gh_jid=8234299"
  },
  "greenhouse:datadog:8236080": {
   "company": "datadog",
@@ -84119,6 +84419,16 @@
   "title": "Commercial Counsel, Enterprise",
   "url": "https://careers.datadoghq.com/detail/8366583/?gh_jid=8366583"
  },
+ "greenhouse:datadog:8368876": {
+  "company": "datadog",
+  "first_seen": "2026-12-11T09:57:05+00:00",
+  "job_id": "8368876",
+  "location": "Texas, USA, Remote",
+  "posted_at": "2026-12-10T16:12:54-05:00",
+  "source": "greenhouse",
+  "title": "Director, Enterprise Sales",
+  "url": "https://careers.datadoghq.com/detail/8368876/?gh_jid=8368876"
+ },
  "greenhouse:datadog:8368886": {
   "company": "datadog",
   "first_seen": "2026-11-11T15:51:03+00:00",
@@ -84399,6 +84709,16 @@
   "title": "Principal Partner Manager - Channels (GSI)",
   "url": "https://careers.datadoghq.com/detail/8404440/?gh_jid=8404440"
  },
+ "greenhouse:datadog:8405546": {
+  "company": "datadog",
+  "first_seen": "2026-12-11T09:57:05+00:00",
+  "job_id": "8405546",
+  "location": "Germany, Remote",
+  "posted_at": "2026-12-11T04:46:53-05:00",
+  "source": "greenhouse",
+  "title": "Director, Enterprise Sales (Germany)",
+  "url": "https://careers.datadoghq.com/detail/8405546/?gh_jid=8405546"
+ },
  "greenhouse:datadog:8405975": {
   "company": "datadog",
   "first_seen": "2026-11-23T19:43:12+00:00",
@@ -84559,6 +84879,16 @@
   "title": "Senior Developer Advocate, OpenTelemetry",
   "url": "https://careers.datadoghq.com/detail/8418089/?gh_jid=8418089"
  },
+ "greenhouse:datadog:8418986": {
+  "company": "datadog",
+  "first_seen": "2026-12-11T09:57:05+00:00",
+  "job_id": "8418986",
+  "location": "United Kingdom, Remote",
+  "posted_at": "2026-12-11T04:45:49-05:00",
+  "source": "greenhouse",
+  "title": "Director, Enterprise Sales (Public Sector)",
+  "url": "https://careers.datadoghq.com/detail/8418986/?gh_jid=8418986"
+ },
  "greenhouse:datadog:8418996": {
   "company": "datadog",
   "first_seen": "2026-11-30T20:42:07+00:00",
@@ -84589,6 +84919,66 @@
   "title": "Strategic Account Executive",
   "url": "https://careers.datadoghq.com/detail/8421876/?gh_jid=8421876"
  },
+ "greenhouse:datadog:8429065": {
+  "company": "datadog",
+  "first_seen": "2026-12-11T09:57:05+00:00",
+  "job_id": "8429065",
+  "location": "Paris, France",
+  "posted_at": "2026-12-11T04:42:29-05:00",
+  "source": "greenhouse",
+  "title": "Director, Enterprise Sales (France)",
+  "url": "https://careers.datadoghq.com/detail/8429065/?gh_jid=8429065"
+ },
+ "greenhouse:datadog:8429081": {
+  "company": "datadog",
+  "first_seen": "2026-12-11T09:57:05+00:00",
+  "job_id": "8429081",
+  "location": "London, United Kingdom",
+  "posted_at": "2026-12-11T04:41:21-05:00",
+  "source": "greenhouse",
+  "title": "Regional Vice President, Enterprise Sales (UKI)",
+  "url": "https://careers.datadoghq.com/detail/8429081/?gh_jid=8429081"
+ },
+ "greenhouse:datadog:8429083": {
+  "company": "datadog",
+  "first_seen": "2026-12-11T09:57:05+00:00",
+  "job_id": "8429083",
+  "location": "Dubai, United Arab Emirates",
+  "posted_at": "2026-12-11T04:43:30-05:00",
+  "source": "greenhouse",
+  "title": "Director, Enterprise Sales (GCC)",
+  "url": "https://careers.datadoghq.com/detail/8429083/?gh_jid=8429083"
+ },
+ "greenhouse:datadog:8429085": {
+  "company": "datadog",
+  "first_seen": "2026-12-11T09:57:05+00:00",
+  "job_id": "8429085",
+  "location": "London, United Kingdom",
+  "posted_at": "2026-12-11T04:43:45-05:00",
+  "source": "greenhouse",
+  "title": "Director, Enterprise Sales (UKI)",
+  "url": "https://careers.datadoghq.com/detail/8429085/?gh_jid=8429085"
+ },
+ "greenhouse:datadog:8429091": {
+  "company": "datadog",
+  "first_seen": "2026-12-11T09:57:05+00:00",
+  "job_id": "8429091",
+  "location": "Paris, France",
+  "posted_at": "2026-12-11T04:42:11-05:00",
+  "source": "greenhouse",
+  "title": "Regional Vice President, Enterprise Sales (France)",
+  "url": "https://careers.datadoghq.com/detail/8429091/?gh_jid=8429091"
+ },
+ "greenhouse:datadog:8429093": {
+  "company": "datadog",
+  "first_seen": "2026-12-11T09:57:05+00:00",
+  "job_id": "8429093",
+  "location": "Stockholm, Sweden",
+  "posted_at": "2026-12-11T04:47:15-05:00",
+  "source": "greenhouse",
+  "title": "Director, Enterprise Sales (Nordics)",
+  "url": "https://careers.datadoghq.com/detail/8429093/?gh_jid=8429093"
+ },
  "greenhouse:datadog:8429524": {
   "company": "datadog",
   "first_seen": "2026-12-04T20:12:17+00:00",
@@ -84599,6 +84989,16 @@
   "title": "Senior Product Solutions Architect, APM",
   "url": "https://careers.datadoghq.com/detail/8429524/?gh_jid=8429524"
  },
+ "greenhouse:datadog:8429584": {
+  "company": "datadog",
+  "first_seen": "2026-12-11T09:57:05+00:00",
+  "job_id": "8429584",
+  "location": "Paris, France",
+  "posted_at": "2026-12-10T16:30:20-05:00",
+  "source": "greenhouse",
+  "title": "Manager, Mid-Market Sales, France",
+  "url": "https://careers.datadoghq.com/detail/8429584/?gh_jid=8429584"
+ },
  "greenhouse:datadog:8429590": {
   "company": "datadog",
   "first_seen": "2026-12-09T08:58:52+00:00",
@@ -84608,6 +85008,16 @@
   "source": "greenhouse",
   "title": "Director, Mid-Market Sales",
   "url": "https://careers.datadoghq.com/detail/8429590/?gh_jid=8429590"
+ },
+ "greenhouse:datadog:8429681": {
+  "company": "datadog",
+  "first_seen": "2026-12-11T09:57:05+00:00",
+  "job_id": "8429681",
+  "location": "Italy, Remote",
+  "posted_at": "2026-12-11T04:43:12-05:00",
+  "source": "greenhouse",
+  "title": "Director, Enterprise Sales (Italy)",
+  "url": "https://careers.datadoghq.com/detail/8429681/?gh_jid=8429681"
  },
  "greenhouse:datadog:8430192": {
   "company": "datadog",
@@ -84809,6 +85219,16 @@
   "title": "Staff Software Engineer - Transactional Storage ",
   "url": "https://careers.datadoghq.com/detail/8441588/?gh_jid=8441588"
  },
+ "greenhouse:datadog:8442250": {
+  "company": "datadog",
+  "first_seen": "2026-12-11T09:57:05+00:00",
+  "job_id": "8442250",
+  "location": "Singapore, Singapore",
+  "posted_at": "2026-12-11T04:15:34-05:00",
+  "source": "greenhouse",
+  "title": "Partner Solutions Architect (ASEAN - Mandarin-speaking)",
+  "url": "https://careers.datadoghq.com/detail/8442250/?gh_jid=8442250"
+ },
  "greenhouse:datadog:8442831": {
   "company": "datadog",
   "first_seen": "2026-12-04T10:04:25+00:00",
@@ -84919,6 +85339,26 @@
   "title": "Customer Success Associate - France",
   "url": "https://careers.datadoghq.com/detail/8457140/?gh_jid=8457140"
  },
+ "greenhouse:datadog:8458692": {
+  "company": "datadog",
+  "first_seen": "2026-12-11T09:57:05+00:00",
+  "job_id": "8458692",
+  "location": "Thailand, Remote",
+  "posted_at": "2026-12-11T02:34:18-05:00",
+  "source": "greenhouse",
+  "title": "Enterprise Sales Engineer",
+  "url": "https://careers.datadoghq.com/detail/8458692/?gh_jid=8458692"
+ },
+ "greenhouse:datadog:8458694": {
+  "company": "datadog",
+  "first_seen": "2026-12-11T09:57:05+00:00",
+  "job_id": "8458694",
+  "location": "Singapore, Singapore",
+  "posted_at": "2026-12-11T02:33:44-05:00",
+  "source": "greenhouse",
+  "title": "Enterprise Sales Engineer",
+  "url": "https://careers.datadoghq.com/detail/8458694/?gh_jid=8458694"
+ },
  "greenhouse:datadog:8460719": {
   "company": "datadog",
   "first_seen": "2026-12-08T22:55:28+00:00",
@@ -84938,6 +85378,36 @@
   "source": "greenhouse",
   "title": "Staff Software Engineer - SRE",
   "url": "https://careers.datadoghq.com/detail/8462830/?gh_jid=8462830"
+ },
+ "greenhouse:datadog:8471144": {
+  "company": "datadog",
+  "first_seen": "2026-12-11T09:57:05+00:00",
+  "job_id": "8471144",
+  "location": "Denver, Colorado, USA",
+  "posted_at": "2026-12-10T15:09:02-05:00",
+  "source": "greenhouse",
+  "title": "Front Desk Associate",
+  "url": "https://careers.datadoghq.com/detail/8471144/?gh_jid=8471144"
+ },
+ "greenhouse:datadog:8472017": {
+  "company": "datadog",
+  "first_seen": "2026-12-11T09:57:05+00:00",
+  "job_id": "8472017",
+  "location": "Singapore, Singapore",
+  "posted_at": "2026-12-10T18:54:29-05:00",
+  "source": "greenhouse",
+  "title": "Director, Technical Account Management",
+  "url": "https://careers.datadoghq.com/detail/8472017/?gh_jid=8472017"
+ },
+ "greenhouse:datadog:8472801": {
+  "company": "datadog",
+  "first_seen": "2026-12-11T09:57:05+00:00",
+  "job_id": "8472801",
+  "location": "Germany, Remote",
+  "posted_at": "2026-12-11T04:43:37-05:00",
+  "source": "greenhouse",
+  "title": "Senior Partner Manager - Alliances (DACH)",
+  "url": "https://careers.datadoghq.com/detail/8472801/?gh_jid=8472801"
  },
  "greenhouse:datadog:8473350": {
   "company": "datadog",
@@ -85209,6 +85679,16 @@
   "title": "Sr Data Platform Engineer",
   "url": "https://job-boards.greenhouse.io/dataiku/jobs/6270038004"
  },
+ "greenhouse:dataiku:6271322004": {
+  "company": "dataiku",
+  "first_seen": "2026-12-11T09:57:31+00:00",
+  "job_id": "6271322004",
+  "location": "France, Paris; United Kingdom, London",
+  "posted_at": "2026-12-11T04:33:02-05:00",
+  "source": "greenhouse",
+  "title": "Associate GenAI Engineer",
+  "url": "https://job-boards.greenhouse.io/dataiku/jobs/6271322004"
+ },
  "greenhouse:dataiku:6271324004": {
   "company": "dataiku",
   "first_seen": "2026-12-02T13:27:23+00:00",
@@ -85219,6 +85699,16 @@
   "title": "Analytics Engineer",
   "url": "https://job-boards.greenhouse.io/dataiku/jobs/6271324004"
  },
+ "greenhouse:dataiku:6271326004": {
+  "company": "dataiku",
+  "first_seen": "2026-12-11T09:57:31+00:00",
+  "job_id": "6271326004",
+  "location": "France, Paris; United Kingdom, London",
+  "posted_at": "2026-12-11T04:33:05-05:00",
+  "source": "greenhouse",
+  "title": "GenAI Engineer",
+  "url": "https://job-boards.greenhouse.io/dataiku/jobs/6271326004"
+ },
  "greenhouse:dataiku:6274163004": {
   "company": "dataiku",
   "first_seen": "2026-12-02T13:27:23+00:00",
@@ -85228,6 +85718,36 @@
   "source": "greenhouse",
   "title": "Senior Employment Counsel",
   "url": "https://job-boards.greenhouse.io/dataiku/jobs/6274163004"
+ },
+ "greenhouse:dataiku:6275319004": {
+  "company": "dataiku",
+  "first_seen": "2026-12-11T09:57:31+00:00",
+  "job_id": "6275319004",
+  "location": "United States, Remote",
+  "posted_at": "2026-12-10T17:52:59-05:00",
+  "source": "greenhouse",
+  "title": "Sr Sales Engineer I (West)",
+  "url": "https://job-boards.greenhouse.io/dataiku/jobs/6275319004"
+ },
+ "greenhouse:dataiku:6275321004": {
+  "company": "dataiku",
+  "first_seen": "2026-12-11T09:57:31+00:00",
+  "job_id": "6275321004",
+  "location": "United States, Remote",
+  "posted_at": "2026-12-10T17:46:27-05:00",
+  "source": "greenhouse",
+  "title": "Sales Engineer II (East)",
+  "url": "https://job-boards.greenhouse.io/dataiku/jobs/6275321004"
+ },
+ "greenhouse:dataiku:6275323004": {
+  "company": "dataiku",
+  "first_seen": "2026-12-11T09:57:31+00:00",
+  "job_id": "6275323004",
+  "location": "United States, Remote",
+  "posted_at": "2026-12-10T17:59:26-05:00",
+  "source": "greenhouse",
+  "title": "Sales Engineer (East)",
+  "url": "https://job-boards.greenhouse.io/dataiku/jobs/6275323004"
  },
  "greenhouse:dataiku:6281521004": {
   "company": "dataiku",
@@ -85269,6 +85789,16 @@
   "title": "Senior Data Scientist",
   "url": "https://job-boards.greenhouse.io/dataiku/jobs/6281810004"
  },
+ "greenhouse:dataiku:6281812004": {
+  "company": "dataiku",
+  "first_seen": "2026-12-11T09:57:31+00:00",
+  "job_id": "6281812004",
+  "location": "United States, Remote",
+  "posted_at": "2026-12-10T17:25:59-05:00",
+  "source": "greenhouse",
+  "title": "Sr Data Scientist",
+  "url": "https://job-boards.greenhouse.io/dataiku/jobs/6281812004"
+ },
  "greenhouse:dataiku:6281816004": {
   "company": "dataiku",
   "first_seen": "2026-12-09T08:59:21+00:00",
@@ -85289,6 +85819,36 @@
   "title": "Financial Systems Senior Associate",
   "url": "https://job-boards.greenhouse.io/dataiku/jobs/6283941004"
  },
+ "greenhouse:dataiku:6288503004": {
+  "company": "dataiku",
+  "first_seen": "2026-12-11T09:57:31+00:00",
+  "job_id": "6288503004",
+  "location": "United States, New York",
+  "posted_at": "2026-12-10T14:26:18-05:00",
+  "source": "greenhouse",
+  "title": "Enterprise Account Executive ",
+  "url": "https://job-boards.greenhouse.io/dataiku/jobs/6288503004"
+ },
+ "greenhouse:dataiku:6288505004": {
+  "company": "dataiku",
+  "first_seen": "2026-12-11T09:57:31+00:00",
+  "job_id": "6288505004",
+  "location": "United States, Chicago; United States, Cleveland; United States, Detroit; United States, Philadelphia; United States, Remote",
+  "posted_at": "2026-12-10T14:52:48-05:00",
+  "source": "greenhouse",
+  "title": "Strategic Account Executive",
+  "url": "https://job-boards.greenhouse.io/dataiku/jobs/6288505004"
+ },
+ "greenhouse:dataiku:6288507004": {
+  "company": "dataiku",
+  "first_seen": "2026-12-11T09:57:31+00:00",
+  "job_id": "6288507004",
+  "location": "United States, Chicago; United States, Denver; United States, Remote",
+  "posted_at": "2026-12-10T15:04:03-05:00",
+  "source": "greenhouse",
+  "title": "Strategic Account Executive",
+  "url": "https://job-boards.greenhouse.io/dataiku/jobs/6288507004"
+ },
  "greenhouse:discord:8214127002": {
   "company": "discord",
   "first_seen": "2026-11-07T23:23:16+00:00",
@@ -85308,16 +85868,6 @@
   "source": "greenhouse",
   "title": "Senior Data Engineer, Ads",
   "url": "https://job-boards.greenhouse.io/discord/jobs/8299493002"
- },
- "greenhouse:discord:8369347002": {
-  "company": "discord",
-  "first_seen": "2026-09-12T02:39:13+00:00",
-  "job_id": "8369347002",
-  "location": "San Francisco Bay Area",
-  "posted_at": "2026-09-11T18:21:59-04:00",
-  "source": "greenhouse",
-  "title": "Senior Software Engineer, Machine Learning (Safety)",
-  "url": "https://job-boards.greenhouse.io/discord/jobs/8369347002"
  },
  "greenhouse:discord:8460791002": {
   "company": "discord",
@@ -85919,6 +86469,26 @@
   "title": "Senior Litigation Counsel",
   "url": "https://job-boards.greenhouse.io/discord/jobs/8970856002"
  },
+ "greenhouse:discord:8974495002": {
+  "company": "discord",
+  "first_seen": "2026-12-11T09:57:06+00:00",
+  "job_id": "8974495002",
+  "location": "San Francisco Bay Area",
+  "posted_at": "2026-12-10T21:23:26-05:00",
+  "source": "greenhouse",
+  "title": "Senior Manager, Critical Harms Programs",
+  "url": "https://job-boards.greenhouse.io/discord/jobs/8974495002"
+ },
+ "greenhouse:discord:8979792002": {
+  "company": "discord",
+  "first_seen": "2026-12-11T09:57:06+00:00",
+  "job_id": "8979792002",
+  "location": "Australia",
+  "posted_at": "2026-12-10T21:28:00-05:00",
+  "source": "greenhouse",
+  "title": "APAC Law Enforcement Outreach Manager",
+  "url": "https://job-boards.greenhouse.io/discord/jobs/8979792002"
+ },
  "greenhouse:dropbox:6330333": {
   "company": "dropbox",
   "first_seen": "2026-12-10T02:06:00+00:00",
@@ -86398,6 +86968,26 @@
   "source": "greenhouse",
   "title": "Learning Experience Designer",
   "url": "https://jobs.dropbox.com/listing/8296377?gh_jid=8296377"
+ },
+ "greenhouse:dropbox:8301489": {
+  "company": "dropbox",
+  "first_seen": "2026-12-11T09:57:06+00:00",
+  "job_id": "8301489",
+  "location": "Remote - US: Select locations",
+  "posted_at": "2026-12-10T16:21:39-05:00",
+  "source": "greenhouse",
+  "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+  "url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
+ },
+ "greenhouse:dropbox:8301490": {
+  "company": "dropbox",
+  "first_seen": "2026-12-11T09:57:06+00:00",
+  "job_id": "8301490",
+  "location": "Remote - Canada: Select locations",
+  "posted_at": "2026-12-10T16:21:37-05:00",
+  "source": "greenhouse",
+  "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+  "url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
  },
  "greenhouse:dropbox:8328394": {
   "company": "dropbox",
@@ -87278,6 +87868,16 @@
   "source": "greenhouse",
   "title": "Principal Product Manager, Dropbox Agent Cloud",
   "url": "https://jobs.dropbox.com/listing/8469734?gh_jid=8469734"
+ },
+ "greenhouse:dropbox:8471857": {
+  "company": "dropbox",
+  "first_seen": "2026-12-11T09:57:06+00:00",
+  "job_id": "8471857",
+  "location": "Remote - Ireland",
+  "posted_at": "2026-12-10T17:39:59-05:00",
+  "source": "greenhouse",
+  "title": "Global Collections Analyst Intern",
+  "url": "https://jobs.dropbox.com/listing/8471857?gh_jid=8471857"
  },
  "greenhouse:druva:7679725002": {
   "company": "druva",
@@ -89349,16 +89949,6 @@
   "title": "Senior Site Reliability Engineer (Hosted Infra)",
   "url": "https://jobs.elastic.co/jobs?gh_jid=8166580&gh_jid=8166580"
  },
- "greenhouse:elastic:8166582": {
-  "company": "elastic",
-  "first_seen": "2026-09-12T02:39:14+00:00",
-  "job_id": "8166582",
-  "location": "United States",
-  "posted_at": "2026-09-11T19:48:12-04:00",
-  "source": "greenhouse",
-  "title": "Principal Security Compliance Analyst - Public Sector - InfoSec",
-  "url": "https://jobs.elastic.co/jobs?gh_jid=8166582&gh_jid=8166582"
- },
  "greenhouse:elastic:8167769": {
   "company": "elastic",
   "first_seen": "2026-09-16T16:00:19+00:00",
@@ -89398,16 +89988,6 @@
   "source": "greenhouse",
   "title": "Senior Software Engineer - EDR Workflows - Security",
   "url": "https://jobs.elastic.co/jobs?gh_jid=8173332&gh_jid=8173332"
- },
- "greenhouse:elastic:8174098": {
-  "company": "elastic",
-  "first_seen": "2026-09-12T08:21:27+00:00",
-  "job_id": "8174098",
-  "location": "Greece",
-  "posted_at": "2026-09-12T00:41:23-04:00",
-  "source": "greenhouse",
-  "title": "Principal Software Engineer - Builder Experience - Platform Engineering Productivity",
-  "url": "https://jobs.elastic.co/jobs?gh_jid=8174098&gh_jid=8174098"
  },
  "greenhouse:elastic:8174948": {
   "company": "elastic",
@@ -89479,6 +90059,16 @@
   "title": "Senior Solutions Architect",
   "url": "https://jobs.elastic.co/jobs?gh_jid=8184897&gh_jid=8184897"
  },
+ "greenhouse:elastic:8186104": {
+  "company": "elastic",
+  "first_seen": "2026-12-11T09:57:07+00:00",
+  "job_id": "8186104",
+  "location": "South Korea",
+  "posted_at": "2026-09-11T08:29:37-04:00",
+  "source": "greenhouse",
+  "title": "Enterprise Account Executive",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8186104&gh_jid=8186104"
+ },
  "greenhouse:elastic:8187356": {
   "company": "elastic",
   "first_seen": "2026-09-17T09:09:58+00:00",
@@ -89518,36 +90108,6 @@
   "source": "greenhouse",
   "title": "Emerging Enterprise Account Executive, West",
   "url": "https://jobs.elastic.co/jobs?gh_jid=8191731&gh_jid=8191731"
- },
- "greenhouse:elastic:8198517": {
-  "company": "elastic",
-  "first_seen": "2026-09-12T08:21:27+00:00",
-  "job_id": "8198517",
-  "location": "Spain",
-  "posted_at": "2026-09-12T00:41:25-04:00",
-  "source": "greenhouse",
-  "title": "Principal Software Engineer - Builder Experience - Platform Engineering Productivity",
-  "url": "https://jobs.elastic.co/jobs?gh_jid=8198517&gh_jid=8198517"
- },
- "greenhouse:elastic:8198518": {
-  "company": "elastic",
-  "first_seen": "2026-09-12T08:21:27+00:00",
-  "job_id": "8198518",
-  "location": "Portugal",
-  "posted_at": "2026-09-12T00:41:28-04:00",
-  "source": "greenhouse",
-  "title": "Principal Software Engineer - Builder Experience - Platform Engineering Productivity",
-  "url": "https://jobs.elastic.co/jobs?gh_jid=8198518&gh_jid=8198518"
- },
- "greenhouse:elastic:8198519": {
-  "company": "elastic",
-  "first_seen": "2026-09-12T08:21:27+00:00",
-  "job_id": "8198519",
-  "location": "Poland",
-  "posted_at": "2026-09-12T00:41:30-04:00",
-  "source": "greenhouse",
-  "title": "Principal Software Engineer - Builder Experience - Platform Engineering Productivity",
-  "url": "https://jobs.elastic.co/jobs?gh_jid=8198519&gh_jid=8198519"
  },
  "greenhouse:elastic:8201974": {
   "company": "elastic",
@@ -94249,6 +94809,16 @@
   "title": "Software Engineer, Platform Infrastructure",
   "url": "https://jobs.elastic.co/jobs?gh_jid=8462274&gh_jid=8462274"
  },
+ "greenhouse:elastic:8463919": {
+  "company": "elastic",
+  "first_seen": "2026-12-11T09:57:07+00:00",
+  "job_id": "8463919",
+  "location": "Costa Rica",
+  "posted_at": "2026-12-10T15:43:14-05:00",
+  "source": "greenhouse",
+  "title": "Sales Compensation Lead",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8463919&gh_jid=8463919"
+ },
  "greenhouse:elastic:8464079": {
   "company": "elastic",
   "first_seen": "2026-12-08T22:55:29+00:00",
@@ -94378,6 +94948,16 @@
   "source": "greenhouse",
   "title": "Software Engineering Manager - Search Relevance - Elasticsearch",
   "url": "https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827"
+ },
+ "greenhouse:elastic:8472881": {
+  "company": "elastic",
+  "first_seen": "2026-12-11T09:57:07+00:00",
+  "job_id": "8472881",
+  "location": "Bangalore, India",
+  "posted_at": "2026-12-11T02:23:15-05:00",
+  "source": "greenhouse",
+  "title": "Mid Market Account Executive",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8472881&gh_jid=8472881"
  },
  "greenhouse:fastly:7641510": {
   "company": "fastly",
@@ -94568,6 +95148,16 @@
   "source": "greenhouse",
   "title": "Senior Contracts Manager",
   "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8180885"
+ },
+ "greenhouse:fastly:8184616": {
+  "company": "fastly",
+  "first_seen": "2026-12-11T09:57:07+00:00",
+  "job_id": "8184616",
+  "location": "Mumbai, India",
+  "posted_at": "2026-09-08T08:45:26-04:00",
+  "source": "greenhouse",
+  "title": "Strategic Sales Account Manager",
+  "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8184616"
  },
  "greenhouse:fastly:8188597": {
   "company": "fastly",
@@ -97329,6 +97919,26 @@
   "title": "Product Marketing Manager, Expressive Design",
   "url": "https://boards.greenhouse.io/figma/jobs/6281209004?gh_jid=6281209004"
  },
+ "greenhouse:figma:6281313004": {
+  "company": "figma",
+  "first_seen": "2026-12-11T09:57:08+00:00",
+  "job_id": "6281313004",
+  "location": "San Francisco, CA",
+  "posted_at": "2026-12-10T15:46:25-05:00",
+  "source": "greenhouse",
+  "title": "L&D & Onboarding Partner",
+  "url": "https://boards.greenhouse.io/figma/jobs/6281313004?gh_jid=6281313004"
+ },
+ "greenhouse:figma:6282422004": {
+  "company": "figma",
+  "first_seen": "2026-12-11T09:57:08+00:00",
+  "job_id": "6282422004",
+  "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+  "posted_at": "2026-12-10T15:38:59-05:00",
+  "source": "greenhouse",
+  "title": "Product Designer, FigJam",
+  "url": "https://boards.greenhouse.io/figma/jobs/6282422004?gh_jid=6282422004"
+ },
  "greenhouse:figma:6282461004": {
   "company": "figma",
   "first_seen": "2026-12-09T08:58:54+00:00",
@@ -98228,16 +98838,6 @@
   "source": "greenhouse",
   "title": "Business Development Representative, Enterprise",
   "url": "https://www.fivetran.com/careers/job?gh_jid=7983187003"
- },
- "greenhouse:fivetran:7990752003": {
-  "company": "fivetran",
-  "first_seen": "2026-09-11T22:13:40+00:00",
-  "job_id": "7990752003",
-  "location": "Oakland, California, United States, AMER",
-  "posted_at": "2026-09-11T17:39:52-04:00",
-  "source": "greenhouse",
-  "title": "Senior Staff Site Reliability Engineer",
-  "url": "https://www.fivetran.com/careers/job?gh_jid=7990752003"
  },
  "greenhouse:fivetran:7990835003": {
   "company": "fivetran",
@@ -100469,6 +101069,16 @@
   "title": "Principal Software Engineer",
   "url": "https://www.fivetran.com/careers/job?gh_jid=8221931003"
  },
+ "greenhouse:fivetran:8221933003": {
+  "company": "fivetran",
+  "first_seen": "2026-12-11T09:57:08+00:00",
+  "job_id": "8221933003",
+  "location": "PHL - Remote",
+  "posted_at": "2026-12-11T04:03:43-05:00",
+  "source": "greenhouse",
+  "title": "Sr. Analytics Engineer - R&D",
+  "url": "https://www.fivetran.com/careers/job?gh_jid=8221933003"
+ },
  "greenhouse:fivetran:8222366003": {
   "company": "fivetran",
   "first_seen": "2026-12-03T17:43:20+00:00",
@@ -100559,6 +101169,16 @@
   "title": "Sales Development Representative, Spanish Speaker",
   "url": "https://www.fivetran.com/careers/job?gh_jid=8228837003"
  },
+ "greenhouse:fivetran:8230284003": {
+  "company": "fivetran",
+  "first_seen": "2026-12-11T09:57:08+00:00",
+  "job_id": "8230284003",
+  "location": "Oakland, California, United States, AMER",
+  "posted_at": "2026-12-10T17:05:30-05:00",
+  "source": "greenhouse",
+  "title": "Technical Program Manager, Reliability",
+  "url": "https://www.fivetran.com/careers/job?gh_jid=8230284003"
+ },
  "greenhouse:fivetran:8231862003": {
   "company": "fivetran",
   "first_seen": "2026-12-10T19:08:27+00:00",
@@ -100588,16 +101208,6 @@
   "source": "greenhouse",
   "title": "Creative Hospitality",
   "url": "https://job-boards.greenhouse.io/galileo/jobs/8802213002"
- },
- "greenhouse:galileo:8802258002": {
-  "company": "galileo",
-  "first_seen": "2026-09-11T22:14:05+00:00",
-  "job_id": "8802258002",
-  "location": "Remote, United States",
-  "posted_at": "2026-09-11T15:25:21-04:00",
-  "source": "greenhouse",
-  "title": "VP, Commercial Sales - Employers",
-  "url": "https://job-boards.greenhouse.io/galileo/jobs/8802258002"
  },
  "greenhouse:galileo:8841461002": {
   "company": "galileo",
@@ -101549,16 +102159,6 @@
   "title": "Intermediate Technical Program Manager",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8784185002"
  },
- "greenhouse:gitlab:8786425002": {
-  "company": "gitlab",
-  "first_seen": "2026-09-11T22:10:39+00:00",
-  "job_id": "8786425002",
-  "location": "Remote, United States",
-  "posted_at": "2026-09-11T16:06:01-04:00",
-  "source": "greenhouse",
-  "title": "Strategic Account Executive, Northeast",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8786425002"
- },
  "greenhouse:gitlab:8789547002": {
   "company": "gitlab",
   "first_seen": "2026-09-16T19:18:50+00:00",
@@ -101589,16 +102189,6 @@
   "title": "Solutions Architect - West ",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8790317002"
  },
- "greenhouse:gitlab:8790538002": {
-  "company": "gitlab",
-  "first_seen": "2026-09-11T22:10:39+00:00",
-  "job_id": "8790538002",
-  "location": "Remote",
-  "posted_at": "2026-09-11T16:32:18-04:00",
-  "source": "greenhouse",
-  "title": "Solutions Architect, Manager - Public Sector",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8790538002"
- },
  "greenhouse:gitlab:8790680002": {
   "company": "gitlab",
   "first_seen": "2026-09-15T22:39:28+00:00",
@@ -101628,16 +102218,6 @@
   "source": "greenhouse",
   "title": "Field CTO, Public Sector",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8792585002"
- },
- "greenhouse:gitlab:8795736002": {
-  "company": "gitlab",
-  "first_seen": "2026-09-12T02:36:31+00:00",
-  "job_id": "8795736002",
-  "location": "Remote, Canada; Remote, United States",
-  "posted_at": "2026-09-11T19:38:04-04:00",
-  "source": "greenhouse",
-  "title": "Senior Professional Services Technical Architect - Security ",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8795736002"
  },
  "greenhouse:gitlab:8797735002": {
   "company": "gitlab",
@@ -104459,6 +105039,16 @@
   "title": "Intermediate Backend Engineer",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002"
  },
+ "greenhouse:gitlab:8952874002": {
+  "company": "gitlab",
+  "first_seen": "2026-12-11T09:57:00+00:00",
+  "job_id": "8952874002",
+  "location": "Remote, United States",
+  "posted_at": "2026-12-10T18:44:39-05:00",
+  "source": "greenhouse",
+  "title": "Senior Backend Engineer",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952874002"
+ },
  "greenhouse:gitlab:8954207002": {
   "company": "gitlab",
   "first_seen": "2026-11-24T04:32:39+00:00",
@@ -104919,6 +105509,16 @@
   "title": "Senior Program Manager, Enterprise Technology & AI",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974092002"
  },
+ "greenhouse:gitlab:8974592002": {
+  "company": "gitlab",
+  "first_seen": "2026-12-11T09:57:00+00:00",
+  "job_id": "8974592002",
+  "location": "Remote, United Kingdom",
+  "posted_at": "2026-12-10T21:07:52-05:00",
+  "source": "greenhouse",
+  "title": "Senior Backend Engineer, GitLab Orbit",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974592002"
+ },
  "greenhouse:gitlab:8974924002": {
   "company": "gitlab",
   "first_seen": "2026-12-08T09:20:53+00:00",
@@ -104988,6 +105588,16 @@
   "source": "greenhouse",
   "title": "Senior Enablement Pricing Strategist",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8979205002"
+ },
+ "greenhouse:gitlab:8980159002": {
+  "company": "gitlab",
+  "first_seen": "2026-12-11T09:57:00+00:00",
+  "job_id": "8980159002",
+  "location": "Remote",
+  "posted_at": "2026-12-10T20:39:06-05:00",
+  "source": "greenhouse",
+  "title": "Senior Solutions Architect (South Korea)",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8980159002"
  },
  "greenhouse:gleanwork:4006731005": {
   "company": "gleanwork",
@@ -105138,6 +105748,16 @@
   "source": "greenhouse",
   "title": "Product Operations",
   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4530062005"
+ },
+ "greenhouse:gleanwork:4549192005": {
+  "company": "gleanwork",
+  "first_seen": "2026-12-11T09:56:48+00:00",
+  "job_id": "4549192005",
+  "location": "Remote - Japan",
+  "posted_at": "2025-04-02T06:39:31-04:00",
+  "source": "greenhouse",
+  "title": "Partner Solutions Engineer ",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4549192005"
  },
  "greenhouse:gleanwork:4559476005": {
   "company": "gleanwork",
@@ -105869,16 +106489,6 @@
   "title": "Solutions Engineer, London",
   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4729652005"
  },
- "greenhouse:gleanwork:4730794005": {
-  "company": "gleanwork",
-  "first_seen": "2026-09-11T22:09:42+00:00",
-  "job_id": "4730794005",
-  "location": "Nashville",
-  "posted_at": "2026-09-11T15:02:25-04:00",
-  "source": "greenhouse",
-  "title": "Strategic Account Executive, Nashville",
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4730794005"
- },
  "greenhouse:gleanwork:4731388005": {
   "company": "gleanwork",
   "first_seen": "2026-12-04T20:11:45+00:00",
@@ -105889,25 +106499,15 @@
   "title": "Product Manager, API Platform",
   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4731388005"
  },
- "greenhouse:gleanwork:4732991005": {
+ "greenhouse:gleanwork:4731850005": {
   "company": "gleanwork",
-  "first_seen": "2026-09-12T02:35:39+00:00",
-  "job_id": "4732991005",
-  "location": "Mountain View, CA",
-  "posted_at": "2026-09-11T21:12:57-04:00",
+  "first_seen": "2026-12-11T09:56:48+00:00",
+  "job_id": "4731850005",
+  "location": "Mountain View, CA; San Francisco, CA",
+  "posted_at": "2026-09-10T19:36:40-04:00",
   "source": "greenhouse",
-  "title": "Technical Recruiter, Early Talent",
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4732991005"
- },
- "greenhouse:gleanwork:4733352005": {
-  "company": "gleanwork",
-  "first_seen": "2026-09-11T22:09:42+00:00",
-  "job_id": "4733352005",
-  "location": "St. Louis",
-  "posted_at": "2026-09-11T15:05:25-04:00",
-  "source": "greenhouse",
-  "title": "Strategic Account Executive, Central",
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4733352005"
+  "title": "Principal Product Marketing Manager, Glean Agents",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4731850005"
  },
  "greenhouse:gleanwork:4734005005": {
   "company": "gleanwork",
@@ -110399,6 +110999,16 @@
   "title": "SEO Manager - Organic Marketing",
   "url": "https://www.highradius.com/about/careers-list/?gh_jid=7811152003"
  },
+ "greenhouse:highradius:7811494003": {
+  "company": "highradius",
+  "first_seen": "2026-12-11T09:57:33+00:00",
+  "job_id": "7811494003",
+  "location": "Hyderabad, Telangana, India",
+  "posted_at": "2026-09-11T05:32:42-04:00",
+  "source": "greenhouse",
+  "title": "Forward Deployed Architect II",
+  "url": "https://www.highradius.com/about/careers-list/?gh_jid=7811494003"
+ },
  "greenhouse:highradius:7825675003": {
   "company": "highradius",
   "first_seen": "2026-11-17T02:43:40+00:00",
@@ -111118,16 +111728,6 @@
   "source": "greenhouse",
   "title": "Senior Product Designer II - Growth Systems & AI Workflows",
   "url": "https://instacart.careers/job/?gh_jid=8191765"
- },
- "greenhouse:instacart:8197990": {
-  "company": "instacart",
-  "first_seen": "2026-09-12T02:39:16+00:00",
-  "job_id": "8197990",
-  "location": "United States - Remote",
-  "posted_at": "2026-09-11T19:22:38-04:00",
-  "source": "greenhouse",
-  "title": "Senior SOX Manager - Business Processes",
-  "url": "https://instacart.careers/job/?gh_jid=8197990"
  },
  "greenhouse:instacart:8198159": {
   "company": "instacart",
@@ -112839,6 +113439,36 @@
   "title": "IP Counsel",
   "url": "https://instacart.careers/job/?gh_jid=8470855"
  },
+ "greenhouse:instacart:8474576": {
+  "company": "instacart",
+  "first_seen": "2026-12-11T09:57:09+00:00",
+  "job_id": "8474576",
+  "location": "United States - Remote",
+  "posted_at": "2026-12-10T17:27:11-05:00",
+  "source": "greenhouse",
+  "title": "Senior AI Applications Engineer, Finance",
+  "url": "https://instacart.careers/job/?gh_jid=8474576"
+ },
+ "greenhouse:instacart:8474578": {
+  "company": "instacart",
+  "first_seen": "2026-12-11T09:57:09+00:00",
+  "job_id": "8474578",
+  "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+  "posted_at": "2026-12-10T17:27:13-05:00",
+  "source": "greenhouse",
+  "title": "Senior AI Applications Engineer, Finance",
+  "url": "https://instacart.careers/job/?gh_jid=8474578"
+ },
+ "greenhouse:instacart:8474614": {
+  "company": "instacart",
+  "first_seen": "2026-12-11T09:57:09+00:00",
+  "job_id": "8474614",
+  "location": "United States - Remote",
+  "posted_at": "2026-12-10T17:26:42-05:00",
+  "source": "greenhouse",
+  "title": "Senior Sales Executive, Off-Platform",
+  "url": "https://instacart.careers/job/?gh_jid=8474614"
+ },
  "greenhouse:launchdarkly:7588897003": {
   "company": "launchdarkly",
   "first_seen": "2026-11-07T23:23:44+00:00",
@@ -112959,6 +113589,16 @@
   "title": "Executive Assistant to the CRO",
   "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/7983993003"
  },
+ "greenhouse:launchdarkly:7986944003": {
+  "company": "launchdarkly",
+  "first_seen": "2026-12-11T09:57:33+00:00",
+  "job_id": "7986944003",
+  "location": "Remote - US Central",
+  "posted_at": "2026-09-11T09:55:20-04:00",
+  "source": "greenhouse",
+  "title": "Senior Enterprise Account Executive - Central",
+  "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/7986944003"
+ },
  "greenhouse:launchdarkly:7991696003": {
   "company": "launchdarkly",
   "first_seen": "2026-09-17T16:06:40+00:00",
@@ -112969,25 +113609,15 @@
   "title": "Head of Corporate Marketing",
   "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/7991696003"
  },
- "greenhouse:launchdarkly:7992914003": {
+ "greenhouse:launchdarkly:7991855003": {
   "company": "launchdarkly",
-  "first_seen": "2026-09-11T22:14:07+00:00",
-  "job_id": "7992914003",
-  "location": "Remote - US",
-  "posted_at": "2026-09-11T16:43:52-04:00",
+  "first_seen": "2026-12-11T09:57:33+00:00",
+  "job_id": "7991855003",
+  "location": "Remote - US East",
+  "posted_at": "2026-09-11T09:58:03-04:00",
   "source": "greenhouse",
-  "title": "Senior Growth Marketing Analyst",
-  "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/7992914003"
- },
- "greenhouse:launchdarkly:7993283003": {
-  "company": "launchdarkly",
-  "first_seen": "2026-09-12T02:39:41+00:00",
-  "job_id": "7993283003",
-  "location": "Remote - US",
-  "posted_at": "2026-09-11T18:43:24-04:00",
-  "source": "greenhouse",
-  "title": "Corporate Account Executive",
-  "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/7993283003"
+  "title": "Senior Enterprise Account Executive - East",
+  "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/7991855003"
  },
  "greenhouse:launchdarkly:7996274003": {
   "company": "launchdarkly",
@@ -113549,6 +114179,26 @@
   "title": "Head of Procurement",
   "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/8225776003"
  },
+ "greenhouse:launchdarkly:8231723003": {
+  "company": "launchdarkly",
+  "first_seen": "2026-12-11T09:57:33+00:00",
+  "job_id": "8231723003",
+  "location": "Remote - US",
+  "posted_at": "2026-12-10T18:47:00-05:00",
+  "source": "greenhouse",
+  "title": "Global Partner Program Director",
+  "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/8231723003"
+ },
+ "greenhouse:launchdarkly:8231767003": {
+  "company": "launchdarkly",
+  "first_seen": "2026-12-11T09:57:33+00:00",
+  "job_id": "8231767003",
+  "location": "Remote - US",
+  "posted_at": "2026-12-10T18:42:41-05:00",
+  "source": "greenhouse",
+  "title": "Senior Partner Account Manager, SI/GSI",
+  "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/8231767003"
+ },
  "greenhouse:lyft:8430552002": {
   "company": "lyft",
   "first_seen": "2026-11-07T23:23:20+00:00",
@@ -113859,6 +114509,36 @@
   "title": "Ing\u00e9nieur Logiciel Android, Lyft Solutions Urbaines",
   "url": "https://app.careerpuck.com/job-board/lyft/job/8743515002?gh_jid=8743515002"
  },
+ "greenhouse:lyft:8767697002": {
+  "company": "lyft",
+  "first_seen": "2026-12-11T09:57:09+00:00",
+  "job_id": "8767697002",
+  "location": "Toronto, Canada",
+  "posted_at": "2026-09-11T12:48:11-04:00",
+  "source": "greenhouse",
+  "title": "Data Science Intern, Algorithms (Summer 2027 - Toronto)",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002"
+ },
+ "greenhouse:lyft:8767710002": {
+  "company": "lyft",
+  "first_seen": "2026-12-11T09:57:09+00:00",
+  "job_id": "8767710002",
+  "location": "Toronto, Canada",
+  "posted_at": "2026-09-11T12:48:00-04:00",
+  "source": "greenhouse",
+  "title": "Software Engineer Intern, Backend (Summer 2027 - Toronto)",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002"
+ },
+ "greenhouse:lyft:8767723002": {
+  "company": "lyft",
+  "first_seen": "2026-12-11T09:57:09+00:00",
+  "job_id": "8767723002",
+  "location": "San Francisco, CA",
+  "posted_at": "2026-09-11T12:47:05-04:00",
+  "source": "greenhouse",
+  "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002"
+ },
  "greenhouse:lyft:8777403002": {
   "company": "lyft",
   "first_seen": "2026-12-03T17:43:21+00:00",
@@ -113899,15 +114579,15 @@
   "title": "Director, Trust & Safety",
   "url": "https://app.careerpuck.com/job-board/lyft/job/8782314002?gh_jid=8782314002"
  },
- "greenhouse:lyft:8787530002": {
+ "greenhouse:lyft:8790623002": {
   "company": "lyft",
-  "first_seen": "2026-09-11T22:13:41+00:00",
-  "job_id": "8787530002",
-  "location": "Phoenix, AZ",
-  "posted_at": "2026-09-11T16:45:41-04:00",
+  "first_seen": "2026-12-11T09:57:09+00:00",
+  "job_id": "8790623002",
+  "location": "Toronto, Canada",
+  "posted_at": "2026-09-11T12:00:17-04:00",
   "source": "greenhouse",
-  "title": "Operations Associate",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8787530002?gh_jid=8787530002"
+  "title": "Business Systems Engineer, Intelligent Automation",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8790623002?gh_jid=8790623002"
  },
  "greenhouse:lyft:8790689002": {
   "company": "lyft",
@@ -113929,15 +114609,65 @@
   "title": "Sr. Associate, Compassionate Care (Overnight)",
   "url": "https://app.careerpuck.com/job-board/lyft/job/8792128002?gh_jid=8792128002"
  },
- "greenhouse:lyft:8802198002": {
+ "greenhouse:lyft:8795875002": {
   "company": "lyft",
-  "first_seen": "2026-09-11T22:13:41+00:00",
-  "job_id": "8802198002",
-  "location": "New York, NY",
-  "posted_at": "2026-09-11T15:20:57-04:00",
+  "first_seen": "2026-12-11T09:57:09+00:00",
+  "job_id": "8795875002",
+  "location": "Toronto, Canada",
+  "posted_at": "2026-09-11T11:58:54-04:00",
   "source": "greenhouse",
-  "title": "Data Analyst Intern (Summer 2027)",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8802198002?gh_jid=8802198002"
+  "title": "Senior Software Engineer, Data Pipelines",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8795875002?gh_jid=8795875002"
+ },
+ "greenhouse:lyft:8796124002": {
+  "company": "lyft",
+  "first_seen": "2026-12-11T09:57:09+00:00",
+  "job_id": "8796124002",
+  "location": "New York, NY",
+  "posted_at": "2026-09-11T12:47:07-04:00",
+  "source": "greenhouse",
+  "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002"
+ },
+ "greenhouse:lyft:8797069002": {
+  "company": "lyft",
+  "first_seen": "2026-12-11T09:57:09+00:00",
+  "job_id": "8797069002",
+  "location": "Toronto, Canada",
+  "posted_at": "2026-09-11T13:50:25-04:00",
+  "source": "greenhouse",
+  "title": "UX Research Intern (Summer 2027)",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002"
+ },
+ "greenhouse:lyft:8797376002": {
+  "company": "lyft",
+  "first_seen": "2026-12-11T09:57:09+00:00",
+  "job_id": "8797376002",
+  "location": "Toronto, Canada",
+  "posted_at": "2026-09-11T12:48:58-04:00",
+  "source": "greenhouse",
+  "title": "Data Engineer Intern (Summer 2027)",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002"
+ },
+ "greenhouse:lyft:8797819002": {
+  "company": "lyft",
+  "first_seen": "2026-12-11T09:57:09+00:00",
+  "job_id": "8797819002",
+  "location": "Mexico City, Mexico",
+  "posted_at": "2026-09-11T12:50:07-04:00",
+  "source": "greenhouse",
+  "title": "Software Engineer Intern, Frontend (Summer 2027)",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8797819002?gh_jid=8797819002"
+ },
+ "greenhouse:lyft:8797859002": {
+  "company": "lyft",
+  "first_seen": "2026-12-11T09:57:09+00:00",
+  "job_id": "8797859002",
+  "location": "Toronto, Canada",
+  "posted_at": "2026-09-11T12:48:36-04:00",
+  "source": "greenhouse",
+  "title": "Software Engineer Intern, Fullstack (Summer 2027 - Toronto)",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002"
  },
  "greenhouse:lyft:8802222002": {
   "company": "lyft",
@@ -113948,16 +114678,6 @@
   "source": "greenhouse",
   "title": "Business Systems Engineer Intern, Finance Technology (Summer 2027)",
   "url": "https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002"
- },
- "greenhouse:lyft:8802332002": {
-  "company": "lyft",
-  "first_seen": "2026-09-11T22:13:41+00:00",
-  "job_id": "8802332002",
-  "location": "Toronto, Canada",
-  "posted_at": "2026-09-11T15:58:05-04:00",
-  "source": "greenhouse",
-  "title": "Software Engineer Intern, Machine Learning (Summer 2027)",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002"
  },
  "greenhouse:lyft:8806552002": {
   "company": "lyft",
@@ -116059,6 +116779,16 @@
   "title": "Senior Software Engineer, Rider",
   "url": "https://app.careerpuck.com/job-board/lyft/job/8979067002?gh_jid=8979067002"
  },
+ "greenhouse:lyft:8979257002": {
+  "company": "lyft",
+  "first_seen": "2026-12-11T09:57:09+00:00",
+  "job_id": "8979257002",
+  "location": "Mexico City, Mexico",
+  "posted_at": "2026-12-10T19:13:07-05:00",
+  "source": "greenhouse",
+  "title": "Data Engineer, Safety & Customer Care",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002"
+ },
  "greenhouse:mixpanel:7943560": {
   "company": "mixpanel",
   "first_seen": "2026-11-07T23:23:44+00:00",
@@ -116228,6 +116958,16 @@
   "source": "greenhouse",
   "title": "Marketing Systems Engineer",
   "url": "https://job-boards.greenhouse.io/mixpanel/jobs/8194551"
+ },
+ "greenhouse:mixpanel:8194560": {
+  "company": "mixpanel",
+  "first_seen": "2026-12-11T09:57:34+00:00",
+  "job_id": "8194560",
+  "location": "Bengaluru, Karnataka, India (Hybrid)",
+  "posted_at": "2026-09-11T07:14:10-04:00",
+  "source": "greenhouse",
+  "title": "Senior Account Executive, India",
+  "url": "https://job-boards.greenhouse.io/mixpanel/jobs/8194560"
  },
  "greenhouse:mixpanel:8198277": {
   "company": "mixpanel",
@@ -118419,6 +119159,16 @@
   "title": "Technical Account Manager",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8120184"
  },
+ "greenhouse:mongodb:8121701": {
+  "company": "mongodb",
+  "first_seen": "2026-12-11T09:57:00+00:00",
+  "job_id": "8121701",
+  "location": "Bengaluru; Gurugram",
+  "posted_at": "2026-09-11T09:41:26-04:00",
+  "source": "greenhouse",
+  "title": "Senior Sales Compensation Engineer",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8121701"
+ },
  "greenhouse:mongodb:8122748": {
   "company": "mongodb",
   "first_seen": "2026-09-15T09:08:45+00:00",
@@ -118438,6 +119188,16 @@
   "source": "greenhouse",
   "title": "Salesforce Developer III",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8122751"
+ },
+ "greenhouse:mongodb:8127995": {
+  "company": "mongodb",
+  "first_seen": "2026-12-11T09:57:00+00:00",
+  "job_id": "8127995",
+  "location": "Cork, Ireland; Dublin, Ireland",
+  "posted_at": "2026-09-11T08:59:36-04:00",
+  "source": "greenhouse",
+  "title": "Senior Staff Product Manager, Atlas Clusters",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8127995"
  },
  "greenhouse:mongodb:8128356": {
   "company": "mongodb",
@@ -118809,6 +119569,16 @@
   "title": "Staff Engineer, Atlas Agent Engine",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8173737"
  },
+ "greenhouse:mongodb:8173745": {
+  "company": "mongodb",
+  "first_seen": "2026-12-11T09:57:00+00:00",
+  "job_id": "8173745",
+  "location": "Gurugram",
+  "posted_at": "2026-09-11T12:03:54-04:00",
+  "source": "greenhouse",
+  "title": "Senior Recruiter",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8173745"
+ },
  "greenhouse:mongodb:8173795": {
   "company": "mongodb",
   "first_seen": "2026-12-04T10:04:01+00:00",
@@ -119008,6 +119778,16 @@
   "source": "greenhouse",
   "title": "Senior Recruiter",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8195237"
+ },
+ "greenhouse:mongodb:8195324": {
+  "company": "mongodb",
+  "first_seen": "2026-12-11T09:57:00+00:00",
+  "job_id": "8195324",
+  "location": "Stockholm",
+  "posted_at": "2026-09-11T10:03:29-04:00",
+  "source": "greenhouse",
+  "title": "Enterprise Account Executive",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8195324"
  },
  "greenhouse:mongodb:8200434": {
   "company": "mongodb",
@@ -122859,6 +123639,36 @@
   "title": "Director, Analytics",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8456862"
  },
+ "greenhouse:mongodb:8457355": {
+  "company": "mongodb",
+  "first_seen": "2026-12-11T09:57:00+00:00",
+  "job_id": "8457355",
+  "location": "Seattle",
+  "posted_at": "2026-12-10T15:20:46-05:00",
+  "source": "greenhouse",
+  "title": "Senior Solutions Architect",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8457355"
+ },
+ "greenhouse:mongodb:8457358": {
+  "company": "mongodb",
+  "first_seen": "2026-12-11T09:57:00+00:00",
+  "job_id": "8457358",
+  "location": "Denver",
+  "posted_at": "2026-12-10T15:21:09-05:00",
+  "source": "greenhouse",
+  "title": "Senior Solutions Architect",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8457358"
+ },
+ "greenhouse:mongodb:8457368": {
+  "company": "mongodb",
+  "first_seen": "2026-12-11T09:57:00+00:00",
+  "job_id": "8457368",
+  "location": "Seattle",
+  "posted_at": "2026-12-10T15:21:29-05:00",
+  "source": "greenhouse",
+  "title": "Senior Solutions Architect",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8457368"
+ },
  "greenhouse:mongodb:8458372": {
   "company": "mongodb",
   "first_seen": "2026-12-07T21:16:24+00:00",
@@ -122869,6 +123679,16 @@
   "title": "Regional Director, Commercial Account Management",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8458372"
  },
+ "greenhouse:mongodb:8461060": {
+  "company": "mongodb",
+  "first_seen": "2026-12-11T09:57:00+00:00",
+  "job_id": "8461060",
+  "location": "Seoul",
+  "posted_at": "2026-12-11T02:08:28-05:00",
+  "source": "greenhouse",
+  "title": "Regional Director, Enterprise, Growth",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461060"
+ },
  "greenhouse:mongodb:8461650": {
   "company": "mongodb",
   "first_seen": "2026-12-08T09:20:52+00:00",
@@ -122878,6 +123698,16 @@
   "source": "greenhouse",
   "title": "Technical Services Engineer",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
+ },
+ "greenhouse:mongodb:8461651": {
+  "company": "mongodb",
+  "first_seen": "2026-12-11T09:57:00+00:00",
+  "job_id": "8461651",
+  "location": "Japan",
+  "posted_at": "2026-12-11T01:32:00-05:00",
+  "source": "greenhouse",
+  "title": "(Senior) Legal Counsel",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461651"
  },
  "greenhouse:mongodb:8462604": {
   "company": "mongodb",
@@ -123048,6 +123878,16 @@
   "source": "greenhouse",
   "title": "Senior Vice President, Global Partner Ecosystem",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8463016"
+ },
+ "greenhouse:mongodb:8463916": {
+  "company": "mongodb",
+  "first_seen": "2026-12-11T09:57:00+00:00",
+  "job_id": "8463916",
+  "location": "Sydney",
+  "posted_at": "2026-12-11T03:02:10-05:00",
+  "source": "greenhouse",
+  "title": "Technical Services Engineer",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8463916"
  },
  "greenhouse:mongodb:8464509": {
   "company": "mongodb",
@@ -125479,6 +126319,16 @@
   "title": "Senior Account Executive - Enterprise Sales (Japan)(\u62c5\u5f53\u9818\u57df\uff1a\u88fd\u9020\u30fb\u91d1\u878d\u696d\u754c\uff09",
   "url": "https://job-boards.greenhouse.io/newrelic/jobs/5465612008"
  },
+ "greenhouse:newrelic:5465979008": {
+  "company": "newrelic",
+  "first_seen": "2026-12-11T09:57:10+00:00",
+  "job_id": "5465979008",
+  "location": "Hyderabad, India",
+  "posted_at": "2026-12-11T02:27:01-05:00",
+  "source": "greenhouse",
+  "title": "Director, Software Engineering",
+  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5465979008"
+ },
  "greenhouse:newrelic:5466987008": {
   "company": "newrelic",
   "first_seen": "2026-10-30T23:30:09+00:00",
@@ -125719,6 +126569,26 @@
   "title": "Manager, GTM Planning, Systems & Automation",
   "url": "https://job-boards.greenhouse.io/newrelic/jobs/5506721008"
  },
+ "greenhouse:newrelic:5507993008": {
+  "company": "newrelic",
+  "first_seen": "2026-12-11T09:57:10+00:00",
+  "job_id": "5507993008",
+  "location": "San Francisco, California, USA",
+  "posted_at": "2026-12-10T15:45:38-05:00",
+  "source": "greenhouse",
+  "title": "Senior Technical Success Manager",
+  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5507993008"
+ },
+ "greenhouse:newrelic:5508017008": {
+  "company": "newrelic",
+  "first_seen": "2026-12-11T09:57:10+00:00",
+  "job_id": "5508017008",
+  "location": "San Francisco, California, USA",
+  "posted_at": "2026-12-10T19:51:35-05:00",
+  "source": "greenhouse",
+  "title": "Chief of Staff to CEO ",
+  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5508017008"
+ },
  "greenhouse:observeai:5153312008": {
   "company": "observeai",
   "first_seen": "2026-11-11T04:11:01+00:00",
@@ -125748,16 +126618,6 @@
   "source": "greenhouse",
   "title": "Strategic Account Executive",
   "url": "https://www.observe.ai/position?gh_jid=5275149008"
- },
- "greenhouse:observeai:5365919008": {
-  "company": "observeai",
-  "first_seen": "2026-09-12T02:39:18+00:00",
-  "job_id": "5365919008",
-  "location": "Canada",
-  "posted_at": "2026-09-11T18:47:06-04:00",
-  "source": "greenhouse",
-  "title": "AI Agent Engineer, Client Facing",
-  "url": "https://www.observe.ai/position?gh_jid=5365919008"
  },
  "greenhouse:observeai:5389451008": {
   "company": "observeai",
@@ -126298,6 +127158,16 @@
   "source": "greenhouse",
   "title": "Principal Software Engineer",
   "url": "https://www.okta.com/company/careers/opportunity/7741663?gh_jid=7741663"
+ },
+ "greenhouse:okta:7744555": {
+  "company": "okta",
+  "first_seen": "2026-12-11T09:57:35+00:00",
+  "job_id": "7744555",
+  "location": "Bengaluru, India",
+  "posted_at": "2026-09-11T00:35:43-04:00",
+  "source": "greenhouse",
+  "title": " Senior Software Engineer in Test",
+  "url": "https://www.okta.com/company/careers/opportunity/7744555?gh_jid=7744555"
  },
  "greenhouse:okta:7765038": {
   "company": "okta",
@@ -127838,16 +128708,6 @@
   "source": "greenhouse",
   "title": "Senior Systems Engineer, Productivity Engineering",
   "url": "https://www.okta.com/company/careers/opportunity/8193328?gh_jid=8193328"
- },
- "greenhouse:okta:8194325": {
-  "company": "okta",
-  "first_seen": "2026-09-11T22:14:08+00:00",
-  "job_id": "8194325",
-  "location": "Toronto, Ontario, Canada",
-  "posted_at": "2026-09-11T16:43:29-04:00",
-  "source": "greenhouse",
-  "title": "Senior Design Operations Program Manager - Agentic Design",
-  "url": "https://www.okta.com/company/careers/opportunity/8194325?gh_jid=8194325"
  },
  "greenhouse:okta:8196040": {
   "company": "okta",
@@ -132439,6 +133299,16 @@
   "title": "Federal Sales Manager - Civilian",
   "url": "https://www.okta.com/company/careers/opportunity/8458365?gh_jid=8458365"
  },
+ "greenhouse:okta:8463503": {
+  "company": "okta",
+  "first_seen": "2026-12-11T09:57:35+00:00",
+  "job_id": "8463503",
+  "location": "Canada Remote",
+  "posted_at": "2026-12-10T16:53:24-05:00",
+  "source": "greenhouse",
+  "title": "Senior Software Engineer, Core Service Interfaces",
+  "url": "https://www.okta.com/company/careers/opportunity/8463503?gh_jid=8463503"
+ },
  "greenhouse:okta:8463935": {
   "company": "okta",
   "first_seen": "2026-12-08T22:55:55+00:00",
@@ -132508,6 +133378,26 @@
   "source": "greenhouse",
   "title": "Principal People Business Partner",
   "url": "https://www.okta.com/company/careers/opportunity/8470500?gh_jid=8470500"
+ },
+ "greenhouse:okta:8472498": {
+  "company": "okta",
+  "first_seen": "2026-12-11T09:57:35+00:00",
+  "job_id": "8472498",
+  "location": "Bengaluru",
+  "posted_at": "2026-12-11T03:38:52-05:00",
+  "source": "greenhouse",
+  "title": "Staff Data Platform Engineer",
+  "url": "https://www.okta.com/company/careers/opportunity/8472498?gh_jid=8472498"
+ },
+ "greenhouse:okta:8474698": {
+  "company": "okta",
+  "first_seen": "2026-12-11T09:57:35+00:00",
+  "job_id": "8474698",
+  "location": "San Francisco, CA, United States",
+  "posted_at": "2026-12-10T18:54:29-05:00",
+  "source": "greenhouse",
+  "title": "Executive Technical Producer",
+  "url": "https://www.okta.com/company/careers/opportunity/8474698?gh_jid=8474698"
  },
  "greenhouse:pagerduty:5707881004": {
   "company": "pagerduty",
@@ -132708,6 +133598,16 @@
   "source": "greenhouse",
   "title": "Sr. Product & Design Operations Manager",
   "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6186168004"
+ },
+ "greenhouse:pagerduty:6186221004": {
+  "company": "pagerduty",
+  "first_seen": "2026-12-11T09:57:35+00:00",
+  "job_id": "6186221004",
+  "location": "San Francisco",
+  "posted_at": "2026-09-11T10:15:09-04:00",
+  "source": "greenhouse",
+  "title": "Enterprise Account Executive (San Francisco)",
+  "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6186221004"
  },
  "greenhouse:pagerduty:6186821004": {
   "company": "pagerduty",
@@ -134128,16 +135028,6 @@
   "source": "greenhouse",
   "title": "Lead Client Partner (tvScientific)",
   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8129668"
- },
- "greenhouse:pinterest:8130612": {
-  "company": "pinterest",
-  "first_seen": "2026-09-12T02:39:19+00:00",
-  "job_id": "8130612",
-  "location": "New York, NY, US",
-  "posted_at": "2026-09-11T18:40:19-04:00",
-  "source": "greenhouse",
-  "title": "Client Account Manager II (tvScientific)",
-  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8130612"
  },
  "greenhouse:pinterest:8130616": {
   "company": "pinterest",
@@ -135889,6 +136779,16 @@
   "title": "Staff Product Manager, Privacy",
   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8357828"
  },
+ "greenhouse:pinterest:8359577": {
+  "company": "pinterest",
+  "first_seen": "2026-12-11T09:57:11+00:00",
+  "job_id": "8359577",
+  "location": "San Francisco, CA, US; Remote, US",
+  "posted_at": "2026-12-10T19:14:15-05:00",
+  "source": "greenhouse",
+  "title": "Staff Systems Engineer, People Data",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8359577"
+ },
  "greenhouse:pinterest:8368950": {
   "company": "pinterest",
   "first_seen": "2026-11-24T04:32:50+00:00",
@@ -136168,6 +137068,16 @@
   "source": "greenhouse",
   "title": "Client Partner, UK Mid-Market ",
   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8456541"
+ },
+ "greenhouse:pinterest:8458036": {
+  "company": "pinterest",
+  "first_seen": "2026-12-11T09:57:11+00:00",
+  "job_id": "8458036",
+  "location": "San Francisco, CA, US; Remote, US",
+  "posted_at": "2026-12-10T19:37:21-05:00",
+  "source": "greenhouse",
+  "title": "Sr. Staff Technical Program Manager, Infrastructure",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8458036"
  },
  "greenhouse:pinterest:8464429": {
   "company": "pinterest",
@@ -137569,16 +138479,6 @@
   "title": "Creative Strategist (M&E/Retail)",
   "url": "https://job-boards.greenhouse.io/reddit/jobs/8191664"
  },
- "greenhouse:reddit:8192057": {
-  "company": "reddit",
-  "first_seen": "2026-09-12T02:39:19+00:00",
-  "job_id": "8192057",
-  "location": "Remote - United States",
-  "posted_at": "2026-09-11T18:42:55-04:00",
-  "source": "greenhouse",
-  "title": "Senior Software Engineer, Community Builders",
-  "url": "https://job-boards.greenhouse.io/reddit/jobs/8192057"
- },
  "greenhouse:reddit:8192369": {
   "company": "reddit",
   "first_seen": "2026-09-14T17:28:33+00:00",
@@ -137588,6 +138488,16 @@
   "source": "greenhouse",
   "title": "International Payroll Analyst",
   "url": "https://job-boards.greenhouse.io/reddit/jobs/8192369"
+ },
+ "greenhouse:reddit:8194576": {
+  "company": "reddit",
+  "first_seen": "2026-12-11T09:57:12+00:00",
+  "job_id": "8194576",
+  "location": "Remote - United States",
+  "posted_at": "2026-09-11T00:36:55-04:00",
+  "source": "greenhouse",
+  "title": "Frontend Engineer, Ads",
+  "url": "https://job-boards.greenhouse.io/reddit/jobs/8194576"
  },
  "greenhouse:reddit:8196302": {
   "company": "reddit",
@@ -137608,26 +138518,6 @@
   "source": "greenhouse",
   "title": "Senior Client Partner, Mid-Market (B2C Services Acquisitions)",
   "url": "https://job-boards.greenhouse.io/reddit/jobs/8196990"
- },
- "greenhouse:reddit:8198102": {
-  "company": "reddit",
-  "first_seen": "2026-09-12T02:39:19+00:00",
-  "job_id": "8198102",
-  "location": "Remote - United States",
-  "posted_at": "2026-09-11T18:27:39-04:00",
-  "source": "greenhouse",
-  "title": "Front End Software Engineer, Media Player",
-  "url": "https://job-boards.greenhouse.io/reddit/jobs/8198102"
- },
- "greenhouse:reddit:8198130": {
-  "company": "reddit",
-  "first_seen": "2026-09-12T02:39:19+00:00",
-  "job_id": "8198130",
-  "location": "Remote - United States",
-  "posted_at": "2026-09-11T18:46:20-04:00",
-  "source": "greenhouse",
-  "title": "Senior Frontend Engineer, Home Experience",
-  "url": "https://job-boards.greenhouse.io/reddit/jobs/8198130"
  },
  "greenhouse:reddit:8201359": {
   "company": "reddit",
@@ -138758,6 +139648,16 @@
   "source": "greenhouse",
   "title": "Senior Client Account Manager, Large Customer Sales (Financial Services)",
   "url": "https://job-boards.greenhouse.io/reddit/jobs/8411910"
+ },
+ "greenhouse:reddit:8414757": {
+  "company": "reddit",
+  "first_seen": "2026-12-11T09:57:12+00:00",
+  "job_id": "8414757",
+  "location": "New York City, NY",
+  "posted_at": "2026-12-10T18:54:44-05:00",
+  "source": "greenhouse",
+  "title": "Senior Technical Solutions Manager, API",
+  "url": "https://job-boards.greenhouse.io/reddit/jobs/8414757"
  },
  "greenhouse:reddit:8414836": {
   "company": "reddit",
@@ -143898,16 +144798,6 @@
   "source": "greenhouse",
   "title": "Enterprise Customer Success Manager",
   "url": "https://www.samsara.com/company/careers/roles/8195432?gh_jid=8195432"
- },
- "greenhouse:samsara:8198243": {
-  "company": "samsara",
-  "first_seen": "2026-09-12T02:39:20+00:00",
-  "job_id": "8198243",
-  "location": "Remote - US",
-  "posted_at": "2026-09-11T19:46:55-04:00",
-  "source": "greenhouse",
-  "title": "Mid-Market Account Executive - Public Sector  (TOLA)",
-  "url": "https://www.samsara.com/company/careers/roles/8198243?gh_jid=8198243"
  },
  "greenhouse:samsara:8202839": {
   "company": "samsara",
@@ -151529,6 +152419,16 @@
   "title": "Senior Staff Software Engineer, Agentic Platform",
   "url": "https://job-boards.greenhouse.io/tide/jobs/7703992003"
  },
+ "greenhouse:tide:7712994003": {
+  "company": "tide",
+  "first_seen": "2026-12-11T09:56:48+00:00",
+  "job_id": "7712994003",
+  "location": "India, Hyderabad",
+  "posted_at": "2026-12-10T14:34:27-05:00",
+  "source": "greenhouse",
+  "title": "Salesforce Admin",
+  "url": "https://job-boards.greenhouse.io/tide/jobs/7712994003"
+ },
  "greenhouse:tide:7719644003": {
   "company": "tide",
   "first_seen": "2026-11-20T16:34:43+00:00",
@@ -154319,6 +155219,16 @@
   "title": "Strategic Account Executive",
   "url": "https://job-boards.greenhouse.io/twilio/jobs/8160532"
  },
+ "greenhouse:twilio:8175075": {
+  "company": "twilio",
+  "first_seen": "2026-12-11T09:57:15+00:00",
+  "job_id": "8175075",
+  "location": "Remote - Brazil; Remote - Colombia",
+  "posted_at": "2026-09-11T13:21:13-04:00",
+  "source": "greenhouse",
+  "title": "Director, LATAM Carrier Relations",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8175075"
+ },
  "greenhouse:twilio:8178588": {
   "company": "twilio",
   "first_seen": "2026-09-15T22:42:38+00:00",
@@ -154408,16 +155318,6 @@
   "source": "greenhouse",
   "title": "Compliance Operations Specialist 1",
   "url": "https://job-boards.greenhouse.io/twilio/jobs/8197328"
- },
- "greenhouse:twilio:8197775": {
-  "company": "twilio",
-  "first_seen": "2026-09-11T22:13:47+00:00",
-  "job_id": "8197775",
-  "location": "Remote - US",
-  "posted_at": "2026-09-11T16:44:01-04:00",
-  "source": "greenhouse",
-  "title": "Principal PR Manager",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8197775"
  },
  "greenhouse:twilio:8201128": {
   "company": "twilio",
@@ -155839,6 +156739,16 @@
   "title": "Software Engineer - Platform Engineering",
   "url": "https://job-boards.greenhouse.io/twilio/jobs/8385593"
  },
+ "greenhouse:twilio:8385595": {
+  "company": "twilio",
+  "first_seen": "2026-12-11T09:57:16+00:00",
+  "job_id": "8385595",
+  "location": "Remote - US",
+  "posted_at": "2026-12-10T16:41:06-05:00",
+  "source": "greenhouse",
+  "title": "Senior Manager, Software Engineering, Ola",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8385595"
+ },
  "greenhouse:twilio:8385881": {
   "company": "twilio",
   "first_seen": "2026-11-17T12:41:13+00:00",
@@ -156399,6 +157309,36 @@
   "title": "Strategic Account Executive",
   "url": "https://job-boards.greenhouse.io/twilio/jobs/8464885"
  },
+ "greenhouse:twilio:8469226": {
+  "company": "twilio",
+  "first_seen": "2026-12-11T09:57:16+00:00",
+  "job_id": "8469226",
+  "location": "Remote - Japan",
+  "posted_at": "2026-12-11T03:10:20-05:00",
+  "source": "greenhouse",
+  "title": "Senior Strategic Account Executive",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8469226"
+ },
+ "greenhouse:twilio:8469228": {
+  "company": "twilio",
+  "first_seen": "2026-12-11T09:57:16+00:00",
+  "job_id": "8469228",
+  "location": "Remote - Japan",
+  "posted_at": "2026-12-11T02:34:51-05:00",
+  "source": "greenhouse",
+  "title": "Technical Support engineer 2",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8469228"
+ },
+ "greenhouse:twilio:8469230": {
+  "company": "twilio",
+  "first_seen": "2026-12-11T09:57:16+00:00",
+  "job_id": "8469230",
+  "location": "Remote - Japan",
+  "posted_at": "2026-12-11T02:46:03-05:00",
+  "source": "greenhouse",
+  "title": "Senior Partner Development Manager",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8469230"
+ },
  "greenhouse:twilio:8469295": {
   "company": "twilio",
   "first_seen": "2026-12-10T02:06:09+00:00",
@@ -156418,6 +157358,16 @@
   "source": "greenhouse",
   "title": "Regulated Verticals Senior Strategic Account Executive",
   "url": "https://job-boards.greenhouse.io/twilio/jobs/8469581"
+ },
+ "greenhouse:twilio:8470849": {
+  "company": "twilio",
+  "first_seen": "2026-12-11T09:57:16+00:00",
+  "job_id": "8470849",
+  "location": "Remote - US",
+  "posted_at": "2026-12-10T16:45:26-05:00",
+  "source": "greenhouse",
+  "title": "Software Engineer (L3)",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8470849"
  },
  "greenhouse:typeface:4617046007": {
   "company": "typeface",
@@ -157188,6 +158138,26 @@
   "source": "greenhouse",
   "title": "Member of the Technical Staff - Data Platform",
   "url": "https://job-boards.greenhouse.io/vercel/jobs/6188400004"
+ },
+ "greenhouse:vercel:6188894004": {
+  "company": "vercel",
+  "first_seen": "2026-12-11T09:57:36+00:00",
+  "job_id": "6188894004",
+  "location": "Hybrid - San Francisco, New York City, Austin",
+  "posted_at": "2026-09-11T11:38:49-04:00",
+  "source": "greenhouse",
+  "title": "Senior Partner Programs Manager",
+  "url": "https://job-boards.greenhouse.io/vercel/jobs/6188894004"
+ },
+ "greenhouse:vercel:6188898004": {
+  "company": "vercel",
+  "first_seen": "2026-12-11T09:57:36+00:00",
+  "job_id": "6188898004",
+  "location": "Hybrid - San Francisco, New York City, Austin",
+  "posted_at": "2026-09-11T11:38:04-04:00",
+  "source": "greenhouse",
+  "title": "Strategic Product Partnerships Lead",
+  "url": "https://job-boards.greenhouse.io/vercel/jobs/6188898004"
  },
  "greenhouse:vercel:6195153004": {
   "company": "vercel",
@@ -159548,16 +160518,6 @@
   "source": "greenhouse",
   "title": "Senior Project Manager",
   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5225783007"
- },
- "greenhouse:zscaler:5225785007": {
-  "company": "zscaler",
-  "first_seen": "2026-09-12T02:39:45+00:00",
-  "job_id": "5225785007",
-  "location": "Remote - D.C., USA; Remote - North Carolina, USA",
-  "posted_at": "2026-09-11T18:54:28-04:00",
-  "source": "greenhouse",
-  "title": "Sales Account Executive - FED DoW",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5225785007"
  },
  "greenhouse:zscaler:5225789007": {
   "company": "zscaler",
@@ -163389,6 +164349,16 @@
   "title": "Senior Sales Engineer",
   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5284060007"
  },
+ "greenhouse:zscaler:5284062007": {
+  "company": "zscaler",
+  "first_seen": "2026-12-11T09:57:37+00:00",
+  "job_id": "5284062007",
+  "location": "Tokyo, JPN",
+  "posted_at": "2026-12-10T21:05:01-05:00",
+  "source": "greenhouse",
+  "title": "Sales Engineer, Telco and Government",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5284062007"
+ },
  "greenhouse:zscaler:5284064007": {
   "company": "zscaler",
   "first_seen": "2026-11-11T22:30:58+00:00",
@@ -164639,6 +165609,16 @@
   "title": "Product Sales Account Executive",
   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5321138007"
  },
+ "greenhouse:zscaler:5321144007": {
+  "company": "zscaler",
+  "first_seen": "2026-12-11T09:57:37+00:00",
+  "job_id": "5321144007",
+  "location": "Remote - Costa Rica",
+  "posted_at": "2026-12-10T17:01:19-05:00",
+  "source": "greenhouse",
+  "title": "Senior Project Manager - Zscaler Academy",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5321144007"
+ },
  "lever:hevodata:21fbe701-e71b-4f45-b865-a497a62a6482": {
   "company": "hevodata",
   "first_seen": "2026-11-25T13:47:06+00:00",
@@ -165709,16 +166689,6 @@
   "title": "Manager-Tech Ops Engineering",
   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010416"
  },
- "oraclecloud:amex:26010497": {
-  "company": "amex",
-  "first_seen": "2026-09-12T02:39:36+00:00",
-  "job_id": "26010497",
-  "location": "New York, NY, United States, Phoenix, AZ, United States",
-  "posted_at": "2026-09-11",
-  "source": "oraclecloud",
-  "title": "Sr Manager-Digital Product Management- EDAI",
-  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010497"
- },
  "oraclecloud:amex:26010553": {
   "company": "amex",
   "first_seen": "2026-09-15T09:12:13+00:00",
@@ -165938,6 +166908,16 @@
   "source": "oraclecloud",
   "title": "Senior Software Engineer II",
   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011685"
+ },
+ "oraclecloud:amex:26011758": {
+  "company": "amex",
+  "first_seen": "2026-12-11T09:57:28+00:00",
+  "job_id": "26011758",
+  "location": "New York, NY, United States",
+  "posted_at": "2026-12-10",
+  "source": "oraclecloud",
+  "title": "Sr AI Engineer II - Enterprise Architecture",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011758"
  },
  "oraclecloud:amex:26011760": {
   "company": "amex",
@@ -166828,16 +167808,6 @@
   "source": "oraclecloud",
   "title": "Analyst-Risk Management",
   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013566"
- },
- "oraclecloud:amex:26013574": {
-  "company": "amex",
-  "first_seen": "2026-09-11T22:14:01+00:00",
-  "job_id": "26013574",
-  "location": "New York, NY, United States, United States",
-  "posted_at": "2026-09-11",
-  "source": "oraclecloud",
-  "title": "Business Development Manager \u2013 Amex Offers & Ads",
-  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013574"
  },
  "oraclecloud:amex:26013577": {
   "company": "amex",
@@ -183139,6 +184109,16 @@
   "title": "Apprentice",
   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017151"
  },
+ "oraclecloud:amex:26017153": {
+  "company": "amex",
+  "first_seen": "2026-12-11T09:57:28+00:00",
+  "job_id": "26017153",
+  "location": "Gurugram, HR, India",
+  "posted_at": "2026-12-11",
+  "source": "oraclecloud",
+  "title": "Apprentice",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017153"
+ },
  "oraclecloud:amex:26017154": {
   "company": "amex",
   "first_seen": "2026-12-03T17:43:39+00:00",
@@ -184209,6 +185189,16 @@
   "title": "Paralegal-Legal Affairs",
   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017473"
  },
+ "oraclecloud:amex:26017484": {
+  "company": "amex",
+  "first_seen": "2026-12-11T09:57:28+00:00",
+  "job_id": "26017484",
+  "location": "Phoenix, AZ, United States",
+  "posted_at": "2026-12-10",
+  "source": "oraclecloud",
+  "title": "Mgr-Assistant - Sales & Marketing Technology",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017484"
+ },
  "oraclecloud:amex:26017485": {
   "company": "amex",
   "first_seen": "2026-12-07T21:16:53+00:00",
@@ -184308,6 +185298,16 @@
   "source": "oraclecloud",
   "title": "Assistant Manager - Sponsorships & Experience (Dining) - (12 Month Secondment/Contract)",
   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017543"
+ },
+ "oraclecloud:amex:26017544": {
+  "company": "amex",
+  "first_seen": "2026-12-11T09:57:28+00:00",
+  "job_id": "26017544",
+  "location": "LONDON, LONDON, United Kingdom",
+  "posted_at": "2026-12-10",
+  "source": "oraclecloud",
+  "title": "Director- Product & Travel Partnerships",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017544"
  },
  "oraclecloud:amex:26017551": {
   "company": "amex",
@@ -184599,6 +185599,16 @@
   "title": "Customer Care Professional (\u5ba2\u6236\u670d\u52d9\u90e8 - \u9999\u6e2f\u5e02\u5834)",
   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017691"
  },
+ "oraclecloud:amex:26017694": {
+  "company": "amex",
+  "first_seen": "2026-12-11T09:57:28+00:00",
+  "job_id": "26017694",
+  "location": "Gurugram, HR, India",
+  "posted_at": "2026-12-11",
+  "source": "oraclecloud",
+  "title": "Senior Analyst-Data Science",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017694"
+ },
  "oraclecloud:amex:26017698": {
   "company": "amex",
   "first_seen": "2026-12-09T08:59:19+00:00",
@@ -184628,6 +185638,16 @@
   "source": "oraclecloud",
   "title": "Apprentice",
   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017702"
+ },
+ "oraclecloud:amex:26017714": {
+  "company": "amex",
+  "first_seen": "2026-12-11T09:57:28+00:00",
+  "job_id": "26017714",
+  "location": "Gurugram, HR, India",
+  "posted_at": "2026-12-11",
+  "source": "oraclecloud",
+  "title": "Analyst-Risk Management",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017714"
  },
  "oraclecloud:amex:26017716": {
   "company": "amex",
@@ -184729,6 +185749,56 @@
   "title": "Talent Acquisition Partner",
   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017757"
  },
+ "oraclecloud:amex:26017760": {
+  "company": "amex",
+  "first_seen": "2026-12-11T09:57:28+00:00",
+  "job_id": "26017760",
+  "location": "Gurugram, HR, India",
+  "posted_at": "2026-12-11",
+  "source": "oraclecloud",
+  "title": "Analyst - Quality Assurance",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017760"
+ },
+ "oraclecloud:amex:26017761": {
+  "company": "amex",
+  "first_seen": "2026-12-11T09:57:28+00:00",
+  "job_id": "26017761",
+  "location": "United States",
+  "posted_at": "2026-12-11",
+  "source": "oraclecloud",
+  "title": "Senior Manager - Digital Product Operations",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017761"
+ },
+ "oraclecloud:amex:26017762": {
+  "company": "amex",
+  "first_seen": "2026-12-11T09:57:28+00:00",
+  "job_id": "26017762",
+  "location": "Gurugram, HR, India",
+  "posted_at": "2026-12-11",
+  "source": "oraclecloud",
+  "title": "Lead Analyst",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017762"
+ },
+ "oraclecloud:amex:26017822": {
+  "company": "amex",
+  "first_seen": "2026-12-11T09:57:28+00:00",
+  "job_id": "26017822",
+  "location": "New York, NY, United States",
+  "posted_at": "2026-12-10",
+  "source": "oraclecloud",
+  "title": "Applied AI Product Sr. Manager",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017822"
+ },
+ "oraclecloud:amex:26017824": {
+  "company": "amex",
+  "first_seen": "2026-12-11T09:57:28+00:00",
+  "job_id": "26017824",
+  "location": "New York, NY, United States",
+  "posted_at": "2026-12-10",
+  "source": "oraclecloud",
+  "title": "Applied AI Product Manager",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017824"
+ },
  "oraclecloud:amex:26017825": {
   "company": "amex",
   "first_seen": "2026-12-10T19:08:47+00:00",
@@ -184758,6 +185828,36 @@
   "source": "oraclecloud",
   "title": "AML Investigations Manager",
   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017845"
+ },
+ "oraclecloud:amex:26017846": {
+  "company": "amex",
+  "first_seen": "2026-12-11T09:57:28+00:00",
+  "job_id": "26017846",
+  "location": "New York, NY, United States",
+  "posted_at": "2026-12-10",
+  "source": "oraclecloud",
+  "title": "Director- Data & Experimentation",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017846"
+ },
+ "oraclecloud:amex:26017847": {
+  "company": "amex",
+  "first_seen": "2026-12-11T09:57:28+00:00",
+  "job_id": "26017847",
+  "location": "Bangkok, Central, Thailand",
+  "posted_at": "2026-12-11",
+  "source": "oraclecloud",
+  "title": "Customer Care Professional",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017847"
+ },
+ "oraclecloud:amex:26017850": {
+  "company": "amex",
+  "first_seen": "2026-12-11T09:57:28+00:00",
+  "job_id": "26017850",
+  "location": "Hong Kong",
+  "posted_at": "2026-12-11",
+  "source": "oraclecloud",
+  "title": "Account Development Manager",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017850"
  },
  "ripplingats:rippling:001c7945-723f-4062-be44-80e1e18276a3": {
   "company": "rippling",
@@ -185379,16 +186479,6 @@
   "title": "Account Executive - Mid Market (UK/Ireland)",
   "url": "https://ats.rippling.com/rippling/jobs/1d8aeb2f-05ff-47c5-b82a-6556f08f727a"
  },
- "ripplingats:rippling:1e45687a-9be4-4dc6-aa46-98d6fd987210": {
-  "company": "rippling",
-  "first_seen": "2026-09-12T02:39:52+00:00",
-  "job_id": "1e45687a-9be4-4dc6-aa46-98d6fd987210",
-  "location": "San Francisco, CA",
-  "posted_at": null,
-  "source": "ripplingats",
-  "title": "Human Resources Generalist",
-  "url": "https://ats.rippling.com/rippling/jobs/1e45687a-9be4-4dc6-aa46-98d6fd987210"
- },
  "ripplingats:rippling:1ef152ba-8560-4465-8f9f-d60f20b4cae5": {
   "company": "rippling",
   "first_seen": "2026-11-07T23:23:54+00:00",
@@ -185598,6 +186688,16 @@
   "source": "ripplingats",
   "title": "Customer Support Manager - Benefits Marketplace ",
   "url": "https://ats.rippling.com/rippling/jobs/2598427a-cea6-41cb-a176-374d50a8df1a"
+ },
+ "ripplingats:rippling:25d693f9-e47c-4138-9f21-b8c065d1187a": {
+  "company": "rippling",
+  "first_seen": "2026-12-11T09:57:43+00:00",
+  "job_id": "25d693f9-e47c-4138-9f21-b8c065d1187a",
+  "location": "Seattle, WA",
+  "posted_at": null,
+  "source": "ripplingats",
+  "title": "Product Lead, AI Growth & Monetization",
+  "url": "https://ats.rippling.com/rippling/jobs/25d693f9-e47c-4138-9f21-b8c065d1187a"
  },
  "ripplingats:rippling:26361e78-afa0-4fd1-8877-00d1651fdd36": {
   "company": "rippling",
@@ -186868,16 +187968,6 @@
   "source": "ripplingats",
   "title": "Director, Data Cloud",
   "url": "https://ats.rippling.com/rippling/jobs/5ce67816-df4b-414d-98c2-58484a285af4"
- },
- "ripplingats:rippling:5d644235-e32c-46d1-a839-baa93cb292c1": {
-  "company": "rippling",
-  "first_seen": "2026-09-11T22:14:17+00:00",
-  "job_id": "5d644235-e32c-46d1-a839-baa93cb292c1",
-  "location": "New York, NY",
-  "posted_at": null,
-  "source": "ripplingats",
-  "title": "Director of Product, IT",
-  "url": "https://ats.rippling.com/rippling/jobs/5d644235-e32c-46d1-a839-baa93cb292c1"
  },
  "ripplingats:rippling:5d9d5873-24ed-4267-92ab-1557b9c279fd": {
   "company": "rippling",
@@ -188579,6 +189669,16 @@
   "title": "Senior Engineering Manager",
   "url": "https://ats.rippling.com/rippling/jobs/94583122-33a9-4a56-a202-2dc1eba8228c"
  },
+ "ripplingats:rippling:94ad3137-86a6-4ce2-ad70-386003921479": {
+  "company": "rippling",
+  "first_seen": "2026-12-11T09:57:43+00:00",
+  "job_id": "94ad3137-86a6-4ce2-ad70-386003921479",
+  "location": "New York, NY",
+  "posted_at": null,
+  "source": "ripplingats",
+  "title": "Senior Compensation Manager, Engineering Product and Design ",
+  "url": "https://ats.rippling.com/rippling/jobs/94ad3137-86a6-4ce2-ad70-386003921479"
+ },
  "ripplingats:rippling:94e4cad6-2edd-4601-8f68-4b8b4606f3dc": {
   "company": "rippling",
   "first_seen": "2026-10-07T03:48:20+00:00",
@@ -189359,6 +190459,16 @@
   "title": "Senior Software Engineer - Backend Leaning FullStack",
   "url": "https://ats.rippling.com/rippling/jobs/ad1b0ae1-fa55-4308-83c7-75f3c51073ae"
  },
+ "ripplingats:rippling:ad74c06c-70a9-4e18-bfa6-53f934b5f980": {
+  "company": "rippling",
+  "first_seen": "2026-12-11T09:57:43+00:00",
+  "job_id": "ad74c06c-70a9-4e18-bfa6-53f934b5f980",
+  "location": "Sydney, Australia",
+  "posted_at": null,
+  "source": "ripplingats",
+  "title": "Account Executive, Mid-Market ANZ",
+  "url": "https://ats.rippling.com/rippling/jobs/ad74c06c-70a9-4e18-bfa6-53f934b5f980"
+ },
  "ripplingats:rippling:ada61e13-84d7-416f-9390-8745dd53dea8": {
   "company": "rippling",
   "first_seen": "2026-10-07T18:21:36+00:00",
@@ -189878,6 +190988,16 @@
   "source": "ripplingats",
   "title": "Account Executive, Broker Channel (West Coast)",
   "url": "https://ats.rippling.com/rippling/jobs/bf8c1ca8-95ca-4997-b8c5-edc420a3a1ec"
+ },
+ "ripplingats:rippling:bfd0490f-784b-4611-8721-c1eee7716ba7": {
+  "company": "rippling",
+  "first_seen": "2026-12-11T09:57:43+00:00",
+  "job_id": "bfd0490f-784b-4611-8721-c1eee7716ba7",
+  "location": "Remote (United States)",
+  "posted_at": null,
+  "source": "ripplingats",
+  "title": "Associate Customer Success Manager",
+  "url": "https://ats.rippling.com/rippling/jobs/bfd0490f-784b-4611-8721-c1eee7716ba7"
  },
  "ripplingats:rippling:bfdd1d86-f215-4d45-8bf6-eedadbfbdeb9": {
   "company": "rippling",
@@ -190828,6 +191948,16 @@
   "source": "ripplingats",
   "title": "Staff Software Engineer - Platform",
   "url": "https://ats.rippling.com/rippling/jobs/e43f1aa9-4690-40ee-b147-a63e17a032b5"
+ },
+ "ripplingats:rippling:e502a948-802f-4b5a-90ff-0bb8a0e6e326": {
+  "company": "rippling",
+  "first_seen": "2026-12-11T09:57:43+00:00",
+  "job_id": "e502a948-802f-4b5a-90ff-0bb8a0e6e326",
+  "location": "San Francisco, CA",
+  "posted_at": null,
+  "source": "ripplingats",
+  "title": "Senior Security Engineer - Detection & Response ",
+  "url": "https://ats.rippling.com/rippling/jobs/e502a948-802f-4b5a-90ff-0bb8a0e6e326"
  },
  "ripplingats:rippling:e5565795-ae3c-4d53-8150-3cbf14c0e41b": {
   "company": "rippling",
@@ -192458,16 +193588,6 @@
   "source": "workday",
   "title": "Senior Media Planner",
   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Sydney/Senior-Media-Planner_R171613-1"
- },
- "workday:autodesk:/job/AMER---Canada---Ontario---OffsiteHome/Dev-P3--Model-Coordination-_26WD98795-1": {
-  "company": "autodesk",
-  "first_seen": "2026-09-11T22:10:37+00:00",
-  "job_id": "/job/AMER---Canada---Ontario---OffsiteHome/Dev-P3--Model-Coordination-_26WD98795-1",
-  "location": "22 Locations",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Senior Software Developer (Web) (Remote)",
-  "url": "https://autodesk.wd1.myworkdayjobs.com/en-US/Ext/job/AMER---Canada---Ontario---OffsiteHome/Dev-P3--Model-Coordination-_26WD98795-1"
  },
  "workday:autodesk:/job/APAC---India---Bengaluru---Sunriver/License-Compliance-Sales_26WD100981-2": {
   "company": "autodesk",
@@ -198519,16 +199639,6 @@
   "title": "Senior Product Designer -- Hypershield",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Senior-Product-Designer----Hypershield_2024152"
  },
- "workday:cisco:/job/San-Jose-California-US/Senior-Software-Engineer--Control-Plane--Go----Hypershield_2022480": {
-  "company": "cisco",
-  "first_seen": "2026-09-11T22:09:07+00:00",
-  "job_id": "/job/San-Jose-California-US/Senior-Software-Engineer--Control-Plane--Go----Hypershield_2022480",
-  "location": "52 Locations",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Senior Software Engineer, Control Plane (Go) - Hypershield",
-  "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Senior-Software-Engineer--Control-Plane--Go----Hypershield_2022480"
- },
  "workday:cisco:/job/San-Jose-California-US/Senior-Software-Engineer--Remote-_2023799": {
   "company": "cisco",
   "first_seen": "2026-09-24T22:55:09+00:00",
@@ -200498,16 +201608,6 @@
   "source": "workday",
   "title": "Banamex Cajero CEE Centro Hist\u00f3rico",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/AV-JUAREZ-84-COL-CENTRO-CUAUHTEMOC/Banamex-Cajero-CEE-Centro-Histrico_261008478"
- },
- "workday:citi:/job/Acapulco-Guerrero-Mexico/BANAMEX-Asesor-Previsional-Afore_26994719": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:15+00:00",
-  "job_id": "/job/Acapulco-Guerrero-Mexico/BANAMEX-Asesor-Previsional-Afore_26994719",
-  "location": "Acapulco Guerrero Mexico",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "BANAMEX Asesor Previsional Afore",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Acapulco-Guerrero-Mexico/BANAMEX-Asesor-Previsional-Afore_26994719"
  },
  "workday:citi:/job/Acapulco-Guerrero-Mexico/Banamex-Distrito-Acapulco-Banquero-Int-Suc-152_261002860": {
   "company": "citi",
@@ -204869,16 +205969,6 @@
   "title": "Lead Analytics Product & Delivery Manager - Senior Vice President",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/CHENNAI-TAMIL-NADU--CHENNAI/Lead-Analytics-Product---Delivery-Manager---Senior-Vice-President_261003685-1"
  },
- "workday:citi:/job/COSTERA-MIGUEL-ALEMAN-NO--364-ACAPULCO-DE-JUAREZ-CENTRO-ACAPULCO/BANAMEX-AF-CENTRO-Asesor-Previsional_26990241": {
-  "company": "citi",
-  "first_seen": "2026-09-12T02:38:00+00:00",
-  "job_id": "/job/COSTERA-MIGUEL-ALEMAN-NO--364-ACAPULCO-DE-JUAREZ-CENTRO-ACAPULCO/BANAMEX-AF-CENTRO-Asesor-Previsional_26990241",
-  "location": "COSTERA MIGUEL ALEMAN NO.  364 ACAPULCO DE JUAREZ CENTRO ACAPULCO",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "BANAMEX AF CENTRO Asesor Previsional",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/COSTERA-MIGUEL-ALEMAN-NO--364-ACAPULCO-DE-JUAREZ-CENTRO-ACAPULCO/BANAMEX-AF-CENTRO-Asesor-Previsional_26990241"
- },
  "workday:citi:/job/COSTERA-MIGUEL-ALEMAN-NO--364-ACAPULCO-DE-JUAREZ-CENTRO-ACAPULCO/BANAMEX-AF-CENTRO-Asesor-Previsional_26996158": {
   "company": "citi",
   "first_seen": "2026-09-19T02:40:35+00:00",
@@ -205238,16 +206328,6 @@
   "source": "workday",
   "title": "Part-Time Universal Banker (20 Hours) - Central Islip Branch",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Central-Islip-New-York-United-States/Part-Time-Universal-Banker--20-Hours----Central-Islip-Branch_26997751"
- },
- "workday:citi:/job/Cerritos-California-United-States/Wealth-Relationship-Manager-SAFE-Act---Cerritos_26992206": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:15+00:00",
-  "job_id": "/job/Cerritos-California-United-States/Wealth-Relationship-Manager-SAFE-Act---Cerritos_26992206",
-  "location": "Cerritos California United States",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Wealth Relationship Manager SAFE Act - Cerritos",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Cerritos-California-United-States/Wealth-Relationship-Manager-SAFE-Act---Cerritos_26992206"
  },
  "workday:citi:/job/Chappaqua-New-York-United-States/Personal-Banker-SAFE-Act---Chappaqua-Branch_261004247": {
   "company": "citi",
@@ -207169,16 +208249,6 @@
   "title": "Analista de venta cruzada - C10",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Analista-de-venta-cruzada---C10_26996443"
  },
- "workday:citi:/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Application-Support-Analyst_26993764": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:16+00:00",
-  "job_id": "/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Application-Support-Analyst_26993764",
-  "location": "Ciudad De Mexico Distrito Federal Mexico",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Application Support Analyst",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Application-Support-Analyst_26993764"
- },
  "workday:citi:/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Applications-Development-Sr-Programmer-Analyst_26992660-1": {
   "company": "citi",
   "first_seen": "2026-09-25T23:03:41+00:00",
@@ -208168,16 +209238,6 @@
   "source": "workday",
   "title": "BANAMEX Coordinador de Procesos e Implantaci\u00f3n sucursales Metro Sur",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/BANAMEX-Coordinador-de-Procesos-e-Implantacin-sucursales-Metro-Sur_261000979"
- },
- "workday:citi:/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/BANAMEX-Data-Information-Mgt-Sr-Anlst_26990941": {
-  "company": "citi",
-  "first_seen": "2026-09-12T02:38:00+00:00",
-  "job_id": "/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/BANAMEX-Data-Information-Mgt-Sr-Anlst_26990941",
-  "location": "Ciudad De Mexico Distrito Federal Mexico",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "BANAMEX Data/Information Mgt Sr Anlst",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/BANAMEX-Data-Information-Mgt-Sr-Anlst_26990941"
  },
  "workday:citi:/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/BANAMEX-Digital-Content-Sr-Analyst---PORTAL-WEB_26995257": {
   "company": "citi",
@@ -209569,16 +210629,6 @@
   "title": "Banamex Asesor de Tarjetas de Cr\u00e9dito",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Banamex-Asesor-de-Tarjetas-de-Crdito_261005345"
  },
- "workday:citi:/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Banamex-Asesor-de-Tarjetas-de-Crdito_26977374": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:16+00:00",
-  "job_id": "/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Banamex-Asesor-de-Tarjetas-de-Crdito_26977374",
-  "location": "Ciudad De Mexico Distrito Federal Mexico",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Banamex Asesor de Tarjetas de Cr\u00e9dito",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Banamex-Asesor-de-Tarjetas-de-Crdito_26977374"
- },
  "workday:citi:/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Banamex-Assessment---Design-Intermediate-Analyst_26993098": {
   "company": "citi",
   "first_seen": "2026-10-02T23:33:01+00:00",
@@ -210538,16 +211588,6 @@
   "source": "workday",
   "title": "Quality Assurance, Monitoring & Testing Manager - C12 - CIUDAD DE MEXICO",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Quality-Assurance--Monitoring---Testing-Manager---C12---CIUDAD-DE-MEXICO_26992777"
- },
- "workday:citi:/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Reconciliation---Proofing-Analyst-2_26992629": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:16+00:00",
-  "job_id": "/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Reconciliation---Proofing-Analyst-2_26992629",
-  "location": "Ciudad De Mexico Distrito Federal Mexico",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Reconciliation & Proofing Analyst 2",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Reconciliation---Proofing-Analyst-2_26992629"
  },
  "workday:citi:/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Responsable-de-Riesgos-tcnicos-y-Financieros_26991939": {
   "company": "citi",
@@ -216529,26 +217569,6 @@
   "title": "Governance Reporting & Analysis Sr. Analyst - C12 - HEREDIA",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Heredia--Costa-Rica/Governance-Reporting---Analysis-Sr-Analyst---C12---HEREDIA_261007965"
  },
- "workday:citi:/job/Heredia--Costa-Rica/Governance-Reporting---Analysis-Sr-Analyst---C12---HEREDIA_26991551": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:15+00:00",
-  "job_id": "/job/Heredia--Costa-Rica/Governance-Reporting---Analysis-Sr-Analyst---C12---HEREDIA_26991551",
-  "location": "Heredia  Costa Rica",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Governance Reporting & Analysis Sr. Analyst - C12 - HEREDIA",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Heredia--Costa-Rica/Governance-Reporting---Analysis-Sr-Analyst---C12---HEREDIA_26991551"
- },
- "workday:citi:/job/Heredia--Costa-Rica/Governance-Reporting---Analysis-Sr-Analyst---C12---HEREDIA_26991559": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:15+00:00",
-  "job_id": "/job/Heredia--Costa-Rica/Governance-Reporting---Analysis-Sr-Analyst---C12---HEREDIA_26991559",
-  "location": "Heredia  Costa Rica",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Governance Reporting & Analysis Sr. Analyst - C12 - HEREDIA",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Heredia--Costa-Rica/Governance-Reporting---Analysis-Sr-Analyst---C12---HEREDIA_26991559"
- },
  "workday:citi:/job/Heredia--Costa-Rica/HR-Benefits-Operations-Analyst_261003280": {
   "company": "citi",
   "first_seen": "2026-10-29T23:48:21+00:00",
@@ -218499,16 +219519,6 @@
   "title": "Digital S/W Eng Intm Analyst - Officer",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Digital-S-W-Eng-Intm-Analyst---Officer_261005333"
  },
- "workday:citi:/job/Irving-Texas-United-States/Digital-S-W-Engineer---Android_26993762": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:16+00:00",
-  "job_id": "/job/Irving-Texas-United-States/Digital-S-W-Engineer---Android_26993762",
-  "location": "Irving Texas United States",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Digital S/W Engineer - Android",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Digital-S-W-Engineer---Android_26993762"
- },
  "workday:citi:/job/Irving-Texas-United-States/Digital-Software-Delivery-Lead-Analyst--Vice-President_26992402-1": {
   "company": "citi",
   "first_seen": "2026-09-24T16:20:54+00:00",
@@ -218518,16 +219528,6 @@
   "source": "workday",
   "title": "Digital Software Delivery Lead Analyst, Vice President",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Digital-Software-Delivery-Lead-Analyst--Vice-President_26992402-1"
- },
- "workday:citi:/job/Irving-Texas-United-States/Digital-Software-Eng-Senior-Lead-Analyst-SVP_26993753": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:16+00:00",
-  "job_id": "/job/Irving-Texas-United-States/Digital-Software-Eng-Senior-Lead-Analyst-SVP_26993753",
-  "location": "Irving Texas United States",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Digital Software Eng Senior Lead Analyst SVP",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Digital-Software-Eng-Senior-Lead-Analyst-SVP_26993753"
  },
  "workday:citi:/job/Irving-Texas-United-States/Digital-Software-Engineer-Intermediate-Analyst_26997263": {
   "company": "citi",
@@ -220158,16 +221158,6 @@
   "source": "workday",
   "title": "Fraud Specialist - Train On-Site Home Office Program - Salary up to $21/hour",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jacksonville-Florida-United-States/Fraud-Specialist---Train-On-Site-Home-Office-Program---Salary-up-to--21-hour_261002141"
- },
- "workday:citi:/job/Jacksonville-Florida-United-States/Gen-AI-Engineering-Analyst---Vice-President_26993981": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:16+00:00",
-  "job_id": "/job/Jacksonville-Florida-United-States/Gen-AI-Engineering-Analyst---Vice-President_26993981",
-  "location": "Jacksonville Florida United States",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Gen AI Engineering Analyst - Vice President",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jacksonville-Florida-United-States/Gen-AI-Engineering-Analyst---Vice-President_26993981"
  },
  "workday:citi:/job/Jacksonville-Florida-United-States/Gen-AI-Engineering-Analyst---Vice-President_26994014": {
   "company": "citi",
@@ -228859,16 +229849,6 @@
   "title": "Banamex Norte Ejecutivo de Cuenta Pyme Distrito Monterrey Regional",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Monterrey-Nuevo-Leon-Mexico/Banamex-Norte-Ejecutivo-de-Cuenta-Pyme-Distrito-Monterrey-Regional_26982212-1"
  },
- "workday:citi:/job/Monterrey-Nuevo-Leon-Mexico/Banamex-Nte-Ejecutivo-de-Cuenta-Pyme-Distrito-Mty-Poniente_26980449-1": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:16+00:00",
-  "job_id": "/job/Monterrey-Nuevo-Leon-Mexico/Banamex-Nte-Ejecutivo-de-Cuenta-Pyme-Distrito-Mty-Poniente_26980449-1",
-  "location": "Monterrey Nuevo Leon Mexico",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Banamex Nte Ejecutivo de Cuenta Pyme Distrito Mty Poniente",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Monterrey-Nuevo-Leon-Mexico/Banamex-Nte-Ejecutivo-de-Cuenta-Pyme-Distrito-Mty-Poniente_26980449-1"
- },
  "workday:citi:/job/Monterrey-Nuevo-Leon-Mexico/Banamex-Servicio-a-Clientes-Afore_261006131": {
   "company": "citi",
   "first_seen": "2026-10-28T23:50:16+00:00",
@@ -231619,16 +232599,6 @@
   "title": "Personal Banker SAFE Act, East Williamsburg Branch",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/NY-EAST-WILLIAMSBURG/Personal-Banker-SAFE-Act--East-Williamsburg-Branch_261000304"
  },
- "workday:citi:/job/NY-HOLBROOK/Part-Time-Teller--20-Hours----Holbrook-Branch_26994700": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:16+00:00",
-  "job_id": "/job/NY-HOLBROOK/Part-Time-Teller--20-Hours----Holbrook-Branch_26994700",
-  "location": "NY-HOLBROOK",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Part-Time Teller (20 Hours) - Holbrook Branch",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/NY-HOLBROOK/Part-Time-Teller--20-Hours----Holbrook-Branch_26994700"
- },
  "workday:citi:/job/NY-HOLBROOK/Teller-Part-Time--20-Hours----Holbrook-Branch_26996754": {
   "company": "citi",
   "first_seen": "2026-09-28T19:08:56+00:00",
@@ -232058,16 +233028,6 @@
   "source": "workday",
   "title": "AI Product Management Senior Lead",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/AI-Product-Management-Senior-Lead_26998136-1"
- },
- "workday:citi:/job/New-York-New-York-United-States/AI-Product-Strategy---Agentic-Solutions--Liquidity-Management---Director_26994737-1": {
-  "company": "citi",
-  "first_seen": "2026-09-12T02:38:00+00:00",
-  "job_id": "/job/New-York-New-York-United-States/AI-Product-Strategy---Agentic-Solutions--Liquidity-Management---Director_26994737-1",
-  "location": "New York New York United States",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "AI Product Strategy & Agentic Solutions, Liquidity Management - Director",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/AI-Product-Strategy---Agentic-Solutions--Liquidity-Management---Director_26994737-1"
  },
  "workday:citi:/job/New-York-New-York-United-States/AVP-Quantitative-Engineer---Exotic-Equity-Derivatives_261009500": {
   "company": "citi",
@@ -232778,36 +233738,6 @@
   "source": "workday",
   "title": "Client Executive Team Leader - Director",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Client-Executive-Team-Leader---Director_26997334"
- },
- "workday:citi:/job/New-York-New-York-United-States/Client-Experience-Associate-SAFE-ACT---AVP---New-York_26993646": {
-  "company": "citi",
-  "first_seen": "2026-09-12T02:38:00+00:00",
-  "job_id": "/job/New-York-New-York-United-States/Client-Experience-Associate-SAFE-ACT---AVP---New-York_26993646",
-  "location": "New York New York United States",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Client Experience Associate SAFE ACT - AVP - New York",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Client-Experience-Associate-SAFE-ACT---AVP---New-York_26993646"
- },
- "workday:citi:/job/New-York-New-York-United-States/Client-Experience-Associate-SAFE-ACT---AVP---New-York_26993654": {
-  "company": "citi",
-  "first_seen": "2026-09-12T02:38:00+00:00",
-  "job_id": "/job/New-York-New-York-United-States/Client-Experience-Associate-SAFE-ACT---AVP---New-York_26993654",
-  "location": "New York New York United States",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Client Experience Associate SAFE ACT - AVP - New York",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Client-Experience-Associate-SAFE-ACT---AVP---New-York_26993654"
- },
- "workday:citi:/job/New-York-New-York-United-States/Client-Experience-Associate-SAFE-ACT---AVP---New-York_26993660": {
-  "company": "citi",
-  "first_seen": "2026-09-12T02:38:00+00:00",
-  "job_id": "/job/New-York-New-York-United-States/Client-Experience-Associate-SAFE-ACT---AVP---New-York_26993660",
-  "location": "New York New York United States",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Client Experience Associate SAFE ACT - AVP - New York",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Client-Experience-Associate-SAFE-ACT---AVP---New-York_26993660"
  },
  "workday:citi:/job/New-York-New-York-United-States/Client-Experience-Associate-SAFE-ACT--Assistant-Vice-President_26961381-1": {
   "company": "citi",
@@ -235979,16 +236909,6 @@
   "title": "Banamex  Cajero - Nogales y Cananea, Sonora",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Nogales-Sonora-Mexico/Banamex--Cajero---Nogales-y-Cananea--Sonora_26999290"
  },
- "workday:citi:/job/Norco-California-United-States/Part-Time-Universal-Banker--20-Hours---Norco-Branch_26993763": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:16+00:00",
-  "job_id": "/job/Norco-California-United-States/Part-Time-Universal-Banker--20-Hours---Norco-Branch_26993763",
-  "location": "Norco California United States",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Part-Time Universal Banker (20 Hours), Norco Branch",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Norco-California-United-States/Part-Time-Universal-Banker--20-Hours---Norco-Branch_26993763"
- },
  "workday:citi:/job/North-Babylon-New-York-United-States/Part-Time-Teller--20-Hours----North-Babylon-Branch_261005114": {
   "company": "citi",
   "first_seen": "2026-10-29T23:48:21+00:00",
@@ -236848,16 +237768,6 @@
   "source": "workday",
   "title": "Operation Support Analyst 2",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/PLOT-NO-1-SNO-77/Ops-Sup-Analyst-2_261009335"
- },
- "workday:citi:/job/Pachuca-Hidalgo-Mexico/BANAMEX-Asesor-Previsional-Afore_26994695": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:16+00:00",
-  "job_id": "/job/Pachuca-Hidalgo-Mexico/BANAMEX-Asesor-Previsional-Afore_26994695",
-  "location": "Pachuca Hidalgo Mexico",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "BANAMEX Asesor Previsional Afore",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pachuca-Hidalgo-Mexico/BANAMEX-Asesor-Previsional-Afore_26994695"
  },
  "workday:citi:/job/Pachuca-Hidalgo-Mexico/BANAMEX-Coordinador-de-Ventas-Afore_261003454": {
   "company": "citi",
@@ -244139,26 +245049,6 @@
   "title": "Personal Banker SAFE Act - Reston Branch",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Reston-Virginia-United-States/Personal-Banker-SAFE-Act---Reston-Branch_26994758"
  },
- "workday:citi:/job/Reynosa-Tamaulipas-Mexico/Banamex-Asesor-Previsional-Afore-Mercado-Abierto-Reynosa_26993320": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:16+00:00",
-  "job_id": "/job/Reynosa-Tamaulipas-Mexico/Banamex-Asesor-Previsional-Afore-Mercado-Abierto-Reynosa_26993320",
-  "location": "Reynosa Tamaulipas Mexico",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Banamex Asesor Previsional Afore Mercado Abierto Reynosa",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Reynosa-Tamaulipas-Mexico/Banamex-Asesor-Previsional-Afore-Mercado-Abierto-Reynosa_26993320"
- },
- "workday:citi:/job/Reynosa-Tamaulipas-Mexico/Banamex-Asesor-Previsional-Afore_26993385": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:15+00:00",
-  "job_id": "/job/Reynosa-Tamaulipas-Mexico/Banamex-Asesor-Previsional-Afore_26993385",
-  "location": "Reynosa Tamaulipas Mexico",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Banamex Asesor Previsional Afore",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Reynosa-Tamaulipas-Mexico/Banamex-Asesor-Previsional-Afore_26993385"
- },
  "workday:citi:/job/Reynosa-Tamaulipas-Mexico/Banamex-Coordinador-de-Ventas-Afore_261002759-1": {
   "company": "citi",
   "first_seen": "2026-10-15T16:10:51+00:00",
@@ -250459,16 +251349,6 @@
   "title": "Business Senior Analyst",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Business-Senior-Analyst_261005336"
  },
- "workday:citi:/job/Tampa-Florida-United-States/Business-and-Data-Analyst--Capital-Markets---Assistant-Vice-President_26989195-1": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:16+00:00",
-  "job_id": "/job/Tampa-Florida-United-States/Business-and-Data-Analyst--Capital-Markets---Assistant-Vice-President_26989195-1",
-  "location": "Tampa Florida United States",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Business and Data Analyst, Capital Markets - Assistant Vice President",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Business-and-Data-Analyst--Capital-Markets---Assistant-Vice-President_26989195-1"
- },
  "workday:citi:/job/Tampa-Florida-United-States/Callback-Representative-for-Staff-Assisted-Transactions_261005679": {
   "company": "citi",
   "first_seen": "2026-11-05T21:53:11+00:00",
@@ -251339,16 +252219,6 @@
   "title": "OMAI Tax Business Lead Analyst - VP",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/OMAI-Tax-Business-Lead-Analyst---VP_261008433"
  },
- "workday:citi:/job/Tampa-Florida-United-States/Oracle-Database-PL-SQL-Developer--Assistant-Vice-President_26992187": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:16+00:00",
-  "job_id": "/job/Tampa-Florida-United-States/Oracle-Database-PL-SQL-Developer--Assistant-Vice-President_26992187",
-  "location": "2 Locations",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Oracle Database PL/SQL Developer, Assistant Vice President",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Oracle-Database-PL-SQL-Developer--Assistant-Vice-President_26992187"
- },
  "workday:citi:/job/Tampa-Florida-United-States/Oracle-E-business-Suite---Integration-Development-Lead_26994330": {
   "company": "citi",
   "first_seen": "2026-09-18T22:12:32+00:00",
@@ -251928,16 +252798,6 @@
   "source": "workday",
   "title": "Technology, Production Support, Summer Analyst, Tampa - USA, 2027",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Technology--Production-Support--Summer-Analyst--Tampa---USA--2027_261003298"
- },
- "workday:citi:/job/Tampa-Florida-United-States/Technology-Lead-Business-Analyst--Vice-President_26987704": {
-  "company": "citi",
-  "first_seen": "2026-09-11T22:12:16+00:00",
-  "job_id": "/job/Tampa-Florida-United-States/Technology-Lead-Business-Analyst--Vice-President_26987704",
-  "location": "Tampa Florida United States",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Technology Lead Business Analyst -Vice President",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Technology-Lead-Business-Analyst--Vice-President_26987704"
  },
  "workday:citi:/job/Tampa-Florida-United-States/Technology-Lead-PM-BA-Client-Integration_26997979": {
   "company": "citi",
@@ -254549,16 +255409,6 @@
   "title": "Banamex Op Cajero Yautepec 443",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Yautepec-Morelos-Mexico/Banamex-Op-Cajero-Yautepec-443_26997343"
  },
- "workday:citi:/job/Yautepec-Morelos-Mexico/Banamex-Op-Cajero-suc-0443_26994735": {
-  "company": "citi",
-  "first_seen": "2026-09-12T02:38:00+00:00",
-  "job_id": "/job/Yautepec-Morelos-Mexico/Banamex-Op-Cajero-suc-0443_26994735",
-  "location": "Yautepec Morelos Mexico",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Banamex Op Cajero suc 0443",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Yautepec-Morelos-Mexico/Banamex-Op-Cajero-suc-0443_26994735"
- },
  "workday:citi:/job/Yonkers-New-York-United-States/Personal-Banker-SAFE-Act---Yonkers-Branch_261005148": {
   "company": "citi",
   "first_seen": "2026-10-27T23:28:37+00:00",
@@ -255393,16 +256243,6 @@
   "company": "citi",
   "first_seen": "2026-11-06T21:15:29+00:00",
   "job_id": "26993469",
-  "location": "",
-  "posted_at": null,
-  "source": "workday",
-  "title": "",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2"
- },
- "workday:citi:26993586": {
-  "company": "citi",
-  "first_seen": "2026-09-12T08:20:14+00:00",
-  "job_id": "26993586",
   "location": "",
   "posted_at": null,
   "source": "workday",
@@ -257409,6 +258249,16 @@
   "title": "Full-Stack Developer (AI-Augmented Engineering)",
   "url": "https://forcepoint.wd1.myworkdayjobs.com/en-US/external-careers/job/Flex---Thane/Software-Engineer-III_JR467585-1"
  },
+ "workday:forcepoint:/job/Flex---Thane/Territory-Account-Manager---SMB---Mid-Market_JR467747-1": {
+  "company": "forcepoint",
+  "first_seen": "2026-12-11T09:56:46+00:00",
+  "job_id": "/job/Flex---Thane/Territory-Account-Manager---SMB---Mid-Market_JR467747-1",
+  "location": "Flex - Thane",
+  "posted_at": "Posted Yesterday",
+  "source": "workday",
+  "title": "Territory Account Manager - SMB & Mid Market",
+  "url": "https://forcepoint.wd1.myworkdayjobs.com/en-US/external-careers/job/Flex---Thane/Territory-Account-Manager---SMB---Mid-Market_JR467747-1"
+ },
  "workday:forcepoint:/job/Home-Office---Bengaluru/Principal-Infrastructure-Automation---AI-Ops-Engineer_JR467727-1": {
   "company": "forcepoint",
   "first_seen": "2026-10-08T15:08:24+00:00",
@@ -257418,6 +258268,16 @@
   "source": "workday",
   "title": "Principal Infrastructure Automation & AI Ops Engineer",
   "url": "https://forcepoint.wd1.myworkdayjobs.com/en-US/external-careers/job/Home-Office---Bengaluru/Principal-Infrastructure-Automation---AI-Ops-Engineer_JR467727-1"
+ },
+ "workday:forcepoint:/job/Home-Office---France/Sr-Software-Engineer_JR467741": {
+  "company": "forcepoint",
+  "first_seen": "2026-12-11T09:56:46+00:00",
+  "job_id": "/job/Home-Office---France/Sr-Software-Engineer_JR467741",
+  "location": "Home Office - France",
+  "posted_at": "Posted 2 Days Ago",
+  "source": "workday",
+  "title": "Sr. Software Engineer",
+  "url": "https://forcepoint.wd1.myworkdayjobs.com/en-US/external-careers/job/Home-Office---France/Sr-Software-Engineer_JR467741"
  },
  "workday:forcepoint:/job/Home-Office---Massachusetts/Mid-Market-Territory-Account-Manager---Boston_JR467708-1": {
   "company": "forcepoint",
@@ -276139,16 +276999,6 @@
   "title": "Senior System Software Engineer, GPU Firmware",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer--GPU-Firmware_JR2028136"
  },
- "workday:nvidia:/job/India-Bengaluru/Senior-System-Software-Engineer--Software-Defined-Networking_JR2025441": {
-  "company": "nvidia",
-  "first_seen": "2026-09-11T22:08:45+00:00",
-  "job_id": "/job/India-Bengaluru/Senior-System-Software-Engineer--Software-Defined-Networking_JR2025441",
-  "location": "2 Locations",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Senior System Software Engineer, Software Defined Networking",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer--Software-Defined-Networking_JR2025441"
- },
  "workday:nvidia:/job/India-Bengaluru/Senior-System-Software-Engineer_JR2011238-1": {
   "company": "nvidia",
   "first_seen": "2026-11-07T23:18:33+00:00",
@@ -276748,16 +277598,6 @@
   "source": "workday",
   "title": "Senior Solution Architect, Cloud Infrastructure-DevOps",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Mumbai/Senior-Solution-Architect--Cloud-Infrastructure-DevOps_JR2017867"
- },
- "workday:nvidia:/job/India-Mumbai/Senior-Solutions-Architect--Generative-AI_JR2025198": {
-  "company": "nvidia",
-  "first_seen": "2026-09-11T22:08:45+00:00",
-  "job_id": "/job/India-Mumbai/Senior-Solutions-Architect--Generative-AI_JR2025198",
-  "location": "India, Mumbai",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Senior Solutions Architect, Generative AI",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Mumbai/Senior-Solutions-Architect--Generative-AI_JR2025198"
  },
  "workday:nvidia:/job/India-Pune/CPU-Compiler-Intern---2027_JR2027260-1": {
   "company": "nvidia",
@@ -281559,16 +282399,6 @@
   "title": "Director, TE FP&A",
   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Director--TE-FP-A_R0138003"
  },
- "workday:paypal:/job/San-Jose-California-United-States-of-America/Director-of-Cost-Transformation_R0137329": {
-  "company": "paypal",
-  "first_seen": "2026-09-11T22:10:30+00:00",
-  "job_id": "/job/San-Jose-California-United-States-of-America/Director-of-Cost-Transformation_R0137329",
-  "location": "San Jose, California, United States of America",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Senior Manager, Financial Planning & Analysis",
-  "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Director-of-Cost-Transformation_R0137329"
- },
  "workday:paypal:/job/San-Jose-California-United-States-of-America/Engineering-Manager_R0137919": {
   "company": "paypal",
   "first_seen": "2026-09-16T02:49:29+00:00",
@@ -284709,16 +285539,6 @@
   "title": "Manager, Revenue Recognition Strategy",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Manager--Revenue-Recognition-Strategy_JR362479"
  },
- "workday:salesforce:/job/Georgia---Atlanta/Manager--Revenue-Strategy_JR359612": {
-  "company": "salesforce",
-  "first_seen": "2026-09-11T22:08:56+00:00",
-  "job_id": "/job/Georgia---Atlanta/Manager--Revenue-Strategy_JR359612",
-  "location": "2 Locations",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Manager, Revenue Strategy",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Manager--Revenue-Strategy_JR359612"
- },
  "workday:salesforce:/job/Georgia---Atlanta/Manager--Strategic-Finance-Analytics_JR362687": {
   "company": "salesforce",
   "first_seen": "2026-11-06T21:12:01+00:00",
@@ -284738,16 +285558,6 @@
   "source": "workday",
   "title": "Principal Architect Evangelist",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Principal-Architect-Evangelist_JR367226"
- },
- "workday:salesforce:/job/Georgia---Atlanta/Product-Marketing-Budget-Associate-Manager_JR358844": {
-  "company": "salesforce",
-  "first_seen": "2026-09-12T02:34:53+00:00",
-  "job_id": "/job/Georgia---Atlanta/Product-Marketing-Budget-Associate-Manager_JR358844",
-  "location": "2 Locations",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Product Marketing Budget Associate Manager",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Product-Marketing-Budget-Associate-Manager_JR358844"
  },
  "workday:salesforce:/job/Georgia---Atlanta/Product-Marketing-Director--Salesforce-Data-360_JR359573": {
   "company": "salesforce",
@@ -286328,6 +287138,26 @@
   "source": "workday",
   "title": "Senior Technical Architect",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Gurgaon/Senior-Technical-Architect_JR366402-1"
+ },
+ "workday:salesforce:/job/India---Gurgaon/Solution-Builder--Strategic-Builder-_JR371415": {
+  "company": "salesforce",
+  "first_seen": "2026-12-11T09:56:45+00:00",
+  "job_id": "/job/India---Gurgaon/Solution-Builder--Strategic-Builder-_JR371415",
+  "location": "India - Gurgaon",
+  "posted_at": "Posted Today",
+  "source": "workday",
+  "title": "Solution Builder (Strategic Builder)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Gurgaon/Solution-Builder--Strategic-Builder-_JR371415"
+ },
+ "workday:salesforce:/job/India---Gurgaon/Solution-Builder--Technical-Builder-_JR371416": {
+  "company": "salesforce",
+  "first_seen": "2026-12-11T09:56:45+00:00",
+  "job_id": "/job/India---Gurgaon/Solution-Builder--Technical-Builder-_JR371416",
+  "location": "India - Gurgaon",
+  "posted_at": "Posted Today",
+  "source": "workday",
+  "title": "Solution Builder (Technical Builder)",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Gurgaon/Solution-Builder--Technical-Builder-_JR371416"
  },
  "workday:salesforce:/job/India---Gurgaon/Specialist-Account-Executive---Slack_JR360164": {
   "company": "salesforce",
@@ -288509,6 +289339,16 @@
   "title": "Senior Manager, SOX360",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Senior-Manager--SOX360_JR361324"
  },
+ "workday:salesforce:/job/Indiana---Indianapolis/Senior-Manager--SOX360_JR371635": {
+  "company": "salesforce",
+  "first_seen": "2026-12-11T09:56:45+00:00",
+  "job_id": "/job/Indiana---Indianapolis/Senior-Manager--SOX360_JR371635",
+  "location": "2 Locations",
+  "posted_at": "Posted Today",
+  "source": "workday",
+  "title": "Senior Manager, SOX360",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Senior-Manager--SOX360_JR371635"
+ },
  "workday:salesforce:/job/Indiana---Indianapolis/Senior-Manager--Software-Engineering_JR359918": {
   "company": "salesforce",
   "first_seen": "2026-09-24T22:54:59+00:00",
@@ -289498,16 +290338,6 @@
   "source": "workday",
   "title": "Senior Platform Trust and Safety Engineer",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Bellevue/Senior-Platform-Trust-and-Safety-Engineer_JR358437"
- },
- "workday:salesforce:/job/Washington---Seattle/Corp-Counsel_JR359504": {
-  "company": "salesforce",
-  "first_seen": "2026-09-11T22:08:56+00:00",
-  "job_id": "/job/Washington---Seattle/Corp-Counsel_JR359504",
-  "location": "4 Locations",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Corp Counsel",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Corp-Counsel_JR359504"
  },
  "workday:salesforce:/job/Washington---Seattle/Manager--Accounting_JR359586": {
   "company": "salesforce",
@@ -295629,16 +296459,6 @@
   "title": "Customer Success Manager",
   "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Costa-Rica/Customer-Success-Manager_JR-0110989"
  },
- "workday:workday:/job/Costa-Rica/Customer-Support-Analyst--AI-ML-Application-Support--8am-5pm--or--12md-9pm-_JR-0110084": {
-  "company": "workday",
-  "first_seen": "2026-09-12T02:39:08+00:00",
-  "job_id": "/job/Costa-Rica/Customer-Support-Analyst--AI-ML-Application-Support--8am-5pm--or--12md-9pm-_JR-0110084",
-  "location": "Costa Rica",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Customer Support Analyst, AI/ML Application Support (8am-5pm) or (12md-9pm)",
-  "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Costa-Rica/Customer-Support-Analyst--AI-ML-Application-Support--8am-5pm--or--12md-9pm-_JR-0110084"
- },
  "workday:workday:/job/Costa-Rica/Data-Engineer-Intern_JR-0111625": {
   "company": "workday",
   "first_seen": "2026-11-14T17:36:44+00:00",
@@ -295809,16 +296629,6 @@
   "title": "Sr Associate Customer Support Analyst - Adaptive Planning AI, ML & Application Support (Monday-Friday, 12pm to 9 pm)",
   "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Costa-Rica/Sr-Associate-Customer-Support-Analyst---Adaptive-Planning-AI--ML---Application-Support--Monday-Friday--12pm-to-9-pm-_JR-0110230"
  },
- "workday:workday:/job/Costa-Rica/Sr-Associate-Customer-Support-Analyst--AI-ML-Application-Support--8am-5pm--or--12md-9pm-_JR-0110083": {
-  "company": "workday",
-  "first_seen": "2026-09-12T02:39:08+00:00",
-  "job_id": "/job/Costa-Rica/Sr-Associate-Customer-Support-Analyst--AI-ML-Application-Support--8am-5pm--or--12md-9pm-_JR-0110083",
-  "location": "Costa Rica",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Sr Associate Customer Support Analyst, AI/ML Application Support (8am-5pm) or (12md-9pm)",
-  "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Costa-Rica/Sr-Associate-Customer-Support-Analyst--AI-ML-Application-Support--8am-5pm--or--12md-9pm-_JR-0110083"
- },
  "workday:workday:/job/Costa-Rica/Sr-Associate-Customer-Support-Analyst--AI-ML-Financials-Spend-Application-Support--Monday---Friday--12pm-to-9pm-_JR-0110175": {
   "company": "workday",
   "first_seen": "2026-09-25T02:59:15+00:00",
@@ -295859,16 +296669,6 @@
   "title": "Sr Associate Support Engineer: AI-ML & Financials-Spend Operations (Monday-Friday, 12pm to 9pm)",
   "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Costa-Rica/Sr-Associate-Support-Engineer--AI-ML---Financials-Spend-Operations--Monday-Friday--12pm-to-9pm-_JR-0110173"
  },
- "workday:workday:/job/Costa-Rica/Sr-Associate-Support-Engineer--AI-ML---Platform-Operations--8am-5pm--or--12md-9pm-_JR-0110081": {
-  "company": "workday",
-  "first_seen": "2026-09-12T02:39:08+00:00",
-  "job_id": "/job/Costa-Rica/Sr-Associate-Support-Engineer--AI-ML---Platform-Operations--8am-5pm--or--12md-9pm-_JR-0110081",
-  "location": "Costa Rica",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Sr Associate Support Engineer, AI/ML & Platform Operations (8am-5pm) or (12md-9pm)",
-  "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Costa-Rica/Sr-Associate-Support-Engineer--AI-ML---Platform-Operations--8am-5pm--or--12md-9pm-_JR-0110081"
- },
  "workday:workday:/job/Costa-Rica/Sr-Associate-Support-Engineer-Analyst-AI-ML-and-Platform-Operations---VNDLY_JR-0110410": {
   "company": "workday",
   "first_seen": "2026-11-02T21:20:57+00:00",
@@ -295908,16 +296708,6 @@
   "source": "workday",
   "title": "Sr. Software Associate Sourcing Manager",
   "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Costa-Rica/Sr-Software-Associate-Sourcing-Manager_JR-0110384"
- },
- "workday:workday:/job/Costa-Rica/Support-Engineer--AI-ML---Platform-Operations--8am-5pm--or--12md-9pm-_JR-0110082": {
-  "company": "workday",
-  "first_seen": "2026-09-12T02:39:08+00:00",
-  "job_id": "/job/Costa-Rica/Support-Engineer--AI-ML---Platform-Operations--8am-5pm--or--12md-9pm-_JR-0110082",
-  "location": "Costa Rica",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Support Engineer, AI/ML & Platform Operations (8am-5pm) or (12md-9pm)",
-  "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Costa-Rica/Support-Engineer--AI-ML---Platform-Operations--8am-5pm--or--12md-9pm-_JR-0110082"
  },
  "workday:workday:/job/Costa-Rica/Technical-Customer-Support-Analyst---Adaptive-Planning-AI--ML---Application-Support--Tuesday-Saturday--8am-to-5pm-_JR-0110214": {
   "company": "workday",
@@ -298309,16 +299099,6 @@
   "title": "IT Risk Principal, BT Risk Management",
   "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/IT-Risk-Principal--BT-Risk-Management_JR-0109929-1"
  },
- "workday:workday:/job/USA-CA-Pleasanton/Machine-Learning-Engineer-III_JR-0109848": {
-  "company": "workday",
-  "first_seen": "2026-09-11T22:13:24+00:00",
-  "job_id": "/job/USA-CA-Pleasanton/Machine-Learning-Engineer-III_JR-0109848",
-  "location": "USA, CA, Pleasanton",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Machine Learning Engineer",
-  "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/Machine-Learning-Engineer-III_JR-0109848"
- },
  "workday:workday:/job/USA-CA-Pleasanton/Manager--Strategy---Business-Initiatives_JR-0111375-1": {
   "company": "workday",
   "first_seen": "2026-11-10T00:01:04+00:00",
@@ -299419,16 +300199,6 @@
   "title": "Sr Solution Architect",
   "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/Sr-Solution-Architect_JR-0111082"
  },
- "workday:workday:/job/USA-CA-Pleasanton/Strategic-Initiatives-Lead_JR-0110090": {
-  "company": "workday",
-  "first_seen": "2026-09-12T02:39:08+00:00",
-  "job_id": "/job/USA-CA-Pleasanton/Strategic-Initiatives-Lead_JR-0110090",
-  "location": "USA, CA, Pleasanton",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Strategic Initiatives Lead",
-  "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/Strategic-Initiatives-Lead_JR-0110090"
- },
  "workday:workday:/job/USA-CA-Pleasanton/Talent-Acquisition-Process-Lead_JR-0110554": {
   "company": "workday",
   "first_seen": "2026-10-02T23:34:06+00:00",
@@ -299988,16 +300758,6 @@
   "source": "workday",
   "title": "Senior Cybersecurity Engineer - Enterprise Security Engineering",
   "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-GA-Atlanta/Senior-Cybersecurity-Engineer---Enterprise-Security-Engineering_JR-0111221"
- },
- "workday:workday:/job/USA-GA-Atlanta/Senior-Employment-Counsel_JR-0107305": {
-  "company": "workday",
-  "first_seen": "2026-09-12T02:39:08+00:00",
-  "job_id": "/job/USA-GA-Atlanta/Senior-Employment-Counsel_JR-0107305",
-  "location": "4 Locations",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Senior Employment Counsel",
-  "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-GA-Atlanta/Senior-Employment-Counsel_JR-0107305"
  },
  "workday:workday:/job/USA-GA-Atlanta/Senior-Full-Stack-Engineer---AI-Platform_JR-0110041": {
   "company": "workday",
@@ -300938,16 +301698,6 @@
   "source": "workday",
   "title": "Sr. Proposal Manager, US Federal",
   "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USAVAHome-Office-Washington-DC-Metro/Sr-Proposal-Manager--US-Federal_JR-0111095"
- },
- "workday:workday:/job/USAVAReston/Account-Executive---US-Federal_JR-0109940": {
-  "company": "workday",
-  "first_seen": "2026-09-12T02:39:08+00:00",
-  "job_id": "/job/USAVAReston/Account-Executive---US-Federal_JR-0109940",
-  "location": "4 Locations",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Account Executive - US Federal",
-  "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USAVAReston/Account-Executive---US-Federal_JR-0109940"
  },
  "workday:workday:/job/USAVAReston/Analytics-Sr-Software-Engineer--US-Federal-_JR-0105484": {
   "company": "workday",
