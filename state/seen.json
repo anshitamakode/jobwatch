@@ -3089,6 +3089,16 @@
   "title": "Accounts Payable Manager",
   "url": "https://jobs.ashbyhq.com/cohere/03cd844a-ab8d-42f0-b1f6-4b933ee7859e"
  },
+ "ashby:cohere:04bc8710-3c77-4190-b757-d5e04d4f601a": {
+  "company": "cohere",
+  "first_seen": "2026-12-12T23:36:16+00:00",
+  "job_id": "04bc8710-3c77-4190-b757-d5e04d4f601a",
+  "location": "Ottawa",
+  "posted_at": "2026-12-12T11:21:52.914+00:00",
+  "source": "ashby",
+  "title": "Senior Account Executive - Public Sector (Defence & Intelligence)",
+  "url": "https://jobs.ashbyhq.com/cohere/04bc8710-3c77-4190-b757-d5e04d4f601a"
+ },
  "ashby:cohere:068e9b49-e22b-493c-824f-0cc52840c80c": {
   "company": "cohere",
   "first_seen": "2026-11-06T21:16:58+00:00",
@@ -3839,6 +3849,26 @@
   "title": "Data Partnerships Coordinator (1-year contract)",
   "url": "https://jobs.ashbyhq.com/cohere/6d2d5e2e-46bd-4da5-9e03-573578424976"
  },
+ "ashby:cohere:6e49d40c-c789-40cf-9032-9a9db986feeb": {
+  "company": "cohere",
+  "first_seen": "2026-12-12T23:36:16+00:00",
+  "job_id": "6e49d40c-c789-40cf-9032-9a9db986feeb",
+  "location": "Ottawa",
+  "posted_at": "2026-12-12T15:03:18.753+00:00",
+  "source": "ashby",
+  "title": "Senior Account Executive - Public Sector (Federal Civilian)",
+  "url": "https://jobs.ashbyhq.com/cohere/6e49d40c-c789-40cf-9032-9a9db986feeb"
+ },
+ "ashby:cohere:6f4d4ffc-e72e-4bb6-beb9-ce8f20d1e3b2": {
+  "company": "cohere",
+  "first_seen": "2026-12-12T23:36:16+00:00",
+  "job_id": "6f4d4ffc-e72e-4bb6-beb9-ce8f20d1e3b2",
+  "location": "Montreal",
+  "posted_at": "2026-12-12T18:40:50.901+00:00",
+  "source": "ashby",
+  "title": "Senior Account Executive - Public Sector (Federal Civilian)",
+  "url": "https://jobs.ashbyhq.com/cohere/6f4d4ffc-e72e-4bb6-beb9-ce8f20d1e3b2"
+ },
  "ashby:cohere:6feace09-9785-4f66-92e7-a310dd513cb0": {
   "company": "cohere",
   "first_seen": "2026-11-30T20:42:20+00:00",
@@ -4418,6 +4448,16 @@
   "source": "ashby",
   "title": "Staff Software Engineer, Data Infrastructure",
   "url": "https://jobs.ashbyhq.com/cohere/c4192057-43fa-45c9-a40e-6f29131bf11d"
+ },
+ "ashby:cohere:c6629143-1348-434e-9fb1-0c20b45f88e5": {
+  "company": "cohere",
+  "first_seen": "2026-12-12T23:36:16+00:00",
+  "job_id": "c6629143-1348-434e-9fb1-0c20b45f88e5",
+  "location": "Montreal",
+  "posted_at": "2026-12-12T18:40:46.666+00:00",
+  "source": "ashby",
+  "title": "Directeur(trice) de comptes principal(e) \u2013 Secteur public (Montr\u00e9al et Est du Canada) / Senior Account Executive - Public Sector (Montreal & Eastern Canada)",
+  "url": "https://jobs.ashbyhq.com/cohere/c6629143-1348-434e-9fb1-0c20b45f88e5"
  },
  "ashby:cohere:c80f0fe9-3fc4-49fe-9f26-a7115350b1fc": {
   "company": "cohere",
@@ -44449,16 +44489,6 @@
   "title": "Senior Software Engineer, Fullstack (App Experience)",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/7981725003"
  },
- "greenhouse:affirm:7984425003": {
-  "company": "affirm",
-  "first_seen": "2026-09-13T18:32:23+00:00",
-  "job_id": "7984425003",
-  "location": "Remote Canada",
-  "posted_at": "2026-09-13T13:53:11-04:00",
-  "source": "greenhouse",
-  "title": "Copywriter II",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7984425003"
- },
  "greenhouse:affirm:7985860003": {
   "company": "affirm",
   "first_seen": "2026-09-24T22:59:53+00:00",
@@ -56128,6 +56158,16 @@
   "source": "greenhouse",
   "title": "Territory Account Executive",
   "url": "https://boards.greenhouse.io/cloudflare/jobs/8384276?gh_jid=8384276"
+ },
+ "greenhouse:cloudflare:8384330": {
+  "company": "cloudflare",
+  "first_seen": "2026-12-12T23:36:04+00:00",
+  "job_id": "8384330",
+  "location": "Hybrid",
+  "posted_at": "2026-12-12T15:22:02-05:00",
+  "source": "greenhouse",
+  "title": "Technical Program Manager, Data Center Spares and RMA",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8384330?gh_jid=8384330"
  },
  "greenhouse:cloudflare:8384364": {
   "company": "cloudflare",
@@ -70708,16 +70748,6 @@
   "source": "greenhouse",
   "title": "Field CTO - America Industries",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8306218002"
- },
- "greenhouse:databricks:8320183002": {
-  "company": "databricks",
-  "first_seen": "2026-09-13T08:42:20+00:00",
-  "job_id": "8320183002",
-  "location": "Bengaluru, India",
-  "posted_at": "2025-12-03T00:11:05-05:00",
-  "source": "greenhouse",
-  "title": "Senior Software Engineer - Backend",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8320183002"
  },
  "greenhouse:databricks:8320187002": {
   "company": "databricks",
@@ -90629,16 +90659,6 @@
   "title": "Mid Market Account Executive",
   "url": "https://jobs.elastic.co/jobs?gh_jid=8153277&gh_jid=8153277"
  },
- "greenhouse:elastic:8154426": {
-  "company": "elastic",
-  "first_seen": "2026-09-13T15:30:30+00:00",
-  "job_id": "8154426",
-  "location": "United States",
-  "posted_at": "2026-09-13T10:09:34-04:00",
-  "source": "greenhouse",
-  "title": "Software Engineer II - Builder Experience - Platform Engineering Productivity",
-  "url": "https://jobs.elastic.co/jobs?gh_jid=8154426&gh_jid=8154426"
- },
  "greenhouse:elastic:8156239": {
   "company": "elastic",
   "first_seen": "2026-10-19T18:12:48+00:00",
@@ -103178,16 +103198,6 @@
   "source": "greenhouse",
   "title": "Solutions Architect, Public Sector - East",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8790680002"
- },
- "greenhouse:gitlab:8790705002": {
-  "company": "gitlab",
-  "first_seen": "2026-09-13T18:29:40+00:00",
-  "job_id": "8790705002",
-  "location": "Remote",
-  "posted_at": "2026-09-13T13:51:24-04:00",
-  "source": "greenhouse",
-  "title": "Senior Executive Business Partner, CFO ",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8790705002"
  },
  "greenhouse:gitlab:8792585002": {
   "company": "gitlab",
@@ -158859,6 +158869,36 @@
   "title": "Software Engineer (L3)",
   "url": "https://job-boards.greenhouse.io/twilio/jobs/8470849"
  },
+ "greenhouse:twilio:8476922": {
+  "company": "twilio",
+  "first_seen": "2026-12-12T23:36:15+00:00",
+  "job_id": "8476922",
+  "location": "Remote - US",
+  "posted_at": "2026-12-12T10:27:33-05:00",
+  "source": "greenhouse",
+  "title": "Machine Learning Engineer L2",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8476922"
+ },
+ "greenhouse:twilio:8476924": {
+  "company": "twilio",
+  "first_seen": "2026-12-12T23:36:15+00:00",
+  "job_id": "8476924",
+  "location": "Remote - US",
+  "posted_at": "2026-12-12T10:43:56-05:00",
+  "source": "greenhouse",
+  "title": "Software Engineer (L2)",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8476924"
+ },
+ "greenhouse:twilio:8476926": {
+  "company": "twilio",
+  "first_seen": "2026-12-12T23:36:15+00:00",
+  "job_id": "8476926",
+  "location": "Remote - US",
+  "posted_at": "2026-12-12T10:38:35-05:00",
+  "source": "greenhouse",
+  "title": "Machine Learning Engineer L3",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8476926"
+ },
  "greenhouse:typeface:4617046007": {
   "company": "typeface",
   "first_seen": "2026-11-07T23:23:27+00:00",
@@ -167439,6 +167479,16 @@
   "title": "Associate Director - Technical Account Management (Pune)",
   "url": "https://jobs.lever.co/hevodata/a49edaa6-dd55-4e15-930e-ed0228169da2"
  },
+ "lever:hevodata:ac0280cd-321a-427f-b83a-f9827d6d415d": {
+  "company": "hevodata",
+  "first_seen": "2026-12-12T23:36:21+00:00",
+  "job_id": "ac0280cd-321a-427f-b83a-f9827d6d415d",
+  "location": "Pune, Maharashtra",
+  "posted_at": "2026-12-12T06:41:49Z",
+  "source": "lever",
+  "title": "Director of Engineering, Agentic Connectors",
+  "url": "https://jobs.lever.co/hevodata/ac0280cd-321a-427f-b83a-f9827d6d415d"
+ },
  "lever:hevodata:ac91f4b5-76a8-45a3-bed2-41859dc64d17": {
   "company": "hevodata",
   "first_seen": "2026-11-26T06:45:41+00:00",
@@ -169159,16 +169209,6 @@
   "title": "Analyst-Data Science",
   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013444"
  },
- "oraclecloud:amex:26013449": {
-  "company": "amex",
-  "first_seen": "2026-09-13T15:30:55+00:00",
-  "job_id": "26013449",
-  "location": "Gurugram, HR, India, Chennai, TN, India",
-  "posted_at": "2026-09-13",
-  "source": "oraclecloud",
-  "title": "Associate-Digital Product Management",
-  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013449"
- },
  "oraclecloud:amex:26013454": {
   "company": "amex",
   "first_seen": "2026-12-02T13:27:20+00:00",
@@ -169178,16 +169218,6 @@
   "source": "oraclecloud",
   "title": "Manager - International Account Development (Virtual - East Coast/Midwest)",
   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013454"
- },
- "oraclecloud:amex:26013455": {
-  "company": "amex",
-  "first_seen": "2026-09-13T15:30:55+00:00",
-  "job_id": "26013455",
-  "location": "Phoenix, AZ, United States",
-  "posted_at": "2026-09-13",
-  "source": "oraclecloud",
-  "title": "Agentic AI Cybersecurity Engineer - Identity Access Lifecycle Managementgmt",
-  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013455"
  },
  "oraclecloud:amex:26013460": {
   "company": "amex",
@@ -169278,16 +169308,6 @@
   "source": "oraclecloud",
   "title": "Software Engineer III",
   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013524"
- },
- "oraclecloud:amex:26013533": {
-  "company": "amex",
-  "first_seen": "2026-09-13T15:30:55+00:00",
-  "job_id": "26013533",
-  "location": "Gurugram, HR, India",
-  "posted_at": "2026-09-13",
-  "source": "oraclecloud",
-  "title": "Analyst-Data Science",
-  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013533"
  },
  "oraclecloud:amex:26013550": {
   "company": "amex",
@@ -190399,6 +190419,16 @@
   "title": "Director, Accountant Channel Sales (East)",
   "url": "https://ats.rippling.com/rippling/jobs/74188494-61fa-47fa-b063-b3badb04b152"
  },
+ "ripplingats:rippling:742ae211-c34b-4eb1-b33f-ffb327f88112": {
+  "company": "rippling",
+  "first_seen": "2026-12-12T23:36:40+00:00",
+  "job_id": "742ae211-c34b-4eb1-b33f-ffb327f88112",
+  "location": "Bangalore, India",
+  "posted_at": null,
+  "source": "ripplingats",
+  "title": "Senior Software Engineer",
+  "url": "https://ats.rippling.com/rippling/jobs/742ae211-c34b-4eb1-b33f-ffb327f88112"
+ },
  "ripplingats:rippling:744aee76-9843-46f9-b758-9b9d3a3c214a": {
   "company": "rippling",
   "first_seen": "2026-10-05T20:14:16+00:00",
@@ -194548,16 +194578,6 @@
   "source": "workday",
   "title": "Principal Scientist - Adobe Brand Intelligence",
   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Principal-Scientist---Adobe-Brand-Intelligence_R170230-1"
- },
- "workday:adobe:/job/Bangalore/Product-Manager--Growth---B2B-Enterprise-_R171407": {
-  "company": "adobe",
-  "first_seen": "2026-09-13T15:27:10+00:00",
-  "job_id": "/job/Bangalore/Product-Manager--Growth---B2B-Enterprise-_R171407",
-  "location": "Bangalore",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Product Manager (Growth - B2B Enterprise)",
-  "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Product-Manager--Growth---B2B-Enterprise-_R171407"
  },
  "workday:adobe:/job/Bangalore/Product-Manager-3_R169439": {
   "company": "adobe",
@@ -200238,16 +200258,6 @@
   "source": "workday",
   "title": "Software Security Engineer",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Security-Engineer_2026767-1"
- },
- "workday:cisco:/job/Bangalore-India/Software-Test-Automation-Engineer_2022074-1": {
-  "company": "cisco",
-  "first_seen": "2026-09-13T15:26:25+00:00",
-  "job_id": "/job/Bangalore-India/Software-Test-Automation-Engineer_2022074-1",
-  "location": "Bangalore, India",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Software Test Automation Engineer",
-  "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Test-Automation-Engineer_2022074-1"
  },
  "workday:cisco:/job/Bangalore-India/Software-Test-Automation-Engineer_2029808": {
   "company": "cisco",
@@ -221739,16 +221749,6 @@
   "title": "IT Business Sr Analyst, Assistant Vice President",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/IT-Business-Sr-Analyst--Assistant-Vice-President_26989024-1"
  },
- "workday:citi:/job/Irving-Texas-United-States/IT-Business-Technology-Lead-Analyst-Vice-President_26991545": {
-  "company": "citi",
-  "first_seen": "2026-09-13T18:31:12+00:00",
-  "job_id": "/job/Irving-Texas-United-States/IT-Business-Technology-Lead-Analyst-Vice-President_26991545",
-  "location": "Irving Texas United States",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "IT Business Technology Lead Analyst Vice President",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/IT-Business-Technology-Lead-Analyst-Vice-President_26991545"
- },
  "workday:citi:/job/Irving-Texas-United-States/IT-Project-Senior-Manager_261000941": {
   "company": "citi",
   "first_seen": "2026-10-14T22:58:52+00:00",
@@ -233599,16 +233599,6 @@
   "title": "Project Finance Analyst \u2013 Infrastructure Finance / Clean Energy Finance - Officer",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Project-Finance-Analyst---Infrastructure-Finance---Clean-Energy-Finance---Officer_26997855"
  },
- "workday:citi:/job/Mumbai-Maharashtra-India/Project-Manager--VP--Hybrid-_26989244": {
-  "company": "citi",
-  "first_seen": "2026-09-13T22:03:23+00:00",
-  "job_id": "/job/Mumbai-Maharashtra-India/Project-Manager--VP--Hybrid-_26989244",
-  "location": "2 Locations",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Project Manager, VP (Hybrid)",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Project-Manager--VP--Hybrid-_26989244"
- },
  "workday:citi:/job/Mumbai-Maharashtra-India/Project-Senior-Analyst--AVP--Hybrid-_26995233": {
   "company": "citi",
   "first_seen": "2026-10-15T16:10:51+00:00",
@@ -237028,16 +237018,6 @@
   "source": "workday",
   "title": "North America China Desk Lead, Director",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/North-America-China-Desk-Lead--Director_261003936"
- },
- "workday:citi:/job/New-York-New-York-United-States/North-American-Commercial-Cards-B2B-Payables-Lead---SVP_26979072": {
-  "company": "citi",
-  "first_seen": "2026-09-13T18:31:12+00:00",
-  "job_id": "/job/New-York-New-York-United-States/North-American-Commercial-Cards-B2B-Payables-Lead---SVP_26979072",
-  "location": "New York New York United States",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "North America Commercial Cards B2B Payables Lead - SVP",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/North-American-Commercial-Cards-B2B-Payables-Lead---SVP_26979072"
  },
  "workday:citi:/job/New-York-New-York-United-States/Operations---Business-Management-Associate---Assistant-Vice-President_261004405": {
   "company": "citi",
@@ -257949,40 +257929,10 @@
   "title": "",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2"
  },
- "workday:citi:26991400": {
-  "company": "citi",
-  "first_seen": "2026-09-13T18:31:12+00:00",
-  "job_id": "26991400",
-  "location": "",
-  "posted_at": null,
-  "source": "workday",
-  "title": "",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2"
- },
  "workday:citi:26991540": {
   "company": "citi",
   "first_seen": "2026-10-06T14:42:53+00:00",
   "job_id": "26991540",
-  "location": "",
-  "posted_at": null,
-  "source": "workday",
-  "title": "",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2"
- },
- "workday:citi:26991670": {
-  "company": "citi",
-  "first_seen": "2026-09-13T18:31:12+00:00",
-  "job_id": "26991670",
-  "location": "",
-  "posted_at": null,
-  "source": "workday",
-  "title": "",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2"
- },
- "workday:citi:26991749": {
-  "company": "citi",
-  "first_seen": "2026-09-13T18:31:12+00:00",
-  "job_id": "26991749",
   "location": "",
   "posted_at": null,
   "source": "workday",
@@ -258043,16 +257993,6 @@
   "company": "citi",
   "first_seen": "2026-10-05T20:12:20+00:00",
   "job_id": "26993215",
-  "location": "",
-  "posted_at": null,
-  "source": "workday",
-  "title": "",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2"
- },
- "workday:citi:26993357": {
-  "company": "citi",
-  "first_seen": "2026-09-13T18:31:12+00:00",
-  "job_id": "26993357",
   "location": "",
   "posted_at": null,
   "source": "workday",
@@ -279899,16 +279839,6 @@
   "title": "Senior Systems Software Engineer - NV Cloud Functions",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Remote/Senior-Systems-Software-Engineer---NV-Cloud-Functions_JR2025225"
  },
- "workday:nvidia:/job/India-Remote/Technical-Support-Engineer---Slurm_JR2025521": {
-  "company": "nvidia",
-  "first_seen": "2026-09-13T22:00:07+00:00",
-  "job_id": "/job/India-Remote/Technical-Support-Engineer---Slurm_JR2025521",
-  "location": "2 Locations",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Technical Support Engineer \u2013 Slurm",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Remote/Technical-Support-Engineer---Slurm_JR2025521"
- },
  "workday:nvidia:/job/Israel-Tel-Aviv/Physical-Design-Power-Integrity-Engineer_JR2012889": {
   "company": "nvidia",
   "first_seen": "2026-11-07T23:18:33+00:00",
@@ -282439,26 +282369,6 @@
   "title": "Lead , SMB Outbound Sales",
   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/London-County-London-England-United-Kingdom/Lead---SMB-Outbound-Sales_R0138653-1"
  },
- "workday:paypal:/job/London-County-London-England-United-Kingdom/Manager--Large-Enterprise-Commercial_R0137426-1": {
-  "company": "paypal",
-  "first_seen": "2026-09-13T15:27:39+00:00",
-  "job_id": "/job/London-County-London-England-United-Kingdom/Manager--Large-Enterprise-Commercial_R0137426-1",
-  "location": "London, County London, England, United Kingdom",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Manager, Large Enterprise Commercial",
-  "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/London-County-London-England-United-Kingdom/Manager--Large-Enterprise-Commercial_R0137426-1"
- },
- "workday:paypal:/job/London-County-London-England-United-Kingdom/Manager--Large-Enterprise-Commercial_R0137427-1": {
-  "company": "paypal",
-  "first_seen": "2026-09-13T15:27:39+00:00",
-  "job_id": "/job/London-County-London-England-United-Kingdom/Manager--Large-Enterprise-Commercial_R0137427-1",
-  "location": "London, County London, England, United Kingdom",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Manager, Large Enterprise Commercial",
-  "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/London-County-London-England-United-Kingdom/Manager--Large-Enterprise-Commercial_R0137427-1"
- },
  "workday:paypal:/job/London-County-London-England-United-Kingdom/Manager--Partnership-Marketing-LN_R0137959": {
   "company": "paypal",
   "first_seen": "2026-09-16T02:49:29+00:00",
@@ -282588,26 +282498,6 @@
   "source": "workday",
   "title": "Sr Account Representative, Large Enterprise Commercial",
   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/London-County-London-England-United-Kingdom/Sr-Account-Representative--Large-Enterprise-Commercial_R0137474-1"
- },
- "workday:paypal:/job/London-County-London-England-United-Kingdom/Sr-Account-Representative--Large-Enterprise-Commercial_R0137476-1": {
-  "company": "paypal",
-  "first_seen": "2026-09-13T15:27:39+00:00",
-  "job_id": "/job/London-County-London-England-United-Kingdom/Sr-Account-Representative--Large-Enterprise-Commercial_R0137476-1",
-  "location": "London, County London, England, United Kingdom",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Sr Account Representative, Large Enterprise Commercial",
-  "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/London-County-London-England-United-Kingdom/Sr-Account-Representative--Large-Enterprise-Commercial_R0137476-1"
- },
- "workday:paypal:/job/London-County-London-England-United-Kingdom/Sr-Account-Representative--Large-Enterprise-Commercial_R0137477-1": {
-  "company": "paypal",
-  "first_seen": "2026-09-13T15:27:39+00:00",
-  "job_id": "/job/London-County-London-England-United-Kingdom/Sr-Account-Representative--Large-Enterprise-Commercial_R0137477-1",
-  "location": "London, County London, England, United Kingdom",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Sr Account Representative, Large Enterprise Commercial",
-  "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/London-County-London-England-United-Kingdom/Sr-Account-Representative--Large-Enterprise-Commercial_R0137477-1"
  },
  "workday:paypal:/job/London-County-London-England-United-Kingdom/Sr-Account-Representative--Large-Enterprise-Commercial_R0137524-1": {
   "company": "paypal",
