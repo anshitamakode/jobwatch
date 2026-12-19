@@ -3659,16 +3659,6 @@
   "title": "Content Strategist",
   "url": "https://jobs.ashbyhq.com/cohere/58c1bb1d-2a19-42af-84e2-e6d276591ef6"
  },
- "ashby:cohere:595a2d50-46a5-4ff9-af1c-d58cea9d8e68": {
-  "company": "cohere",
-  "first_seen": "2026-09-20T18:29:58+00:00",
-  "job_id": "595a2d50-46a5-4ff9-af1c-d58cea9d8e68",
-  "location": "Europe",
-  "posted_at": "2026-09-20T16:46:49.814+00:00",
-  "source": "ashby",
-  "title": "Revenue Enablement Program Manager - EMEA",
-  "url": "https://jobs.ashbyhq.com/cohere/595a2d50-46a5-4ff9-af1c-d58cea9d8e68"
- },
  "ashby:cohere:597e18f5-c33c-4350-8bcd-05a751cece3a": {
   "company": "cohere",
   "first_seen": "2026-11-18T16:52:43+00:00",
@@ -62209,16 +62199,6 @@
   "title": "Group Product Manager",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8168817"
  },
- "greenhouse:coupang:8168825": {
-  "company": "coupang",
-  "first_seen": "2026-09-20T18:26:15+00:00",
-  "job_id": "8168825",
-  "location": "Seoul, South Korea",
-  "posted_at": "2026-09-20T14:11:33-04:00",
-  "source": "greenhouse",
-  "title": "[\ucfe0\ud321] \uc2dc\ub2c8\uc5b4 \ub514\uc790\uc774\ub108 (7\ub144 \uc774\uc0c1)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8168825"
- },
  "greenhouse:coupang:8168852": {
   "company": "coupang",
   "first_seen": "2026-12-14T20:17:39+00:00",
@@ -62729,16 +62709,6 @@
   "title": "Staff Data Scientist (Catalog)",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8200033"
  },
- "greenhouse:coupang:8200352": {
-  "company": "coupang",
-  "first_seen": "2026-09-20T18:26:15+00:00",
-  "job_id": "8200352",
-  "location": "Seoul, South Korea",
-  "posted_at": "2026-09-20T13:22:07-04:00",
-  "source": "greenhouse",
-  "title": "[Coupang] Sr. Manager, Program Management (Rocket Growth Sales)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8200352"
- },
  "greenhouse:coupang:8200379": {
   "company": "coupang",
   "first_seen": "2026-12-14T03:01:59+00:00",
@@ -63218,6 +63188,16 @@
   "source": "greenhouse",
   "title": "Senior Manager, Program Management(Last Mile Capacity Planning)",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8212832"
+ },
+ "greenhouse:coupang:8212896": {
+  "company": "coupang",
+  "first_seen": "2026-12-19T22:42:00+00:00",
+  "job_id": "8212896",
+  "location": "Seoul, South Korea",
+  "posted_at": "2026-09-20T06:14:17-04:00",
+  "source": "greenhouse",
+  "title": "Director, Supply Chain Management (Global SCM)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8212896"
  },
  "greenhouse:coupang:8219612": {
   "company": "coupang",
@@ -159439,16 +159419,6 @@
   "title": "Program Manager, Carrier Operations & Governance",
   "url": "https://job-boards.greenhouse.io/twilio/jobs/8190721"
  },
- "greenhouse:twilio:8190887": {
-  "company": "twilio",
-  "first_seen": "2026-09-20T22:10:41+00:00",
-  "job_id": "8190887",
-  "location": "Remote - India",
-  "posted_at": "2026-09-16T15:21:27-04:00",
-  "source": "greenhouse",
-  "title": "Software Engineer Intern (January 12th start, 23 weeks) ",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8190887"
- },
  "greenhouse:twilio:8195222": {
   "company": "twilio",
   "first_seen": "2026-09-30T03:31:27+00:00",
@@ -164399,16 +164369,6 @@
   "title": "Account Executive - Strategic\uff08\u5927\u624b\u9867\u5ba2\u62c5\u5f53\uff09",
   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5202975007"
  },
- "greenhouse:zscaler:5204157007": {
-  "company": "zscaler",
-  "first_seen": "2026-09-20T18:30:31+00:00",
-  "job_id": "5204157007",
-  "location": "Remote - United Arab Emirates",
-  "posted_at": "2026-09-20T14:10:48-04:00",
-  "source": "greenhouse",
-  "title": "Commercial Account Executive ",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5204157007"
- },
  "greenhouse:zscaler:5204227007": {
   "company": "zscaler",
   "first_seen": "2026-11-10T05:49:33+00:00",
@@ -164998,16 +164958,6 @@
   "source": "greenhouse",
   "title": "Sr. Director, MSSP (Managed Security Services Provider)",
   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5231708007"
- },
- "greenhouse:zscaler:5231974007": {
-  "company": "zscaler",
-  "first_seen": "2026-09-20T22:11:04+00:00",
-  "job_id": "5231974007",
-  "location": "Remote - Belgium",
-  "posted_at": "2026-09-20T15:38:07-04:00",
-  "source": "greenhouse",
-  "title": "Sales Account Executive, Majors",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5231974007"
  },
  "greenhouse:zscaler:5232094007": {
   "company": "zscaler",
@@ -198729,16 +198679,6 @@
   "title": "License Compliance Sales",
   "url": "https://autodesk.wd1.myworkdayjobs.com/en-US/Ext/job/APAC---India---Bengaluru---Sunriver/License-Compliance-Sales_26WD100981-2"
  },
- "workday:autodesk:/job/APAC---India---Bengaluru---Sunriver/Senior-Manager--Fusion-Sales--India_26WD100965": {
-  "company": "autodesk",
-  "first_seen": "2026-09-20T22:07:43+00:00",
-  "job_id": "/job/APAC---India---Bengaluru---Sunriver/Senior-Manager--Fusion-Sales--India_26WD100965",
-  "location": "APAC - India - Bengaluru - Sunriver",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Senior Manager, Fusion Sales- India",
-  "url": "https://autodesk.wd1.myworkdayjobs.com/en-US/Ext/job/APAC---India---Bengaluru---Sunriver/Senior-Manager--Fusion-Sales--India_26WD100965"
- },
  "workday:autodesk:/job/Australia---Remote/Technical-Account-Manager-Water_26WD100969-3": {
   "company": "autodesk",
   "first_seen": "2026-10-08T15:09:33+00:00",
@@ -215629,16 +215569,6 @@
   "title": "Asset Servicing Analyst",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/DLF-CYBERCITY-12B/Asset-Servicing-Analyst_26991648"
  },
- "workday:citi:/job/DLF-CYBERCITY-12B/Assistant-Vice-President---Data-Analytics_26993862": {
-  "company": "citi",
-  "first_seen": "2026-09-20T22:09:14+00:00",
-  "job_id": "/job/DLF-CYBERCITY-12B/Assistant-Vice-President---Data-Analytics_26993862",
-  "location": "DLF CYBERCITY 12B",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Assistant Vice President - Data Analytics",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/DLF-CYBERCITY-12B/Assistant-Vice-President---Data-Analytics_26993862"
- },
  "workday:citi:/job/DLF-CYBERCITY-12B/Banking-Operations--Credit-Bureau-Dispute_261004187": {
   "company": "citi",
   "first_seen": "2026-10-22T22:58:21+00:00",
@@ -224499,16 +224429,6 @@
   "title": "Senior AI Engineer, Banking Technology",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jersey-City-New-Jersey-United-States/Senior-AI-Engineer--Banking-Technology_26997248"
  },
- "workday:citi:/job/Jersey-City-New-Jersey-United-States/Senior-Back-end-Java-Developer---Trading-Platforms--VP_26990397": {
-  "company": "citi",
-  "first_seen": "2026-09-20T18:28:36+00:00",
-  "job_id": "/job/Jersey-City-New-Jersey-United-States/Senior-Back-end-Java-Developer---Trading-Platforms--VP_26990397",
-  "location": "Jersey City New Jersey United States",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Senior Back-end Java Developer - Trading Platforms, VP",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jersey-City-New-Jersey-United-States/Senior-Back-end-Java-Developer---Trading-Platforms--VP_26990397"
- },
  "workday:citi:/job/Jersey-City-New-Jersey-United-States/Senior-Database-Developer----C13_26990558": {
   "company": "citi",
   "first_seen": "2026-09-30T17:27:53+00:00",
@@ -231558,16 +231478,6 @@
   "source": "workday",
   "title": "Commercial Banking - Structured Credit Product Sr. Lead Analyst - Senior Vice President",
   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Commercial-Banking---Structured-Credit-Product-Sr-Lead-Analyst---Senior-Vice-President_261002919-1"
- },
- "workday:citi:/job/Mumbai-Maharashtra-India/Commercial-Banking--Cash-Management-Sales-Officer---Assistant-Vice-President_26995652": {
-  "company": "citi",
-  "first_seen": "2026-09-20T22:09:14+00:00",
-  "job_id": "/job/Mumbai-Maharashtra-India/Commercial-Banking--Cash-Management-Sales-Officer---Assistant-Vice-President_26995652",
-  "location": "Mumbai Maharashtra India",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Commercial Banking: Cash Management Sales Officer - Assistant Vice President",
-  "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Commercial-Banking--Cash-Management-Sales-Officer---Assistant-Vice-President_26995652"
  },
  "workday:citi:/job/Mumbai-Maharashtra-India/Commercial-Banking--POG-Group-Manager---Senior-Vice-President_26996216": {
   "company": "citi",
@@ -272529,16 +272439,6 @@
   "title": "Senior Compiler Engineer \u2013 Rust GPU",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Compiler-Engineer---Rust-GPU_JR2029577"
  },
- "workday:nvidia:/job/India-Bengaluru/Senior-Compute-System-Software-Engineer_JR2025828": {
-  "company": "nvidia",
-  "first_seen": "2026-09-20T22:05:51+00:00",
-  "job_id": "/job/India-Bengaluru/Senior-Compute-System-Software-Engineer_JR2025828",
-  "location": "India, Bengaluru",
-  "posted_at": "Posted Today",
-  "source": "workday",
-  "title": "Senior Compute System Software Engineer",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Compute-System-Software-Engineer_JR2025828"
- },
  "workday:nvidia:/job/India-Bengaluru/Senior-Custom-SOC-IP-Verification-Engineer_JR2011519": {
   "company": "nvidia",
   "first_seen": "2026-11-07T23:18:33+00:00",
@@ -274343,46 +274243,6 @@
   "company": "nvidia",
   "first_seen": "2026-10-06T20:43:17+00:00",
   "job_id": "JR2015816",
-  "location": "",
-  "posted_at": null,
-  "source": "workday",
-  "title": "",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite"
- },
- "workday:nvidia:JR2017178": {
-  "company": "nvidia",
-  "first_seen": "2026-09-20T18:25:17+00:00",
-  "job_id": "JR2017178",
-  "location": "",
-  "posted_at": null,
-  "source": "workday",
-  "title": "",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite"
- },
- "workday:nvidia:JR2019559": {
-  "company": "nvidia",
-  "first_seen": "2026-09-20T18:25:17+00:00",
-  "job_id": "JR2019559",
-  "location": "",
-  "posted_at": null,
-  "source": "workday",
-  "title": "",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite"
- },
- "workday:nvidia:JR2019560": {
-  "company": "nvidia",
-  "first_seen": "2026-09-20T18:25:17+00:00",
-  "job_id": "JR2019560",
-  "location": "",
-  "posted_at": null,
-  "source": "workday",
-  "title": "",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite"
- },
- "workday:nvidia:JR2019597": {
-  "company": "nvidia",
-  "first_seen": "2026-09-20T18:25:17+00:00",
-  "job_id": "JR2019597",
   "location": "",
   "posted_at": null,
   "source": "workday",
